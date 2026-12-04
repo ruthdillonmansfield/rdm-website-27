@@ -3,7 +3,7 @@ import Base from '../../layouts/Base.astro';
 import RidgeHero from '../../components/RidgeHero.astro';
 import PostCard from '../../components/PostCard.astro';
 import { getPosts } from '../../lib/posts';
-import { SITE, TOPICS, TOPIC_NAMES, TOPIC_INTROS, type Topic } from '../../data/site';
+import { SITE, TOPICS, TOPIC_NAMES, LISTED_TOPICS, TOPIC_INTROS, type Topic } from '../../data/site';
 
 export async function getStaticPaths() {
   const posts = await getPosts();
@@ -19,7 +19,7 @@ const counts = new Map<string, number>();
 posts.forEach((p) => p.data.tags.forEach((g) => counts.set(g, (counts.get(g) || 0) + 1)));
 const tags = [...counts].filter(([g, n]) => n > 1 && g !== name).sort((a, b) => b[1] - a[1]).slice(0, 10).map(([g]) => g);
 const intro = TOPIC_INTROS[name].replace('{n}', String(posts.length)).replace(/^1 posts/, '1 post');
-const others = TOPIC_NAMES.filter((n) => n !== name).slice(0, 4);
+const others = LISTED_TOPICS.filter((n) => n !== name).slice(0, 4);
 const path = `/categories/${t.slug}/`;
 const jsonLd = [{
   '@context': 'https://schema.org',

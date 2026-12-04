@@ -18,7 +18,8 @@ export const TOPICS = {
   Science: { slug: 'science', color: '#A8366A', tint: '#F8E6EF' },
   Business: { slug: 'business', color: '#96501F', tint: '#FBEDE3' },
   Tech: { slug: 'tech', color: '#4A585D', tint: '#E9EEEF' },
-  Equality: { slug: 'equality', color: '#1E6B5C', tint: '#E2F2EC' },
+  // listed: false keeps the page and its posts live, but leaves it out of the category chips
+  Equality: { slug: 'equality', color: '#1E6B5C', tint: '#E2F2EC', listed: false },
   Careers: { slug: 'careers', color: '#5B3F72', tint: '#EEE8F3' },
   General: { slug: 'general', color: '#5E6E74', tint: '#F0F3F2' },
 } as const;
@@ -35,6 +36,8 @@ export const TOPIC_INTROS: Record<string, string> = {
   General: '{n} posts that refused to fit anywhere else in my corner of curiosity, but that I still wanted to keep.',
 };
 export const TOPIC_NAMES = Object.keys(TOPICS) as Topic[];
+// The categories offered as chips on the home page, the writing page and category pages.
+export const LISTED_TOPICS = TOPIC_NAMES.filter((t) => (TOPICS[t] as { listed?: boolean }).listed !== false);
 
 // "Currently wondering" questions. Each points at a post by its slug.
 export const WONDERING = [

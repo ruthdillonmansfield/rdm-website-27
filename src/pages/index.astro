@@ -2,13 +2,18 @@
 import Base from '../layouts/Base.astro';
 import PostCard from '../components/PostCard.astro';
 import { getPosts } from '../lib/posts';
-import { SITE, WONDERING, POPULAR, TOPIC_NAMES } from '../data/site';
+import { SITE, WONDERING, POPULAR, TOPICS, LISTED_TOPICS, type Topic } from '../data/site';
 import meta from '../data/pages.yml';
 
 const posts = await getPosts();
 // latest four overall, then the latest four in each topic for the rabbit-hole chips
-const chipNames = ['All', ...TOPIC_NAMES.filter((t) => posts.some((p) => p.data.topic === t))];
-const groups = chipNames.map((name) => ({ name, posts: (name === 'All' ? posts : posts.filter((p) => p.data.topic === name)).slice(0, 4) }));
+const chipNames = ['All', ...LISTED_TOPICS.filter((t) => posts.some((p) => p.data.topic === t))];
+// Each group gets its own call to action: the whole category when there's more to see, otherwise every post.
+const groups = chipNames.map((name) => {
+  const all = name === 'All' ? posts : posts.filter((p) => p.data.topic === name);
+  const more = name !== 'All' && all.length > 4;
+  return { name, posts: all.slice(0, 4), more, count: all.length, href: more ? `/categories/${TOPICS[name as Topic].slug}/` : '/posts/' };
+});
 const allLinks = posts.map((p) => `/posts/${p.data.slug}/`);
 const qs = WONDERING.map((q) => ({ text: q.text, href: `/posts/${q.slug}/`, label: q.label }));
 const bySlug = new Map(posts.map((p) => [p.data.slug, p]));
@@ -142,8 +147,15 @@ const jsonLd = [
 </div>
 </div>
 {groups.map((g, i) => (
-<div data-group={g.name} hidden={i !== 0} style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 44px 32px">
+<div data-group={g.name} hidden={i !== 0}>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 44px 32px">
 {g.posts.map((p) => <PostCard post={p} sizes="(min-width: 1100px) 340px, (min-width: 768px) 45vw, 100vw" />)}
+</div>
+<div style="margin-top: 44px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center">
+{g.more
+  ? <><a href={g.href} class="btn" style="background: #1d2326; color: #fff; gap: 10px">See all {g.count} {g.name} posts<span aria-hidden="true">→</span></a><a href="/posts/" class="btn" style="border: 2px solid #1d2326; color: #1d2326">Browse everything</a></>
+  : <a href="/posts/" class="btn" style="background: #1d2326; color: #fff; gap: 10px">Browse all {posts.length} posts<span aria-hidden="true">→</span></a>}
+</div>
 </div>
 ))}
 </div>

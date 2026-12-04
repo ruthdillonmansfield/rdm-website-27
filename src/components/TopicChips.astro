@@ -1,9 +1,9 @@
 ---
 // The rabbit-hole chips: links to each category, with the current one filled in.
-import { TOPICS, TOPIC_NAMES } from '../data/site';
+import { TOPICS, LISTED_TOPICS } from '../data/site';
 interface Props { current?: string }
 const { current = 'All' } = Astro.props;
-const items = [{ label: 'All', href: '/posts/' }, ...TOPIC_NAMES.map((t) => ({ label: t, href: `/categories/${TOPICS[t].slug}/` }))];
+const items = [{ label: 'All', href: '/posts/' }, ...LISTED_TOPICS.map((t) => ({ label: t, href: `/categories/${TOPICS[t].slug}/` }))];
 ---
 <nav aria-label="Pick a rabbit hole" style="display: flex; gap: 8px; flex-wrap: wrap">
 {items.map((i) => <a href={i.href} class:list={['chip', { 'chip-on': i.label === current }]} aria-current={i.label === current ? 'page' : undefined} style="text-decoration: none; display: inline-flex; align-items: center">{i.label}</a>)}

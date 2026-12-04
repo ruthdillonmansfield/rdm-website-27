@@ -47,7 +47,7 @@ As we will see, _de re_ modality flouts extensionalism.
 
 Quine distinguished between three grades of "modal involvement" within sentences. The first is unproblematic. The second can be reduced to the first. But the third is unacceptable.
 
-Why? Spoiler! It turns out that the third type requires essentialism. \***\*\*\*\*\*\*\***\*\*\*\*\***\*\*\*\*\*\*\***
+Why? Spoiler! It turns out that the third type requires essentialism.
 
 Quine considers the three grades by considering three formulations of the mathematical claim that:
 

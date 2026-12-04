@@ -36,7 +36,7 @@ a{color:#1E6B5C}a:hover{color:#BA2B4A}
 @media (prefers-reduced-motion:reduce){.rip,.rip2{animation:none}}
 .tl-date-m{display:none}
 .m-only{display:none}
-.pager a,.pager span.num{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;font-weight:600;text-decoration:none;color:#1d2326}
+.pager .num{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;font-weight:600;text-decoration:none;color:#1d2326}
 .pager a.num:hover{background:#F3F7F0}
 @container page (max-width:767px){
 .rail{padding-left:20px!important;padding-right:20px!important}

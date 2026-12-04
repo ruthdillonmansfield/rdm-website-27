@@ -85,7 +85,7 @@ const jsonLd = [
 </div>
 {d.cover && (
 <div class="rail" style="margin-top: 40px">
-<figure style="margin: 0"><Image src={d.cover} alt={d.coverAlt} class="cover" widths={[640, 960, 1280, 1680]} sizes="(min-width: 1120px) 1056px, 100vw" loading="eager" fetchpriority="high" style="width: 100%; height: auto; aspect-ratio: 21 / 9; object-fit: cover; border-radius: 12px; display: block" />{d.coverCredit && <figcaption style="font-size: 14px; color: #5E6E74; margin-top: 10px">{d.coverCredit}</figcaption>}</figure>
+<figure style="margin: 0"><Image src={d.cover} alt={d.coverAlt} class="cover" widths={[640, 960, 1280, 1680]} sizes="(min-width: 1120px) 1056px, 100vw" loading="lazy" style="width: 100%; height: auto; aspect-ratio: 21 / 9; object-fit: cover; border-radius: 12px; display: block" />{d.coverCredit && <figcaption style="font-size: 14px; color: #5E6E74; margin-top: 10px">{d.coverCredit}</figcaption>}</figure>
 </div>
 )}
 <div class="rail grid" style="margin-top: 56px">

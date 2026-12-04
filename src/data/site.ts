@@ -30,9 +30,9 @@ export const TOPIC_INTROS: Record<string, string> = {
   Science: '{n} posts on the universe, the very small and the very big, and everything in between that I find hard to stop reading about.',
   Business: '{n} posts on growth, start-ups, SEO and the metrics that actually matter.',
   Tech: '{n} posts on code, the web and building things, mostly from my engineering days.',
-  Equality: '{n} posts on inclusion, representation and doing better by each other.',
-  Careers: '{n} posts on managing, being managed and finding your way in tech.',
-  General: '{n} posts that refused to fit anywhere else.',
+  Equality: '{n} posts on inclusion, representation, identity and doing better by each other, at work and beyond.',
+  Careers: '{n} posts on managing people, being managed, getting into tech and finding your way once you\'re there.',
+  General: '{n} posts that refused to fit anywhere else in my corner of curiosity, but that I still wanted to keep.',
 };
 export const TOPIC_NAMES = Object.keys(TOPICS) as Topic[];
 

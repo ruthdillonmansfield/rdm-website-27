@@ -59,7 +59,7 @@ Before I got into reading fancy graphs, I had a reasonably simple strategy which
 
 Every trade has a winner and a loser. Experienced traders are far better at winning. As an amateur, you're a tiny fish in a huge pond and you are probably going to make the wrong choices. Someone else is there to benefit from those choices. As soon as I started trying to play the game, I started losing.
 
-# What I do differently now
+## What I do differently now
 
 ## Trade like I'm stupid
 

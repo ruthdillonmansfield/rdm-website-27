@@ -17,7 +17,7 @@ coverCredit: McGovern Institute, MIT
 rabbitHole:
   similar: could-ai-ever-be-sentient
   vaguelySimilar: integrated-information-theory
-  different: seven-ways-that-you-are-biased
+  different: what-is-toxic-positivity
 ---
 
 Hello, fellow explorers of the mind...

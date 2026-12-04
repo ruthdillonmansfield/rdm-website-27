@@ -16,8 +16,8 @@ updated: '2023-09-21'
 cover: ./angry-at-computer.jpg
 coverAlt: ''
 rabbitHole:
-  similar: rethinking-ethical-obligations-as-developers
-  vaguelySimilar: seven-ways-that-you-are-biased
+  similar: seo-for-web-developers
+  vaguelySimilar: why-you-should-read-black-and-british-by-david-olusoga
   different: the-special-composition-question
 ---
 

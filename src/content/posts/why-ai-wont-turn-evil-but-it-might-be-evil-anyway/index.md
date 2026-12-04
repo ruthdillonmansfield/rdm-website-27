@@ -14,7 +14,7 @@ cover: ./evil-ai.jpg
 coverAlt: ''
 rabbitHole:
   similar: could-ai-ever-be-sentient
-  vaguelySimilar: rethinking-ethical-obligations-as-developers
+  vaguelySimilar: integrated-information-theory
   different: aeo-and-geo
 ---
 

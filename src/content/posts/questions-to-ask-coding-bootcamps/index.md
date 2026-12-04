@@ -13,8 +13,8 @@ date: '2022-09-09'
 cover: ./codingbootcamp.jpeg
 coverAlt: ''
 rabbitHole:
-  similar: pair-programming-what-is-it
-  vaguelySimilar: writing-the-perfect-junior-developer-cv
+  similar: how-i-built-battleships-in-react
+  vaguelySimilar: seo-for-web-developers
   different: the-optimal-stopping-problem
 ---
 

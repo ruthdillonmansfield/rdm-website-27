@@ -14,7 +14,7 @@ coverAlt: ''
 rabbitHole:
   similar: an-existence-monist-replies-to-incredulous-stare
   vaguelySimilar: quine-on-de-re-modality
-  different: how-to-be-a-great-pair-programmer
+  different: questions-to-ask-coding-bootcamps
 ---
 
 _This post assumes prior knowledge of philosophical vocabulary and concepts._

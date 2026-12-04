@@ -12,8 +12,8 @@ date: '2022-10-24'
 cover: ./techdebt.jpeg
 coverAlt: ''
 rabbitHole:
-  similar: how-to-be-a-great-pair-programmer
-  vaguelySimilar: how-i-built-battleships-in-react
+  similar: how-i-built-battleships-in-react
+  vaguelySimilar: seo-for-web-developers
   different: the-ship-of-theseus
 ---
 

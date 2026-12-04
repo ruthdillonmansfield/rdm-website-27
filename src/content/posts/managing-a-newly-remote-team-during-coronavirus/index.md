@@ -10,8 +10,8 @@ date: '2020-03-25'
 cover: ./remote-working.jpg
 coverAlt: ''
 rabbitHole:
-  similar: writing-company-mission-and-vision-statements
-  vaguelySimilar: six-things-i-wish-i-knew-as-a-new-manager
+  similar: six-things-i-wish-i-knew-as-a-new-manager
+  vaguelySimilar: what-is-toxic-positivity
   different: book-review-immune-philipp-dettmer
 ---
 

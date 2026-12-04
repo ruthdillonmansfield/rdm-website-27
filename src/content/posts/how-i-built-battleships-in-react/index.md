@@ -13,7 +13,7 @@ cover: ./cover4.png
 coverAlt: ''
 rabbitHole:
   similar: a-short-guide-to-technical-debt
-  vaguelySimilar: 5-scheduling-algorithms
+  vaguelySimilar: questions-to-ask-coding-bootcamps
   different: what-is-an-object
 ---
 

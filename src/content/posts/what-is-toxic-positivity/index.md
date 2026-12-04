@@ -14,7 +14,7 @@ cover: ./good-vibes-only.jpg
 coverCredit: 'Photo: Victor on Unsplash'
 coverAlt: 'A neon sign reading good vibes only'
 rabbitHole:
-  similar: seven-ways-that-you-are-biased
+  similar: why-you-should-read-black-and-british-by-david-olusoga
   vaguelySimilar: six-things-i-wish-i-knew-as-a-new-manager
   different: welcome-to-the-multiverse
 ---

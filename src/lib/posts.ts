@@ -29,11 +29,16 @@ export function related(post: Post, all: Post[], n = 2): Post[] {
 // different = from another category. Philosophy and Science readers get a good post from outside those two
 // (where most favourites live); everyone else gets one of the Surprise me favourites.
 const FAVE_HEAVY = ['Philosophy', 'Science'];
-export function rabbitHole(post: Post, all: Post[]): { label: string; post: Post }[] {
+// Only suggest posts from 2020 onwards, unless they're one of the Surprise me favourites.
+export const suggestable = (p: Post) => p.data.date.getFullYear() >= 2020 || SURPRISE.includes(p.data.slug);
+
+export function rabbitHole(post: Post, everything: Post[]): { label: string; post: Post }[] {
+  const all = everything.filter((p) => p.id === post.id || suggestable(p));
   const find = (slug?: string) => {
     if (!slug) return undefined;
-    const p = all.find((x) => x.data.slug === slug);
+    const p = everything.find((x) => x.data.slug === slug);
     if (!p) throw new Error(`rabbitHole in "${post.data.slug}" points at "${slug}", which isn't a published post`);
+    if (!suggestable(p)) throw new Error(`rabbitHole in "${post.data.slug}" points at "${slug}", which is from before 2020 and not a favourite. Pick another, or add it to SURPRISE.`);
     return p;
   };
   const chosen = post.data.rabbitHole ?? {};

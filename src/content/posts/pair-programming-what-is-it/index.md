@@ -10,8 +10,8 @@ date: '2019-04-18'
 cover: ./nc-pair-programming.jpg
 coverAlt: ''
 rabbitHole:
-  similar: how-to-be-a-great-pair-programmer
-  vaguelySimilar: questions-to-ask-coding-bootcamps
+  similar: questions-to-ask-coding-bootcamps
+  vaguelySimilar: six-things-i-wish-i-knew-as-a-new-manager
   different: what-is-art
 ---
 

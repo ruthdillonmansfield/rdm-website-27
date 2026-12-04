@@ -13,8 +13,8 @@ date: '2020-08-04'
 cover: ./black-and-british.jpeg
 coverAlt: ''
 rabbitHole:
-  similar: seven-ways-that-you-are-biased
-  vaguelySimilar: 6-fantastic-non-fiction-books-for-curious-people
+  similar: what-is-toxic-positivity
+  vaguelySimilar: book-review-immune-philipp-dettmer
   different: what-will-happen-when-betelgeuse-goes-supernova
 ---
 

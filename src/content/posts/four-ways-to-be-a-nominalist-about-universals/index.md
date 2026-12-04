@@ -13,7 +13,7 @@ coverAlt: ''
 rabbitHole:
   similar: how-to-argue-numbers-dont-exist
   vaguelySimilar: what-is-the-buddhist-concept-of-emptiness
-  different: writing-company-mission-and-vision-statements
+  different: what-growth-marketing-is-not
 ---
 
 _This post assumes prior knowledge of philosophical vocabulary and concepts._

@@ -11,7 +11,7 @@ cover: ./attention-economy.jpg
 coverAlt: ''
 rabbitHole:
   similar: what-growth-marketing-is-not
-  vaguelySimilar: rethinking-ethical-obligations-as-developers
+  vaguelySimilar: why-ai-wont-turn-evil-but-it-might-be-evil-anyway
   different: what-is-art
 ---
 

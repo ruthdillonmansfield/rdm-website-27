@@ -10,8 +10,8 @@ date: '2017-12-13'
 cover: ./spread-operator.jpeg
 coverAlt: ''
 rabbitHole:
-  similar: making-friends-with-errors
-  vaguelySimilar: why-you-must-learn-vuejs-in-2018
+  similar: how-i-built-battleships-in-react
+  vaguelySimilar: a-short-guide-to-technical-debt
   different: what-is-paraconsistent-logic
 ---
 

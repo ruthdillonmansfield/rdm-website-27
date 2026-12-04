@@ -12,8 +12,8 @@ date: '2020-03-15'
 cover: ./leaf-growing.jpg
 coverAlt: ''
 rabbitHole:
-  similar: 5-scheduling-algorithms
-  vaguelySimilar: managing-a-newly-remote-team-during-coronavirus
+  similar: managing-a-newly-remote-team-during-coronavirus
+  vaguelySimilar: what-is-toxic-positivity
   different: what-is-consciousness
 ---
 

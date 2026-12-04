@@ -13,8 +13,8 @@ cover: ./error-image.jpg
 coverAlt: ''
 canonical: https://blog.northcoders.com/making-friends-with-errors-in-your-code
 rabbitHole:
-  similar: javascript-the-spread-operator
-  vaguelySimilar: how-to-be-a-great-pair-programmer
+  similar: a-short-guide-to-technical-debt
+  vaguelySimilar: how-i-built-battleships-in-react
   different: anything-follows-from-a-contradiction
 ---
 

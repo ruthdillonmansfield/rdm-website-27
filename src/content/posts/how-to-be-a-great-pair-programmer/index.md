@@ -11,7 +11,7 @@ cover: ./pairing-groups.png
 coverAlt: ''
 canonical: https://blog.northcoders.com/how-to-be-a-great-pair-programmer
 rabbitHole:
-  similar: pair-programming-what-is-it
+  similar: a-short-guide-to-technical-debt
   vaguelySimilar: six-things-i-wish-i-knew-as-a-new-manager
   different: the-special-composition-question
 ---

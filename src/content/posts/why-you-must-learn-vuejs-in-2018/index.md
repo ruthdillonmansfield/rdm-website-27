@@ -13,7 +13,7 @@ coverAlt: ''
 canonical: https://blog.northcoders.com/whats-all-the-fuss-vuejs
 rabbitHole:
   similar: how-i-built-battleships-in-react
-  vaguelySimilar: javascript-the-spread-operator
+  vaguelySimilar: a-short-guide-to-technical-debt
   different: what-is-antimatter
 ---
 

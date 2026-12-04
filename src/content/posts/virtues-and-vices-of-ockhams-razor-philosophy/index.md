@@ -11,7 +11,7 @@ coverAlt: ''
 rabbitHole:
   similar: meaning-and-truthmakers-in-existence-monism
   vaguelySimilar: welcome-to-the-multiverse
-  different: the-attention-economy
+  different: a-short-guide-to-technical-debt
 ---
 
 Most people have heard of Ockham's Razor. Many accept this principle without ever interrogating it.

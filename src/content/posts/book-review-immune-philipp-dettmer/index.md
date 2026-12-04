@@ -12,7 +12,7 @@ cover: ./immune.jpeg
 coverAlt: ''
 rabbitHole:
   similar: how-long-will-life-be-possible-for
-  vaguelySimilar: 6-fantastic-non-fiction-books-for-curious-people
+  vaguelySimilar: why-you-should-read-black-and-british-by-david-olusoga
   different: managing-a-newly-remote-team-during-coronavirus
 ---
 

@@ -13,7 +13,7 @@ coverAlt: ''
 rabbitHole:
   similar: what-is-an-object
   vaguelySimilar: an-existence-monist-replies-to-incredulous-stare
-  different: 6-fantastic-non-fiction-books-for-curious-people
+  different: why-eeat-matters
 ---
 
 "Imagine you're holding a pen in your hand. How many objects do you have in the palm of your hand?"

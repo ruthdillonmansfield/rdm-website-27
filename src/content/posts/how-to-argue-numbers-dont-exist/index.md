@@ -15,7 +15,7 @@ coverCredit: 'Photo: Annie Spratt on Unsplash'
 rabbitHole:
   similar: do-numbers-exist
   vaguelySimilar: four-ways-to-be-a-nominalist-about-universals
-  different: 5-scheduling-algorithms
+  different: how-start-ups-should-use-cac-ltv-metrics
 ---
 
 _This post assumes prior knowledge of philosophical vocabulary and concepts._

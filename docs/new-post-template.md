@@ -15,6 +15,7 @@ coverAlt: Describe the cover image for people who can't see it
 # canonical: https://example.com/original  # only if it was first published somewhere else
 # draft: true                   # hides the post from the site
 # The three posts at the bottom. Leave any out and it's picked for you. Use post slugs.
+# Only posts from 2020 onwards, or ones in the Surprise me list (SURPRISE in src/data/site.ts).
 # rabbitHole:
 #   similar: the-special-composition-question      # a close match from the same category
 #   vaguelySimilar: integrated-information-theory  # shares a theme or tag, any category

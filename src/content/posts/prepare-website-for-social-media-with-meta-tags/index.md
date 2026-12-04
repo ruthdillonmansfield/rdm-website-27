@@ -13,7 +13,7 @@ cover: ./social-meta.jpeg
 coverAlt: ''
 rabbitHole:
   similar: seo-for-web-developers
-  vaguelySimilar: the-attention-economy
+  vaguelySimilar: aeo-and-geo
   different: is-photography-really-art-scruton
 ---
 

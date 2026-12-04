@@ -1,0 +1,42 @@
+import { defineCollection } from 'astro:content';
+import { glob } from 'astro/loaders';
+import { z } from 'astro/zod';
+import { TOPIC_NAMES } from './data/site';
+
+// Every post's frontmatter is checked against this when the site builds.
+// A missing description, unknown topic or bad date stops the build.
+const posts = defineCollection({
+  loader: glob({ pattern: '*/index.md', base: './src/content/posts', generateId: ({ data }) => String(data.slug) }),
+  schema: ({ image }) => z.object({
+    title: z.string().min(5),
+    slug: z.string().regex(/^[a-z0-9-]+$/, 'lowercase letters, numbers and hyphens only'),
+    description: z.string().min(50).max(300),
+    seoTitle: z.string().max(70).optional(),
+    seoDescription: z.string().max(170).optional(),
+    topic: z.enum(TOPIC_NAMES as [string, ...string[]]),
+    tags: z.array(z.string()).default([]),
+    date: z.coerce.date(),
+    updated: z.coerce.date().optional(),
+    cover: image().optional(),
+    coverAlt: z.string().default(''),
+    coverCredit: z.string().optional(),
+    canonical: z.string().url().optional(),
+    draft: z.boolean().default(false),
+  }),
+});
+
+const projects = defineCollection({
+  loader: glob({ pattern: '*/index.md', base: './src/content/projects' }),
+  schema: ({ image }) => z.object({
+    title: z.string(),
+    description: z.string(),
+    date: z.coerce.date(),
+    tags: z.array(z.string()).default([]),
+    cover: image().optional(),
+    coverAlt: z.string().default(''),
+    url: z.string().url().optional(),
+    repo: z.string().url().optional(),
+  }),
+});
+
+export const collections = { posts, projects };

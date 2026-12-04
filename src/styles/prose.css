@@ -1,0 +1,57 @@
+/* Post body. Matches the "Blog post" mockup. */
+.post-body{font-size:19px;line-height:1.75;color:#1d2326;overflow-wrap:break-word}
+.post-body>*{margin:0 0 22px}
+.post-body>p:first-child{font-family:'Fraunces','Fraunces fallback',Georgia,serif;font-size:24px;line-height:1.45;font-weight:500;letter-spacing:-0.01em;color:#2B1630}
+.post-body>p:first-child strong{font-weight:500}
+.post-body h2{margin:48px 0 16px;font-size:34px;line-height:1.15;scroll-margin-top:24px}
+.post-body h3{margin:36px 0 12px;font-size:26px;line-height:1.2;scroll-margin-top:24px}
+.post-body h4{margin:28px 0 10px;font-size:20px;line-height:1.3;font-family:'Instrument Sans',sans-serif;font-weight:700}
+.post-body :is(h2,h3,h4) strong{font-weight:inherit}
+.post-body ul,.post-body ol{padding-left:24px;display:flex;flex-direction:column;gap:12px}
+.post-body li>ul,.post-body li>ol{margin-top:12px}
+.post-body li::marker{color:#BA2B4A}
+.post-body a{color:#1E6B5C;text-decoration-thickness:1.5px}
+.post-body a:hover{color:#BA2B4A}
+.post-body img{width:100%;height:auto;border-radius:12px;display:block}
+.post-body hr{border:0;border-top:1.5px solid #e1e8e5;margin:40px 0}
+/* plain markdown quotes */
+.post-body blockquote{margin:28px 0;padding:4px 0 4px 22px;border-left:3px solid #BA2B4A;color:#2B1630}
+.post-body blockquote p{margin:0 0 12px}.post-body blockquote p:last-child{margin:0}
+.post-body blockquote+p>em:only-child,.post-body blockquote+p>:is(em,i):only-child{color:#5E6E74;font-size:16px}
+/* :::quote, the big pull quote */
+.post-body blockquote.pull{margin:40px 0;padding:0;border:0;font-family:'Fraunces','Fraunces fallback',Georgia,serif;font-size:30px;line-height:1.3;font-weight:500;color:#BA2B4A;letter-spacing:-0.015em}
+.post-body .pull-cite{margin-top:12px!important;font:600 16px/1.4 'Instrument Sans',sans-serif;letter-spacing:0;color:#5E6E74}
+.post-body .pull-cite::before{content:'— '}
+/* :::key, the key-info box */
+.post-body .keybox{margin:36px 0;background:#F3F7F0;border-radius:16px;padding:26px 28px;border-left:4px solid #1E6B5C}
+.post-body .keybox>*{margin:0 0 12px}.post-body .keybox>*:last-child{margin:0}
+.post-body .keybox-label{display:inline-flex;align-items:center;gap:8px;padding:5px 13px 5px 10px;border-radius:999px;background:#E2F2EC;color:#1E6B5C;font:600 14px/1.2 'Instrument Sans',sans-serif}
+.post-body .keybox-label::before{content:'';width:7px;height:7px;border-radius:50%;background:#1E6B5C}
+/* :hl[...] */
+.post-body .hl{background:linear-gradient(transparent 58%,#FFD9C7 58%);font-weight:600;color:inherit}
+/* figures and captions */
+.post-body .fig{margin:36px 0}
+.post-body figcaption,.post-body .caption{font-size:14px;line-height:1.5;color:#5E6E74;margin-top:10px}
+.post-body .credit{display:block;font-size:13px;color:#8a969a;margin-top:2px}
+.post-body .video{position:relative;aspect-ratio:16/9;margin:36px 0}
+.post-body .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px}
+/* code */
+.post-body code{font:0.88em/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:#F3F7F0;border-radius:5px;padding:2px 6px}
+.post-body pre{font-size:15px;line-height:1.6;border-radius:12px;padding:20px 22px;overflow-x:auto;border:1.5px solid #e1e8e5;background:#FBFCFA!important}
+.post-body pre code{background:none;padding:0;font-size:inherit}
+/* tables */
+.post-body table{width:100%;border-collapse:collapse;font-size:16px;display:block;overflow-x:auto}
+.post-body th,.post-body td{border-bottom:1.5px solid #e1e8e5;padding:10px 12px;text-align:left;vertical-align:top}
+.post-body th{font-weight:700;background:#F3F7F0}
+/* old embedded tweets, shown as quotes */
+.post-body .twitter-tweet{border-left:3px solid #4A585D;font-size:17px}
+.post-body iframe{max-width:100%}
+/* in-post ad slot: space is reserved so nothing jumps */
+.ad-slot{margin:40px 0;min-height:280px;background:#FAFBFA;border-radius:12px;display:flex;align-items:center;justify-content:center;flex-direction:column}
+.ad-slot::before{content:'Advertisement';font-size:12px;color:#8a969a;margin-bottom:6px}
+@container page (max-width:767px){
+.post-body h2{font-size:28px}
+.post-body>p:first-child{font-size:21px}
+.post-body blockquote.pull{font-size:25px}
+.post-body .keybox{padding:22px 20px}
+}

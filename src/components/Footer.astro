@@ -1,0 +1,41 @@
+---
+interface Props { compact?: boolean }
+const { compact = false } = Astro.props;
+const year = new Date().getFullYear();
+---
+<footer id="contact" style="position: relative; background: #141B33; color: #fff; overflow: hidden">
+<svg viewBox="0 0 1440 360" preserveAspectRatio="xMidYMax slice" aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: 360px; display: block">
+<defs><linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141B33"></stop><stop offset="1" stop-color="#5B3F72"></stop></linearGradient>
+<linearGradient id="nlake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1D3550"></stop><stop offset="1" stop-color="#0B1426"></stop></linearGradient><clipPath id="footclip"><rect x="-5000" y="220" width="20000" height="5000"/></clipPath></defs>
+<rect width="1440" height="220" fill="url(#dusk)"></rect>
+<circle cx="1120" cy="70" r="22" fill="#F4EBD0"></circle>
+<circle cx="300" cy="40" r="1.6" fill="#fff"></circle><circle cx="520" cy="90" r="1.2" fill="#fff"></circle><circle cx="860" cy="30" r="1.4" fill="#fff"></circle><circle cx="1300" cy="120" r="1.2" fill="#fff"></circle><circle cx="160" cy="130" r="1.2" fill="#fff"></circle>
+<polygon points="380,220 570,90 570,220" fill="#2A4562"></polygon><polygon points="570,90 760,220 570,220" fill="#3A5A78"></polygon>
+<polygon points="740,220 900,120 900,220" fill="#2E4C68"></polygon><polygon points="900,120 1070,220 900,220" fill="#41637F"></polygon>
+<polygon points="0,60 640,220 0,220" fill="#1E3A4C"></polygon><polygon points="1440,40 1440,220 790,220" fill="#183244"></polygon>
+<rect y="220" width="1440" height="140" fill="url(#nlake)"></rect>
+<g class="rip2"><g clip-path="url(#footclip)"><g opacity="0.3" transform="translate(0,440) scale(1,-1)">
+<circle cx="1120" cy="70" r="22" fill="#F4EBD0"></circle>
+<polygon points="380,220 570,90 570,220" fill="#2A4562"></polygon>
+<polygon points="570,90 760,220 570,220" fill="#3A5A78"></polygon>
+<polygon points="740,220 900,120 900,220" fill="#2E4C68"></polygon>
+<polygon points="900,120 1070,220 900,220" fill="#41637F"></polygon>
+<polygon points="0,60 640,220 0,220" fill="#1E3A4C"></polygon>
+<polygon points="1440,40 1440,220 790,220" fill="#183244"></polygon>
+</g></g></g>
+</svg>
+<div class="rail grid" style="position: relative; padding-top: 96px; padding-bottom: 300px">
+<div class="t-main" style="grid-column: 1 / span 7">
+<span class="tag" style="background: rgba(255,255,255,0.12); color: #fff"><span class="dot" style="background: #F4B6C2"></span>Contact</span>
+<h2 style="margin: 0 0 14px; font-size: 46px; line-height: 1.08">Say hello</h2>
+<p style="margin: 0 0 28px; font-size: 18px; line-height: 1.6; color: #E3E6F0">Whether it's about growth, or you think I've got the Ship of Theseus all wrong, I'd love to hear from you.</p>
+<div style="display: flex; gap: 12px; flex-wrap: wrap">
+<a href="/contact/" class="btn" style="background: #fff; color: #141B33">Get in touch</a>
+<a href="https://www.linkedin.com/in/ruthdillonmansfield/" class="btn" style="border: 2px solid #fff; color: #fff">LinkedIn</a>
+</div>
+</div>
+</div>
+<div class="rail" style="position: relative; padding-bottom: 28px; display: flex; flex-wrap: wrap; gap: 20px; font-size: 15px; color: #C9D0E0">
+<span>© {year} Ruth Dillon-Mansfield</span><a href="/privacy/" style="color: #fff">Privacy</a><a href="/terms/" style="color: #fff">Terms</a>
+</div>
+</footer>

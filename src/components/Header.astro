@@ -1,0 +1,31 @@
+---
+import { Image } from 'astro:assets';
+import avatar from '../assets/avatar.png';
+interface Props { current?: string; onDark?: boolean }
+const { current, onDark = false } = Astro.props;
+const nav = [
+  { key: 'about', href: '/about/', label: 'About' },
+  { key: 'writing', href: '/posts/', label: 'Writing' },
+  { key: 'contact', href: '/contact/', label: 'Contact' },
+];
+const ink = onDark ? '#fff' : '#1d2326';
+---
+<header class:list={['site-hdr', { 'hdr-dark': onDark }]}>
+<div class="rail" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding-top: 20px; padding-bottom: 20px">
+<a href="/" style={`display: flex; align-items: center; gap: 12px; text-decoration: none; color: ${ink}`}>
+<Image src={avatar} alt="" width={44} height={44} loading="eager" style="width: 44px; height: 44px; border-radius: 50%; display: block; box-shadow: 0 0 0 3px rgba(255,255,255,0.7)" />
+<span class="wm" style="font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 19px; letter-spacing: -0.01em">Ruth Dillon-Mansfield</span>
+<span class="wm-s">Ruth</span>
+</a>
+<nav aria-label="Main" class="nav" style="display: flex; gap: 28px; flex-wrap: wrap; font-weight: 600; font-size: 16px">
+{nav.map((n) => n.key === current
+  ? <a href={n.href} aria-current="page" style={`color: ${ink}; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px`}>{n.label}</a>
+  : <a href={n.href} style={`color: ${ink}; text-decoration: none`}>{n.label}</a>)}
+</nav>
+<button type="button" class="mbtn" aria-expanded="false" aria-controls="site-menu"><span class="mbtn-label">Menu</span><span class="ico" aria-hidden="true"><i></i><i></i></span></button>
+</div>
+</header>
+<style is:global>
+.site-hdr{position:absolute;top:0;left:0;right:0;z-index:5}
+.site-hdr.hdr-on{position:fixed;z-index:50}
+</style>

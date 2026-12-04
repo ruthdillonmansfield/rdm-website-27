@@ -1,0 +1,26 @@
+# Search titles, meta descriptions and share images for every page that isn't a blog post.
+# Posts keep theirs in their own frontmatter.
+home:
+  title: Ruth Dillon-Mansfield | Growth Partner and Curious Writer
+  description: I help tech start-ups and scale-ups grow, and write about whatever I can't stop thinking about, from consciousness to the multiverse.
+about:
+  title: About Ruth Dillon-Mansfield
+  description: Growth partner to tech start-ups and scale-ups, with a technical background, years of leading growth from scratch to exit, and a philosophy degree.
+writing:
+  title: My Corner of Curiosity | Ruth Dillon-Mansfield
+  description: An eclectic blog about philosophy, science, business and tech. Pick a rabbit hole, or let me pick one for you.
+code:
+  title: Things I've Built | Ruth Dillon-Mansfield
+  description: Older code projects I've kept up for posterity, from Battleships and Minesweeper to odds calculators.
+contact:
+  title: Contact Ruth Dillon-Mansfield
+  description: Say hello. Whether it's about growth, or you think I've got the Ship of Theseus all wrong, I'd love to hear from you.
+privacy:
+  title: Privacy Policy | Ruth Dillon-Mansfield
+  description: How ruth-dm.co.uk collects, uses and protects your information, including cookies, analytics and advertising.
+terms:
+  title: Terms of Use | Ruth Dillon-Mansfield
+  description: The terms that apply when you use ruth-dm.co.uk.
+notFound:
+  title: Page not found | Ruth Dillon-Mansfield
+  description: This page has wandered off the path.

@@ -1,0 +1,20 @@
+---
+import { Image } from 'astro:assets';
+import type { CollectionEntry } from 'astro:content';
+import Tag from './Tag.astro';
+import { TOPICS, type Topic } from '../data/site';
+import { formatDate } from '../lib/dates';
+interface Props { post: CollectionEntry<'posts'>; showTitle?: boolean; eager?: boolean; class?: string; sizes?: string }
+const { post, showTitle = true, eager = false, class: cls, sizes = '(min-width: 1100px) 340px, (min-width: 768px) 45vw, 100vw' } = Astro.props;
+const d = post.data;
+const t = TOPICS[d.topic as Topic];
+---
+<a href={`/posts/${d.slug}/`} class:list={['post', cls]} data-topic={d.topic}>
+{d.cover
+  ? <Image class="pic" src={d.cover} alt="" widths={[360, 540, 720]} sizes={sizes} loading={eager ? 'eager' : 'lazy'} style="width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 10px; display: block" />
+  : <div class="pic" style={`aspect-ratio: 16 / 10; border-radius: 10px; background: ${t.tint}; display: flex; align-items: flex-end; padding: 22px`}><span style={`font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 26px; line-height: 1.15; letter-spacing: -0.02em; color: ${t.color}`}>{d.title}</span></div>}
+<Tag topic={d.topic} small />
+{showTitle && <h3 style="margin: 0; font-size: 23px; line-height: 1.22">{d.title}</h3>}
+<p style="margin: 0; font-size: 16px; line-height: 1.5; color: #3d474b">{d.description}</p>
+<span style="font-size: 14px; color: #5E6E74">{formatDate(d.updated ?? d.date)}</span>
+</a>

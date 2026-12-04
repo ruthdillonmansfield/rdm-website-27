@@ -1,0 +1,9 @@
+---
+import { TOPICS, type Topic } from '../data/site';
+interface Props { topic: Topic | string; small?: boolean; href?: string }
+const { topic, small = false, href } = Astro.props;
+const t = TOPICS[topic as Topic] ?? TOPICS.General;
+const style = `margin: 0; align-self: flex-start; background: ${t.tint}; color: ${t.color}` + (small ? '; font-size: 13px; padding: 4px 12px 4px 9px' : '');
+const Tag = href ? 'a' : 'span';
+---
+<Tag class="tag" href={href} style={style + (href ? '; text-decoration: none' : '')}><span class="dot" style={`background: ${t.color}`}></span>{topic}</Tag>

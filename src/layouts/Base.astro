@@ -1,0 +1,120 @@
+---
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import MobileMenu from '../components/MobileMenu.astro';
+import Footer from '../components/Footer.astro';
+import { SITE } from '../data/site';
+
+interface Props {
+  title: string;
+  description: string;
+  path?: string; // canonical path, with trailing slash
+  canonical?: string; // full URL override (cross-posted articles)
+  image?: string; // share image path or URL
+  imageAlt?: string;
+  type?: 'website' | 'article';
+  published?: Date;
+  modified?: Date;
+  section?: string;
+  tags?: string[];
+  jsonLd?: object[];
+  noindex?: boolean;
+  current?: string;
+  footer?: boolean;
+  headerDark?: boolean;
+}
+const {
+  title, description, path = Astro.url.pathname, canonical, image = '/og/default.png', imageAlt,
+  type = 'website', published, modified, section, tags = [], jsonLd = [], noindex = false,
+  current, footer = true, headerDark = false,
+} = Astro.props;
+const canonicalUrl = canonical ?? new URL(path, SITE.url).href;
+const imageUrl = new URL(image, SITE.url).href;
+const consentRegions = ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'];
+const consent = `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}window.gtag=window.gtag||gtag;
+gtag('consent','default',{analytics_storage:'granted',ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',functionality_storage:'granted',security_storage:'granted'});
+gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',region:${JSON.stringify(consentRegions)},wait_for_update:500});
+gtag('js',new Date());gtag('config','${SITE.ga4}',{anonymize_ip:true});`;
+---
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>{title}</title>
+<meta name="description" content={description} />
+<link rel="canonical" href={canonicalUrl} />
+{noindex && <meta name="robots" content="noindex" />}
+<link rel="preload" href="/fonts/fraunces-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/fonts/instrument-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="icon" href="/favicon.ico" sizes="32x32" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="alternate" type="application/rss+xml" title="Ruth Dillon-Mansfield" href="/rss.xml" />
+<meta name="theme-color" content="#F2546A" />
+<meta property="og:site_name" content={SITE.name} />
+<meta property="og:locale" content="en_GB" />
+<meta property="og:type" content={type} />
+<meta property="og:title" content={title} />
+<meta property="og:description" content={description} />
+<meta property="og:url" content={canonicalUrl} />
+<meta property="og:image" content={imageUrl} />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+{imageAlt && <meta property="og:image:alt" content={imageAlt} />}
+{published && <meta property="article:published_time" content={published.toISOString()} />}
+{modified && <meta property="article:modified_time" content={modified.toISOString()} />}
+{section && <meta property="article:section" content={section} />}
+{tags.map((t) => <meta property="article:tag" content={t} />)}
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={title} />
+<meta name="twitter:description" content={description} />
+<meta name="twitter:image" content={imageUrl} />
+<meta name="google-adsense-account" content={SITE.adsenseClient} />
+{jsonLd.map((d) => <script type="application/ld+json" set:html={JSON.stringify(d)} />)}
+<script is:inline set:html={consent} />
+<script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${SITE.ga4}`}></script>
+<script is:inline async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${SITE.adsenseClient}`} crossorigin="anonymous"></script>
+</head>
+<body>
+<div class="page">
+<a class="skip" href="#main">Skip to content</a>
+<MobileMenu current={current} />
+<Header current={current} onDark={headerDark} />
+<main id="main">
+<slot />
+</main>
+{footer && <Footer />}
+</div>
+<script>
+  const btn = document.querySelector<HTMLButtonElement>('.mbtn');
+  const sheet = document.getElementById('site-menu');
+  const hdr = document.querySelector<HTMLElement>('.site-hdr');
+  if (btn && sheet && hdr) {
+    const label = btn.querySelector('.mbtn-label');
+    let timer: number | undefined;
+    const set = (open: boolean) => {
+      clearTimeout(timer);
+      btn.classList.toggle('on', open);
+      hdr.classList.toggle('hdr-on', open);
+      btn.setAttribute('aria-expanded', String(open));
+      if (label) label.textContent = open ? 'Close' : 'Menu';
+      document.documentElement.style.overflow = open ? 'hidden' : '';
+      if (open) {
+        sheet.hidden = false;
+        requestAnimationFrame(() => requestAnimationFrame(() => sheet.classList.add('on')));
+        sheet.querySelector<HTMLElement>('a')?.focus({ preventScroll: true });
+      } else {
+        sheet.classList.remove('on');
+        timer = window.setTimeout(() => { sheet.hidden = true; }, 600);
+      }
+    };
+    btn.addEventListener('click', () => set(!btn.classList.contains('on')));
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && btn.classList.contains('on')) { set(false); btn.focus(); }
+    });
+    matchMedia('(min-width: 768px)').addEventListener('change', (e) => { if (e.matches) set(false); });
+  }
+</script>
+</body>
+</html>

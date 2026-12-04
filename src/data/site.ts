@@ -1,0 +1,49 @@
+// Site-wide settings. Change these here and every page picks them up.
+export const SITE = {
+  url: 'https://ruth-dm.co.uk',
+  name: 'Ruth Dillon-Mansfield',
+  shortName: 'Ruth',
+  tagline: 'Growth partner to tech start-ups and scale-ups.',
+  linkedin: 'https://www.linkedin.com/in/ruthdillonmansfield/',
+  ga4: 'G-G2TJKB5RYW',
+  adsenseClient: 'ca-pub-9909375514975052',
+  // The display ad unit used inside posts. Leave empty to show no in-post ads.
+  adsenseSlot: '',
+  postsPerPage: 12,
+};
+
+// The seven categories. Colours are the dot/text colour and the tint behind it.
+export const TOPICS = {
+  Philosophy: { slug: 'philosophy', color: '#BA2B4A', tint: '#FBE9EC' },
+  Science: { slug: 'science', color: '#A8366A', tint: '#F8E6EF' },
+  Business: { slug: 'business', color: '#A85A26', tint: '#FBEDE3' },
+  Tech: { slug: 'tech', color: '#4A585D', tint: '#E9EEEF' },
+  Equality: { slug: 'equality', color: '#1E6B5C', tint: '#E2F2EC' },
+  Careers: { slug: 'careers', color: '#5B3F72', tint: '#EEE8F3' },
+  General: { slug: 'general', color: '#5E6E74', tint: '#F0F3F2' },
+} as const;
+export type Topic = keyof typeof TOPICS;
+export const TOPIC_NAMES = Object.keys(TOPICS) as Topic[];
+
+// "Currently wondering" questions. Each points at a post by its slug.
+export const WONDERING = [
+  { text: 'Is a ship with every plank replaced still the same ship?', slug: 'the-ship-of-theseus', label: 'The Ship of Theseus' },
+  { text: 'Do numbers actually exist?', slug: 'how-to-argue-numbers-dont-exist', label: "How to Argue Numbers Don't Exist" },
+  { text: 'Where has all the antimatter gone?', slug: 'what-is-antimatter', label: 'What Is Antimatter?' },
+  { text: 'What are things actually empty of?', slug: 'what-is-the-buddhist-concept-of-emptiness', label: 'An Introduction to Emptiness' },
+  { text: 'When do lots of little things make one big thing?', slug: 'the-special-composition-question', label: 'The Special Composition Question' },
+  { text: 'Does anything really follow from a contradiction?', slug: 'anything-follows-from-a-contradiction', label: 'The Principle of Explosion' },
+  { text: "Why is there something it's like to be you?", slug: 'what-is-consciousness', label: 'What Does it Really Mean to be Conscious?' },
+  { text: 'Is the multiverse sci-fi or science?', slug: 'welcome-to-the-multiverse', label: 'Welcome to the Multiverse' },
+  { text: 'Could we ever create consciousness in a machine?', slug: 'could-ai-ever-be-sentient', label: 'Could AI Ever Be Sentient?' },
+  { text: 'When should you stop looking and start leaping?', slug: 'the-optimal-stopping-problem', label: 'Optimal Stopping' },
+];
+
+// "Popular" list on the home page, in order. Slugs of posts.
+export const POPULAR = [
+  'how-to-ask-about-gender-in-forms-respectfully',
+  'what-is-the-buddhist-concept-of-emptiness',
+  'what-is-art',
+  'the-ship-of-theseus',
+  'welcome-to-the-multiverse',
+];

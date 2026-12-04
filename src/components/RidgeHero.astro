@@ -1,0 +1,16 @@
+---
+// The inner-page hero: sky, sun, mountains and their reflection, with the page title on top.
+import golden from './scenes/ridge-golden.svg?raw';
+import morning from './scenes/ridge-morning.svg?raw';
+import day from './scenes/ridge-day.svg?raw';
+interface Props { sky?: 'golden' | 'morning' | 'day'; post?: boolean }
+const { sky = 'golden', post = false } = Astro.props;
+const scene = { golden, morning, day }[sky];
+const top = { golden: '#F2546A', morning: '#F48FA0', day: '#7FCBE3' }[sky];
+---
+<section class:list={['ridge-sec', { 'post-hero': post }]} style={`position: relative; height: ${post ? 700 : 660}px; overflow: hidden; background: ${top}`}>
+<Fragment set:html={scene} />
+<div class="rail" style="position: relative; padding-top: 120px">
+<slot />
+</div>
+</section>

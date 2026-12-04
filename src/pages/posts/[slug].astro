@@ -1,0 +1,118 @@
+---
+import { render } from 'astro:content';
+import { Image, getImage } from 'astro:assets';
+import Base from '../../layouts/Base.astro';
+import RidgeHero from '../../components/RidgeHero.astro';
+import PostCard from '../../components/PostCard.astro';
+import AdSlot from '../../components/AdSlot.astro';
+import avatar from '../../assets/avatar.png';
+import { getPosts, related, titleTag, metaDescription } from '../../lib/posts';
+import { TOPICS, SITE, type Topic } from '../../data/site';
+import { formatDate, isoDate } from '../../lib/dates';
+import '../../styles/prose.css';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return posts.map((post) => ({ params: { slug: post.data.slug }, props: { post, all: posts } }));
+}
+const { post, all } = Astro.props;
+const d = post.data;
+const { Content, headings } = await render(post);
+const toc = headings.filter((h) => h.depth === 2);
+const t = TOPICS[d.topic as Topic];
+const more = related(post, all);
+const shown = d.updated ?? d.date;
+const path = `/posts/${d.slug}/`;
+const coverUrl = d.cover ? (await getImage({ src: d.cover, width: 1200, format: 'jpg' })).src : undefined;
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BlogPosting',
+    headline: d.title,
+    description: metaDescription(post),
+    datePublished: isoDate(d.date),
+    dateModified: isoDate(d.updated ?? d.date),
+    mainEntityOfPage: d.canonical ?? `${SITE.url}${path}`,
+    image: [`${SITE.url}/og/${d.slug}.png`, ...(coverUrl ? [new URL(coverUrl, SITE.url).href] : [])],
+    articleSection: d.topic,
+    keywords: d.tags.join(', '),
+    author: { '@type': 'Person', name: SITE.name, url: `${SITE.url}/about/`, sameAs: [SITE.linkedin] },
+    publisher: { '@type': 'Person', name: SITE.name, url: `${SITE.url}/` },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE.url}/` },
+      { '@type': 'ListItem', position: 2, name: 'Writing', item: `${SITE.url}/posts/` },
+      { '@type': 'ListItem', position: 3, name: d.topic, item: `${SITE.url}/categories/${t.slug}/` },
+      { '@type': 'ListItem', position: 4, name: d.title },
+    ],
+  },
+];
+---
+<Base
+  title={titleTag(post)}
+  description={metaDescription(post)}
+  path={path}
+  canonical={d.canonical}
+  image={`/og/${d.slug}.png`}
+  imageAlt={d.title}
+  type="article"
+  published={d.date}
+  modified={d.updated ?? d.date}
+  section={d.topic}
+  tags={d.tags}
+  jsonLd={jsonLd}
+  current="writing"
+>
+<RidgeHero post>
+<div style="max-width: 680px; display: flex; flex-direction: column; align-items: flex-start; gap: 24px">
+<nav aria-label="Breadcrumb" style="display: flex; gap: 8px; flex-wrap: wrap">
+<a href="/posts/" class="tag" style="margin: 0; text-decoration: none; background: rgba(255,255,255,0.55); color: #2B1630"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>My corner of curiosity</a>
+<a href={`/categories/${t.slug}/`} class="tag" style="margin: 0; text-decoration: none; background: rgba(255,255,255,0.55); color: #2B1630"><span class="dot" style={`background: ${t.color}`}></span>{d.topic}</a>
+</nav>
+<h1 style="margin: 0; color: #2B1630; font-size: clamp(40px, 5cqi, 60px); line-height: 1.04; letter-spacing: -0.035em">{d.title}</h1>
+<div style="display: flex; align-items: center; gap: 12px; font-size: 15px; font-weight: 500; color: #2B1630"><Image src={avatar} alt="" width={40} height={40} loading="eager" style="width: 40px; height: 40px; border-radius: 50%; box-shadow: 0 0 0 3px rgba(255,255,255,0.6)" /><span><strong>Ruth Dillon-Mansfield</strong> · <time datetime={isoDate(shown)}>{formatDate(shown)}</time>{d.updated && <span style="opacity: 0.8"> · Originally published <time datetime={isoDate(d.date)}>{formatDate(d.date)}</time></span>}</span></div>
+</div>
+</RidgeHero>
+<article>
+<div class="rail grid" style="margin-top: 8px">
+<div class="t-read" style="grid-column: 1 / span 8">
+<p style="margin: 0 0 20px; font-family: 'Fraunces', Georgia, serif; font-size: 26px; line-height: 1.4; font-weight: 500; letter-spacing: -0.01em; color: #2B1630">{d.description}</p>
+{d.tags.length > 0 && <div style="display: flex; gap: 8px; flex-wrap: wrap">{d.tags.map((tag) => <span style="font-size: 13px; font-weight: 600; color: #4A585D; border: 1.5px solid #d3ddd8; border-radius: 999px; padding: 3px 10px">{tag}</span>)}</div>}
+</div>
+</div>
+{d.cover && (
+<div class="rail" style="margin-top: 40px">
+<figure style="margin: 0"><Image src={d.cover} alt={d.coverAlt} class="cover" widths={[640, 960, 1280, 1680]} sizes="(min-width: 1120px) 1056px, 100vw" loading="eager" fetchpriority="high" style="width: 100%; height: auto; aspect-ratio: 21 / 9; object-fit: cover; border-radius: 12px; display: block" />{d.coverCredit && <figcaption style="font-size: 14px; color: #5E6E74; margin-top: 10px">{d.coverCredit}</figcaption>}</figure>
+</div>
+)}
+<div class="rail grid" style="margin-top: 56px">
+<div class="t-read post-body" style="grid-column: 1 / span 8">
+<Content />
+<AdSlot />
+</div>
+<aside class="post-aside" style="grid-column: 10 / span 3">
+<div style="position: sticky; top: 32px; display: flex; flex-direction: column; gap: 28px">
+{toc.length > 1 && <nav aria-label="On this page" class="toc"><span class="tag" style={`background: ${t.tint}; color: ${t.color}`}><span class="dot" style={`background: ${t.color}`}></span>On this page</span><ol style="margin: 0; padding: 0 0 0 20px; display: flex; flex-direction: column; gap: 12px; font-size: 16px; line-height: 1.35">{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol></nav>}
+<div style="border-top: 1.5px solid #e1e8e5; padding-top: 20px; font-size: 15px; color: #5E6E74; line-height: 1.5">Spotted something I've got wrong? I'd genuinely love to hear it. <a href="/contact/">Tell me</a>.</div>
+</div>
+</aside>
+</div>
+<div class="rail grid" style="margin-top: 64px">
+<div class="t-read" style="grid-column: 1 / span 8; display: flex; gap: 20px; align-items: flex-start; border-top: 1.5px solid #e1e8e5; border-bottom: 1.5px solid #e1e8e5; padding: 28px 0">
+<Image src={avatar} alt="" width={72} height={72} style="width: 72px; height: 72px; border-radius: 50%; flex: none" />
+<div><div style="font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 22px">Written by Ruth</div><p style="margin: 6px 0 0; font-size: 17px; line-height: 1.6; color: #3d474b">I help tech start-ups and scale-ups grow, and write about whatever I can't stop thinking about. First Class Philosophy graduate. Yes, I am a nerd. <a href="/about/">More about me</a></p></div>
+</div>
+</div>
+</article>
+<section class="sec" style="padding: 88px 0 112px">
+<div class="rail">
+<h2 style="margin: 0 0 32px; font-size: 40px">Fall down another rabbit hole</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 32px">
+{more.map((p) => <PostCard post={p} />)}
+</div>
+</div>
+</section>
+</Base>

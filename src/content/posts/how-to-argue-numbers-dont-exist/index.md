@@ -27,6 +27,7 @@ So I'm motivated to justify a [nominalist](https://plato.stanford.edu/entries/no
 Doing so poses some unique and rather interesting challenges.
 
 ## Nominalism
+
 In general, aside from simply aligning with my preferred system of metaphysics, I reckon there are some good _prima facie_ reasons to want to be a nominalist – to believe abstract objects don't exist.
 
 **First, it's ontologically parsimonious** – that is to say, we don't have to posit any entities in order to be nominalists. It respects Occam's Razor ([which I defended here](/posts/virtues-and-vices-of-ockhams-razor-philosophy/)), which suggests that one should not multiply entities beyond necessity. This means our ontology is leaner and more straightforward.
@@ -36,6 +37,7 @@ In general, aside from simply aligning with my preferred system of metaphysics, 
 **Third, we might think it aligns better with scientific practice** (though there are a number of counterarguments available). For example, it's more compatible with the view that everything that exists is part of the natural, physical world; and is subject to empirical investigation ([naturalism](https://plato.stanford.edu/entries/naturalism/)). We might also think nominalism is consistent with the idea of mathematics as a human-constructed tool or language used to describe patterns in the world.
 
 ## Two competing intuitions
+
 The core mission in the philosophy of mathematics is to find an adequate theory of mathematics. But what should that look like?
 
 One of our most substantial challenges is to create a system that captures two competing intuitions.
@@ -46,22 +48,25 @@ The second is that **we need to be able to explain how we come to have knowledge
 
 Paul Benacerraf explains this challenge in detail in _Mathematical Truth_ – [more on this here](https://iep.utm.edu/benacerraf-problem-of-mathematical-truth-and-knowledge/).
 
-**The problem for realists**
+### The problem for realists
 
 Typically, people who argue that mathematical objects exist (realists) will have no issue with the challenge of creating a uniform semantics. Mathematical truths are just literal truths about abstract entities. But they'll struggle to explain how we can come to have that knowledge. How would we have access to entities outside of space and time?
 
-**The problem for nominalists**
+### The problem for nominalists
 
 Conversely, mathematical nominalists will find the task of explaining how we come to have mathematical knowledge trivial, but struggle to give an account of uniform semantics. How would we go about explaining the seeming objectivity and incredible consistency of mathematical truths?
 
 ## A method to resolve the tension: Fictionalism
+
 Platonists about mathematical entities take mathematical statements to be true on the basis that there _are_ mathematical entities. For Platonists, there's an objective mathematical reality. It exists independently of human thought or language.
 
 There's a sharp contrast between the view that numbers exist and _fictionalism_.
 
 **Fictionalism is the view that:**
 
-> Mathematical statements are strictly false, because there are no mathematical entities
+:::key
+Mathematical statements are strictly false, because there are no mathematical entities.
+:::
 
 Fictionalists broadly argue that mathematical statements can be true _in some sense_, in the same way that statements such as "Father Christmas delivers presents at Christmas" or "Harry Potter is a wizard" are true _in some sense_.
 
@@ -74,7 +79,8 @@ By doing this, we have a way to resolve the tension we talked about earlier: cre
 "Two is greater than one" can be understood semantically in just the same way as "France is next to Spain" (it's just that the former is strictly false), while it's not hard to explain how we can come to have mathematical knowledge, either – we just need familiarity with the fiction.
 
 ## The cost of fictionalism
-**How could a mere fiction have such incredible explanatory power in science?**
+
+:hl[How could a mere fiction have such incredible explanatory power in science?]
 
 This is the premise of extending the [_indespensibility argument_](https://plato.stanford.edu/entries/mathphil-indis/) to mathematical entities. It goes like this:
 
@@ -87,6 +93,7 @@ This is the premise of extending the [_indespensibility argument_](https://plato
 The fictionalist needs to resolve this. We've got two choices: refute either Premise 1 or Premise 2. I'm going to start with the latter.
 
 ### Refuting Premise 2
+
 Are mathematical entities _really_ indispensible to our best scientific theories?
 
 Hartry Field has attempted to resolve the problem posted by the indispensability argument. His strategy involves two key components.
@@ -108,6 +115,7 @@ In fact, it looks to me that this way of doing things lacks almost all of the th
 While those things might be true, a defence here might be that we're _required_ to do science without maths – rather, maths is a convenient fiction that may used to represent – or that may be reduced – to genuinely true statements about the world. More on this later.
 
 ### Refuting Premise 1
+
 An alternative is to refute Premise 1 – that is, to deny that we ought to have ontological commitment to _all_ of the entities which are indispensible for our best theories of science.
 
 Particularly, we could argue we don't need have ontological commitment to mathematical entities.
@@ -133,8 +141,10 @@ Yes, it's a very useful fiction. It provides a model for understanding the world
 I'm sympathetic to the intuitive pull of challenging nominalism based on what is commonly described as the "unreasonable effectiveness" of mathematics (Wigner's [eponymous paper from 1960](https://philpapers.org/rec/WIGTUE) is the original source for this term). Personally, I think we can acknowledge the success of mathematics – in things like explanatory power, predictive accuracy and so on – without committing to abstract entities. They're _properties_ of the model or framework, not evidence of abstract mathematical entities.
 
 ### _Further Reading_
+
 **An Introduction to the Philosophy of Mathematics – Mark Colyvan** – A highly readable intro which covers this topic in detail in Chapter 4. He also discusses a couple of the philosophers I've mentioned in this blog in far more detail, including Yablo and Azzouni. [Available from the Cambridge Book Shop.](https://www.cambridgebookshop.co.uk/products/an-introduction-to-the-philosophy-of-mathematics)
 
 **[_Fictionalism_](https://philpapers.org/rec/EKLF) – M. Ecklund.** – An overview of fictionalism in metaphysics in general.
 
 **[_A Subject with No Object_](https://philpapers.org/rec/BURASW) – J.P. Burgess & G. A. Rosen** – A thorough and critical overview of a range of general nominalist approaches.
+

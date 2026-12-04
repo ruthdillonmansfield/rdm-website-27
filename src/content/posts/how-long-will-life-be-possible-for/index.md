@@ -27,6 +27,7 @@ That. Is. A. TINY. Amount.
 Telling the story of the universe parades the most outrageously large numbers and extraordinarily unlikely ratios in ways that make the mind boggle.
 
 ## Getting a sense for scale
+
 Just _one second_ after the big bang, the universe was a few light years across (possible since the conjecture that physical objects cannot travel faster than light is often misconstrued to be that _nothing_ can travel faster than light, which is not the same.) Bear in mind that when the universe was around one hundredth of a billionth of a trillionth of a trillionth of a second old, it was smaller than a subatomic particle.
 
 <img src="https://res.cloudinary.com/ruth-ng/image/upload/f_auto,q_auto,w_1400/v1542550541/bigbang.jpg" alt="the big bang" loading="lazy" decoding="async">
@@ -42,6 +43,7 @@ But the conditions for life won't be there forever. In fact, there's probably on
 Eventually, the universe will fizzle out. The last stars will have died long ago, and their remains sucked into black holes. The work of the Second Law will be done - entropy will finally stop increasing, because everything will be maximally disordered. Nothing will happen, and nothing will continue to happen, forever. But that is going to take rather a long time indeed. In fact, it's going to take around 10, 000,000,000, 000,000,000, 000,000,000, 000,000,000, 000,000,000, 000,000,000, 000,000,000, 000,000,000, 000,000,000, 000,000,000, 000,000,000 years - give or take.
 
 ## Visualising it
+
 So - going back to Professor Cox - what would that fraction of time that life is possible for look like on a timescale? Let's try and visualise that!
 
 Let's start with the part where life _is_ possible. We'll say that it's 1 cm long, and this represents the amount of time where life can exist. If Cox is right, then this 1cm section is one-thousandth of a billion billion billionth, billion billion billionth, billion billion billionth, of a per cent of the whole time line.
@@ -67,6 +69,7 @@ Even if these numbers are a bit off because our science isn't perfect, or if my 
 Even if we say we're going to make the section representing "life possible" a fraction of a cm, it still isn't going to fit into the observable universe. We'd have to make divide the centimetre by 10, 52 times, in order to make the scale of the graph small enough to fit inside the observable universe (just..!) - and that is smaller than an atom (which is 1×10^−10), by quite a lot..! Not a very useful timescale, then...
 
 ## Humbling facts
+
 Spectacular stuff, isn't it?
 
 I'll finish up with a few of my favourite words from Professor Cox:
@@ -76,3 +79,4 @@ _The most astonishing wonder of the Universe isn’t a star or a planet or a gal
 _"Just as we, and all life on Earth, stand on this tiny speck adrift in infinite space, so life in the universe will only exist for a fleeting, bright instant in time. But that doesn’t make us insignificant, because we are the cosmos made concious. Life is the means by which the universe understands itself._
 
 _"And for me, our true significance lies in our ability, and our desire to understand and explore this beautiful universe."_
+

@@ -26,6 +26,7 @@ I'm certainly not going to be getting into the nitty gritty of dealing with tech
 This article certainly won't be exhaustive, but will hopefully serve as a concise introduction to the topic.
 
 ## What is tech debt?
+
 Technical debt – also known as "tech debt" or "code debt" – accumulates when engineers take shortcuts in order to reach their goal more quickly.
 
 It's sometimes necessary to take on tech debt. Teams accumulate tech debt precisely because it allows for things to be shipped faster.
@@ -45,6 +46,7 @@ To avoid compounding problems (just as you might compound interest with a financ
 Eventually, all debt has to be repaid one way or another..!
 
 ## What it isn't
+
 Tech debt _isn't_ the same as bad or broken code.
 
 When an engineer or a team takes on tech debt, it's generally a conscious decision to exchange achieving a goal faster for paying the debt back later.
@@ -54,7 +56,9 @@ This is a bit simplified, [but if you'd like to learn more you can do so here](h
 There's an advantage to taking on tech debt which has the potential to pay off. But writing bad code is just writing bad code..!
 
 ## What forms can tech debt take?
+
 ### 1. The code itself
+
 When people think of tech debt, they usually think of code. And this is the most apparent kind of tech debt.
 
 A range of factors can cause tech debt in code. Here are a few...
@@ -65,6 +69,7 @@ A range of factors can cause tech debt in code. Here are a few...
 - Poor project or time management
 
 ### 2. Knowledge gaps
+
 Tech changes _all the time_. This makes keeping up an enormous challenge.
 
 Sometimes the gulf in understanding between management and the tools engineers use – not to mention between engineers and their tools – is simply too great. This leads to poor software and infrastructure choices being made.
@@ -72,6 +77,7 @@ Sometimes the gulf in understanding between management and the tools engineers u
 There's a cost to using the wrong tools in the wrong places. Things are less efficient, devs are more frustrated, customers are less happy, money is wasted. Tech debt certainly isn't always about code.
 
 ### 3. Documentation (or lack of it)
+
 Let's be real – cutting corners on documentation is _common_. Many engineers are begrudging about writing it. And fair enough – they love writing code, not docs!
 
 When time is tight, documentation is a _most_ tempting victim.
@@ -79,9 +85,11 @@ When time is tight, documentation is a _most_ tempting victim.
 But there's nothing more frustrating than poorly documented code. And most engineers have been in the somewhat unfortunate situation of simply having to figure things out by themselves, with no docs to guide them.
 
 ### 4. Poor testing
+
 Sometimes, features have to be rushed through. When this happens, testing can begin to feel optional – particularly in small teams that lack roles like DevOps and QA.
 
 ## Tackling tech debt
+
 When managed correctly, it's entirely possible to minimise the impact of accumulating tech debt, making it worth the trade-off for shipping faster.
 
 I'm not going to get into a lot of detail here, but I'm going to suggest some resources that might be helpful.
@@ -91,3 +99,4 @@ In a nutshell, we need to build systems to make it easy for engineering teams to
 [Here is a great article all about strategies to prevent tech debt](https://www.stepsize.com/blog/3-best-tactics-to-prevent-technical-debt)
 
 If you want to track and manage tech debt, [here are some great tools you can use](https://www.stepsize.com/blog/tools-to-track-and-manage-technical-debt).
+

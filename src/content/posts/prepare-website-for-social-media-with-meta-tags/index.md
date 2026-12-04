@@ -28,6 +28,7 @@ What happens when we don't get our meta for social media right? Well, we'll prob
 To make the right things happen, we need to write some code in the head of our website. Fortunately, it's super simple to do, and we're going to go through it in this post.
 
 ## Open Graph
+
 Open Graph is the schema used by Facebook, LinkedIn and TikTok, amongst others
 
 There are four required properties that are required: title, description, image and url.
@@ -48,6 +49,7 @@ You can read [LinkedIn's docs](https://www.linkedin.com/help/linkedin/answer/466
 <img src="https://res.cloudinary.com/ruth-ng/image/upload/f_auto,q_auto,w_1400/v1594139657/meta-blog-og-3.png" alt="Open Graph meta" loading="lazy" decoding="async">
 
 ## Twitter
+
 Twitter has its own schema. But it also works with Open Graph, which means you don't need to duplicate repeated properties like title, description and url – but for the sake of completeness, we'll cover Twitter from scratch. Don't worry about duplicating properties!
 
 - **Title** – The main name of the thing you're sharing in 70 characters or fewer
@@ -60,6 +62,8 @@ You can read [Twitter's docs](https://developer.twitter.com/en/docs/tweets/optim
 <img src="https://res.cloudinary.com/ruth-ng/image/upload/f_auto,q_auto,w_1400/v1594140069/meta-blog-3.png" alt="Twitter meta" loading="lazy" decoding="async">
 
 ## Grab the code from CodePen
+
 [Grab an easy template from which to write your meta for social media here!](https://codepen.io/pen/?template=bGEaeMo&__hssc=206998412.3.1594139388932&__hstc=206998412.bcb8173e987112c92cc38b7f3057f078.1565875157991.1594037171238.1594139388932.98&__hsfp=4002083905&hsCtaTracking=dc80898a-6d0a-495e-808f-31d6d2997fc8|97201e15-7706-4f02-88d2-00e60359cdae) Simply pop this code between the head tags of your website.
 
 Sharpening your dev skills? If you want to fast-track your career, you can do it in as little as 12 weeks with Northcoders. [Find out more here.](https://northcoders.com)
+

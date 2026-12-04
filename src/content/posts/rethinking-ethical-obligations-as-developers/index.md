@@ -20,6 +20,7 @@ I've since read her book (thanks, Harriet!), and felt really inspired to look at
 There are so many interesting avenues of thought in this topic it is hard to know where to start. So what we'll do in this blog is simply look at 4 important examples.
 
 ## We're Responsible For What You Build
+
 Yes! We are. We are responsible for everything that we do, whether we are being paid to do it or not.
 
 No. That does not mean we need to quit your jobs and sacrifice our income and livelihood on ethical grounds over a refusal to create a slightly biased UX.
@@ -27,7 +28,9 @@ No. That does not mean we need to quit your jobs and sacrifice our income and li
 What it should mean is that we are cognizant of what we are doing (or not doing), and take risk proportional to our positions and circumstances to make suggestions about what our product, team, design, testing processes - whatever - could be doing better.
 
 ## Ethical, Responsible Development
+
 ### Should What's Default Be Default?
+
 Did you know that office temperatures are [significantly more likely](https://www.washingtonpost.com/news/to-your-health/wp/2015/08/03/your-office-thermostat-is-set-for-mens-comfort-heres-the-scientific-proof/?noredirect=on&) to be set at a man's comfort level?
 
 Defaults directly inform what we perceive to be "normal" versus what we perceive to be "different". **We're also psychologically predisposed to value whatever is default more highly.**
@@ -41,6 +44,7 @@ That's pretty poor. Now, nobody's saying that it's the fault of the developer wh
 What we can do is not make these kind of mistakes ourselves.
 
 ### "Edge Case People"
+
 "We can't cater to everyone!"
 
 Whilst that's probably true, that is no excuse for not considering what kinds of people might use our tech.
@@ -63,9 +67,10 @@ Todd Rose has spared no effort in his life's work, shutting down this notion of 
 
 Edge cases make complete sense when we are referring to the features of a product.
 
-**But nobody should ever be describing a person as an edge case.**
+:hl[But nobody should ever be describing a person as an edge case.]
 
 ### Ugly UX
+
 There's a few nasty UX habits creeping up around the web. Let's look at one of them - ["confirm shaming"](https://www.viget.com/articles/shame-the-confirmshamers/). It looks like this...
 
 <img src="https://res.cloudinary.com/ruth-ng/image/upload/f_auto,q_auto,w_1400/v1538592646/Screen_Shot_2018-10-03_at_19.49.03.png" alt="bad UX" loading="lazy" decoding="async">
@@ -79,6 +84,7 @@ So now, if you don't download a PDF, you make bad choices? Not nice, particularl
 Don't knowingly implement dark UX without a question mark to the person who wants the dark UX. Get clued up on what to look for and what to avoid. [Understand the dark side of UX](https://crossbrowsertesting.com/blog/design/dark-ux-patterns/). Don't spread it.
 
 ### AI & Machine Learning
+
 With the rise of technologies like Deep Cognition and Tensorflow, it's easier than ever to build AI with good intentions that [reinforces our existing biases](https://www.technologyreview.com/s/608248/biased-algorithms-are-everywhere-and-no-one-seems-to-care/).
 
 In her talk _Toxic Tech_, Wachter-Boettcher described the story of Jacky Alciné, a black man who had some photos of himself and a friend he was with autotagged by Google Photos AI as gorillas. Yes... That's right. It caused an outrage, of course, and Google apologised.
@@ -90,8 +96,10 @@ The software looked at millions of images pre-release and learned what they were
 It's more important than ever that when we're writing algorithms, teaching a machine learning algorithm, building AI, that we assess possible biases and feed it (as far as possible) unbiased, representative data, and watch carefully for undesired behaviour.
 
 ## Tech For Good
+
 There's always going to be more that we can do to build tech for good. We only looked at four examples here, and I think we've only scraped the surface, so I'd love to hear your ideas. Say hello [@RuthYMNg](https://twitter.com/ruthymng)!
 
 I'm excited about this, so check back here for some more blogs on these topics soon!
 
 Time to make thoughtful tech!
+

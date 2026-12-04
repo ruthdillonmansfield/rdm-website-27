@@ -20,7 +20,7 @@ _Originally published on **17/03/2018**, and updated 09/09/2023_
 
 Us humans are governed by the relentless tick-tock of time.
 
-**And we constantly have to _choose_.**
+:hl[And we constantly have to _choose_.]
 
 Some of these decisions require us to consider multiple options over time – like dating, househunting or jobseeking.
 
@@ -32,7 +32,7 @@ Whether it's viewing potential houses, driving round and round car parks for the
 
 We're allocating time, energy and emotional labour – and we end up with things like decision fatigue, fear of missing out (_FOMO_, if you will), dread of regret and all kinds of other neuroticisms which come with the human condition.
 
-**So, how should we know when to stop looking and start leaping? Indeed, when will anyone?**
+:hl[So, how should we know when to stop looking and start leaping? Indeed, when will anyone?]
 
 ## The Optimal Stopping Problem
 
@@ -40,7 +40,7 @@ When should we stop looking and when to start leaping?
 
 We all have to answer this question during the course of our lives, whether it be searching for a new home, hiring an employee or searching for a great car parking spot in a busy car park.
 
-**This is called the _Optimal Stopping Problem_.**
+:hl[This is called the _Optimal Stopping Problem_.]
 
 :::figure
 ![Car park](./car-park.jpg)
@@ -58,7 +58,7 @@ So how do we balance this desire to be matched with the best possible person wit
 
 Or our desire to get the best car parking spot in a heaving car park, without driving around in loops for hours?
 
-**When should we stop?**
+:hl[When should we stop?]
 
 ## The 37% Rule
 
@@ -74,7 +74,9 @@ In fact, according to the 37% rule, you shouldn’t marry the first 3 people you
 
 However, after 37% of the time has passed between your twentieth and thirtieth birthdays, you should aim to marry the next person who is as least as wonderful as the best person you dated beforehand.
 
-**Stopping optimally means selecting the next best choice after seeing and eliminating 37% of your options.**
+:::key[The 37% rule]
+Stopping optimally means selecting the next best choice after seeing and eliminating 37% of your options.
+:::
 
 The applications for this knowledge don’t stop at finding love. We can apply optimal stopping to all kinds of situations, including buying a house, hiring, shopping (for say, a new laptop), picking a film to watch and much more.
 
@@ -84,7 +86,7 @@ A useful nuance of the optimal stopping rule is that you can choose whether to a
 
 Optimal stopping doesn't guarantee the best possible outcome.
 
-**It just optimises your chances of getting the best possible outcome, 37% of the time.**
+:hl[It just optimises your chances of getting the best possible outcome, 37% of the time.]
 
 If you’ve decided you’re only going to interview 2 people before “leaping”, this doesn’t sound very impressive. But what if you were willing to interview 15? 37% would be strong odds indeed!
 
@@ -92,7 +94,7 @@ If you’ve decided you’re only going to interview 2 people before “leaping�
 
 What if you could — hypothetically — interview a million people? As bizarre and counterintuitive as this may seem, your odds are still 37%. And that’s surely incredible.
 
-**No matter how many options you consider or how long you look for, your chances of selecting the best possible outcome will always be 37%.**
+:hl[No matter how many options you consider or how long you look for, your chances of selecting the best possible outcome will always be 37%.]
 
 ## How Maths Makes the Magic Happen
 
@@ -127,3 +129,4 @@ Whilst optimal stopping isn’t foolproof, next time you’re searching for some
 I first discovered optimal stopping in Brian Christian and Tom Griffiths’ excellent book [Algorithms To Live By](https://blackwells.co.uk/bookshop/product/9780007547999?gC=5a105e8b&gclid=CjwKCAjwr_CnBhA0EiwAci5sigwSXrANUJE4DI2O5KRqhjFewwNzZUBF5wKGSwZOefUJVc2q3hpcgxoCqAEQAvD_BwE), which I could not recommend more highly.
 
 You might enjoy [Professor Michael Trick’s entertaining blog post](https://en.wikipedia.org/wiki/Optimal_stopping) on his experience of Finding Love Optimally!
+

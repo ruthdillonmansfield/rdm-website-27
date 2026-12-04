@@ -23,7 +23,7 @@ The [Collatz Conjecture](https://occupymath.wordpress.com/2017/04/13/a-wonder-of
 
 <img src="https://res.cloudinary.com/ruth-ng/image/upload/f_auto,q_auto,w_1400/v1538067761/fibonacci.jpg" alt="Fibonacci Sequence Spiral" loading="lazy" decoding="async">
 
-**But what makes these beautiful mathematical truths (if that is what they are), true?**
+:hl[But what makes these beautiful mathematical truths (if that is what they are), true?]
 
 When I say "there is a pen on my desk", it's based on an intuition that there's something about the way the world (or reality) is that makes that true, namely the pen on my desk.
 
@@ -34,6 +34,7 @@ Similarly, when thinking about the existence of mathematical objects, when I say
 So how do reconcile our intuition that numbers (and other mathematical objects) need to have some basis in reality with the intuition that they don't seem to exist in the world?
 
 ## The Case For Numbers
+
 Heinrich Hertz (yes, he who gave his name to the unit of frequency) wrote that
 
 _"One cannot escape the feeling that these mathematical formulæ have an independent existence and intelligence of their own..."_
@@ -41,6 +42,7 @@ _"One cannot escape the feeling that these mathematical formulæ have an indepen
 For Hertz, the unreasonable effectiveness of mathematics was far more than coincidence. But he was by no means the first person to think in this way. In fact, the first evidence we have of this thought goes back to Plato.
 
 ### A Detour Into A Cave
+
 Imagine you're a prisoner in a cave, unable to turn your head, staring at the wall ahead. There's a fire behind you, illuminating the wall, and between you and the fire a stage where puppeteers cast shapes against the wall. You've never known any different - this is your reality.
 
 <img src="https://res.cloudinary.com/ruth-ng/image/upload/f_auto,q_auto,w_1400/v1538076460/platos-cave.jpg" alt="Plato" loading="lazy" decoding="async">
@@ -54,6 +56,7 @@ According to this picture of reality, we've never seen anything truly red - the 
 And so it is with numbers - they are abstract objects which cannot causally interact with us, and which exist neither in space nor time. Yet, crucially, _they exist_.
 
 ### But... Why?
+
 That's pretty crazy. Think about it. The number "1" exists. So does "586". So does the value of Pi. In fact, this leads to an actual infinitude of objects. This bothers some philosophers less than others, but I personally find this ontologically offensive (or: dramatically inconsistent with aspects of metaphysics I see a certain way) for a number of reasons I won't get into here.
 
 So why posit all of these extra entities? Well some philosophers (Quine had a lot to say about this) think we should **commit to entities which are required in order for our best scientific theories to work**. This is _naturalism_.
@@ -65,9 +68,11 @@ And it has be said, mathematics is pretty important for sending satallites into 
 But I don't think that mathematical entities necessarily have to exist in order for mathematics to make science work, and some philosophers have demonstrated that certain scientific theories don't actually need mathematics to work. It's just a convenience. Neither am I convinced that we should commit to entities which are required in order for our best scientific theories to work. After all, we might say instead that either philosophy, logic or indeed mathematics are purer than, or prior to, science.
 
 ## The Case Against Numbers
+
 _"Logic and mathematics are nothing but specialised linguistic structures"_ - Jean Piaget
 
 ### Nominalism
+
 It might be a little bit too big a pill to swallow to admit that mathematical entities are real.
 
 To avoid this, we can follow the Platonist in believing mathematical claims are true, but that they are made true by concrete things in the world, not abstract objects floating outside of space and time. This is _nominalism_.
@@ -85,6 +90,7 @@ Is there a reasonable alternative to requiring mathematical facts to have "truth
 Enter...
 
 ### Fictionalism
+
 "I went to the University of Nottingham".
 
 Is that true?
@@ -104,6 +110,7 @@ Remember, there are good reasons - defended fiercely by Quine - to believe in th
 It looks like there are ways around the naturalistic claim, which we could deploy against the critic of fictionalism.
 
 ## So... What's the answer?
+
 It rather depends on what other things you believe!
 
 Based on the things that I believe, fictionalism makes the most sense as it is most consistent with other things that I think are true. For example, I stoutly reject the idea of abstract objects (so Platonism is right out!) and the way I think about the world requires a heavy reliance on fictionalism outside of mathematics already, so I have already bitten the relevant fictionalist bullets. It would be largely consistent and parsimonious for me to be a fictionalist about mathematical objects.
@@ -113,3 +120,4 @@ But if you think that mathematical claims must be true, but reject abstract obje
 And if your metaphysics has already committed you to object properties as abstract objects, you might think you may as well bite the abstract object bullet and be a Platonist.
 
 Quite esoteric stuff, but excellent exercise for the mind!
+

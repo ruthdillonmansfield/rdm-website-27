@@ -16,12 +16,15 @@ How and why can we have such rich, vivid perceptual experiences?
 
 This is philosophers and psychologists, in the tradition of David Chalmers, call **the hard problem** of consciousness. Rather than starting with a hard problem, Integrated Information Theory prefers to start with a hard _fact_.
 
-**Some arrangements of particles are conscious.**
+:hl[Some arrangements of particles are conscious.]
 
 ### What does it mean to be conscious?
+
 Integrated Information Theory, or IIT, first devised by <a href='https://bmcneurosci.biomedcentral.com/articles/10.1186/1471-2202-5-42'>Giulio Tononi in 2004</a>, provides one answer to the question.
 
-**According to Integrated Information Theory, we can measure the degree to which different parts of a system are aware of each other. If parts of a system is sufficiently aware of other parts of the same system, we can call it conscious.**
+:::key[In short]
+According to Integrated Information Theory, we can measure the degree to which different parts of a system are aware of each other. If parts of a system is sufficiently aware of other parts of the same system, we can call it conscious.
+:::
 
 Just like viscosity, electrical conductivity or density, the degree to which something is conscious can be measured. The unit of measurement is called _Phi_, or **&#981;**.
 
@@ -30,6 +33,7 @@ Tononi has offered empirical evidence of this ability to quantify consciousness 
 It's this interconnectedness that explains the fact that the arrangements of particles which make up human minds are conscious.
 
 ### How can it explain the rich perceptual experience of consciousness?
+
 Matter almost always (if not always) has properties which do not rely on the matter itself. In other words, matter can develop properties over and above the properties of the matter itself.
 
 Consider this example that I borrow from my favourite physicist, Max Tegmark. Water has the property of wetness, but ice does not. The wetness has nothing to do with the particles that make up the water. Those very same particles are dry below freezing. These properties are what physicists call **emergent properties**.
@@ -43,6 +47,7 @@ Interestingly, computation is substrate independent, too. Turing demonstrated th
 And so it is with consciousness. When we go into a deep sleep, we're still made of the same particles - they're just not communicating with each other.
 
 ### What are the implications?
+
 1. **AI can be conscious.** A bold and interesting implication is that building genuinely conscious AI should be possible. The only requirement for consciousness would be that the parts of the system are sufficiently measurably aware of each other.
 
 2. **There are degrees of consciousness.** It also follows that consciousness isn't all-or-nothing. There are degrees of consciousness, just like there are degrees of density or viscosity. Information is somewhat integrated in most natural systems to a degree, and in some artificial systems. However, a high degree of integrated information requires a very complex system, and is enjoyed only by a minuscule amount of the matter available to the universe, such as human brains.
@@ -56,3 +61,4 @@ And so it is with consciousness. When we go into a deep sleep, we're still made 
 I'm really interested in learning about alternative materialist definitions of consciousness, so please do get in touch if you've heard about a theory you find convincing!
 
 Why not let me know your thoughts <a href='https://twitter.com/ruthymng'>on Twitter</a>?
+

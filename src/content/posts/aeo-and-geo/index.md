@@ -41,7 +41,9 @@ Most buyers [have a preferred vendor in mind](https://www.forrester.com/report/b
 
 Long story short, we expect that:
 
-> Early exposure => Convert better, close faster, lower [acquisition cost](/posts/how-start-ups-should-use-cac-ltv-metrics/), increase MRR.
+:::key
+Early exposure => Convert better, close faster, lower [acquisition cost](/posts/how-start-ups-should-use-cac-ltv-metrics/), increase MRR.
+:::
 
 AEO/GEO can give us more of that early exposure.
 
@@ -89,7 +91,9 @@ You can think of it like this: AI visibility tends to amplify strong strategy mo
 
 AI systems still reward the same stuff search engines do: **Experience, Expertise, Authoritativeness, Trustworthiness** – or [E-E-A-T, which I wrote about here](/posts/why-eeat-matters/).
 
-> AEO/GEO require us to adapt our **existing content strategy** to how AI systems retrieve and recommend information.
+:::key
+AEO/GEO require us to adapt our **existing content strategy** to how AI systems retrieve and recommend information.
+:::
 
 ### Misconception 2: "We just need to rank, and it'll work!"
 
@@ -139,7 +143,9 @@ How can that be? How can you have higher AI visibility, but much lower mentions 
 
 ### Mentions
 
-> Mentions are like billboards. It's the AEO/GEO of equivalent of having X billboards around the country.
+:::key[Mentions]
+Mentions are like billboards. It's the AEO/GEO of equivalent of having X billboards around the country.
+:::
 
 Mentions count the number of _unique_ AI-generated answers where your brand appeared.
 
@@ -147,15 +153,19 @@ It _doesn't_ mean that 30 people _saw_ those answers! (It's probably much more.)
 
 ### Audience
 
-> Audience is like the number of people who probably saw your billboards. It's the AEO/GEO of equivalent of 10,000 people seeing each of your billboards, on average.
+:::key[Audience]
+Audience is like the number of people who probably saw your billboards. It's the AEO/GEO of equivalent of 10,000 people seeing each of your billboards, on average.
+:::
 
 **Note:** Nobody has reliable AI search volume yet (if they ever will)! LLM companies don't expose much data if at all, so this data is estimated by the vendors of the monitoring tools.
 
 ### AI Visibility
 
-> AI Visibility is how good your billboards are. Are they big? Is the ad eyecatching and memorable compared to the two down the road? Are there other billboards crowding the space?
+:::key[AI Visibility]
+AI Visibility is how good your billboards are. Are they big? Is the ad eyecatching and memorable compared to the two down the road? Are there other billboards crowding the space?
+:::
 
-**AI Visibility scores benchmark how visible we are inside AI answers, compared to everybody else.**
+:hl[AI Visibility scores benchmark how visible we are inside AI answers, compared to everybody else.]
 
 **Warning!** It can be especially meaningless at the beginning of an AEO/GEO journey. I had a client recently who were delighted with their magically fantastic AI visibility score despite having virtually no traffic, which they took from SEMRush, because it was higher than their competitors. A tiny sneak at the data, though, showed they were getting virtually no views at all, but a couple of queries relating to the brand name where _of course_ they were featured as the main source.
 
@@ -204,9 +214,11 @@ We're trying to understand:
 
 3. **Citations:** Mentions tell you whether AI systems are talking about your brand. Citations tell you what they're trusting enough to use as a source. This helps us understand what AI systems trust, whether our own domain is being cited, and where competitors have stronger authority.
 
-**Is this starting to work? The #1 metric I'd use at this stage is...**
+Is this starting to work?
 
-> Mentions
+:::key[The #1 metric I'd use at this stage]
+**Mentions**
+:::
 
 We're trying to start appearing in the right conversations at all.
 
@@ -219,9 +231,9 @@ Once we're getting traction, we're going to switch gears, and start to ask:
 - are we becoming a default recommendation?
 - are we strengthening our position in commercially valuable prompts?
 
-**The #1 metric I'd use at this stage is...**
-
-> **Share of Voice across _commercially valuable_ prompts**: How often are we appearing in the conversations that influence buying decisions, relative to competitors?
+:::key[The #1 metric I'd use at this stage]
+**Share of Voice across _commercially valuable_ prompts**: How often are we appearing in the conversations that influence buying decisions, relative to competitors?
+:::
 
 Frankly, I don't care if a brand I'm working for has a 20,000 strong audience for the prompt _"What is cloud computing?"_. I want us to be mentioned in the AI answer to the prompt _“Best cloud monitoring platforms for SaaS companies”_, because that's where deals are born.
 
@@ -285,3 +297,4 @@ Companies that win AI search are **easy to understand, and easy to trust**.
 If you're starting from zero (or close to it), don't worry about doing things perfectly, because doing so isn't a good spend of time (think the 80/20 rule).
 
 If you are doing SEO well, you're already doing a lot right. Being intentional about adapting that strategy, and adapting what you write, will give you the edge to find opportunities that drive results.
+

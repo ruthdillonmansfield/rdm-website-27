@@ -14,11 +14,13 @@ coverAlt: ''
 New to the world of programming? You might not be familiar with the term pair programming – yet. But one thing's for sure, you will be by the end of this post!
 
 ## What is pair programming?
+
 Pair programming is a common software development technique where two developers work on the same code, together, at the same computer.
 
 One developer takes the role of 'driver' – this person takes ownership of the keyboard and mouse and physically writes the code. Meanwhile, the other developer – the 'navigator' – concentrates on the 'big picture' and the direction the code is going, reviewing and revising the code the driver is writing.
 
 ## Why is pair programming great?
+
 ### 1. Share knowledge
 
 The wealth of experience around you is something many developers don't make the most of. Your peers are one of the most valuable resources you have. Our students are almost always surprised by the sheer amount they can learn from each other when pair programming – even those who were sceptical about it when they first started the course.
@@ -52,4 +54,6 @@ Working together improves people's ability to work together. Information flows m
 What better way to get to grips with a company's systems, methods and practices than to pair with someone who has worked there longer? Not only does this give you the opportunity to be guided around the unfamiliar codebase by somebody who knows it well, but you'll also have the opportunity to learn more coding techniques and language or technology features from your pairs – and get up to speed and progress your career faster!
 
 ## Introduction to Programming
+
 I hope you enjoyed this introduction to pair programming. Want to fast-track your coding knowledge? Why not sign up for <a href='https://northcoders.com'>Northcoders</a>' coding course for beginners, <a href='https://northcoders.com/introduction'>Introduction to Programming</a>, in Leeds or Manchester and get to grips with some more coding essentials in workshops led by their teaching team!
+

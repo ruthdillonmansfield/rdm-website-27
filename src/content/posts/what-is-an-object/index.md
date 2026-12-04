@@ -17,13 +17,14 @@ _Originally published on 23/01/2018, and updated 07/05/2023_
 
 They’re all around you... Or so it seems.
 
-**Our goal is to answer the question: “When is something an object?”**
+:hl[Our goal is to answer the question: “When is something an object?”]
 
 It’s a question that’s baffled philosophers for centuries. When you start to really think about it, you realise it’s not as straightforward as you were hoping.
 
 Let’s get started.
 
 ## Is a pen an object?
+
 Imagine you’ve got a pen. A pen is a great candidate for an ‘object’. On the face of it, it’s cohesive and stable; you can hold it in your hand, throw it; it’s an object in any normal sense of the word!
 
 <img src="https://res.cloudinary.com/ruth-ng/image/upload/f_auto,q_auto,w_1400/v1535916912/pen.png" alt="Pen" loading="lazy" decoding="async">
@@ -50,13 +51,14 @@ Now we can say it’s true that there’s an object which we call ‘pen’, eve
 
 Wow… Slow down! One thing a time!
 
-**When do objects compose?**
+:hl[When do objects compose?]
 
 That's what philsophers call the _Special Composition Question_.
 
 We clearly need an answer to this, otherwise we could say anything composes. (that’s called Mereological Universalism, and it does actually have its advocates! We end up making very strange claims such as “there is an object which is a-sixpence-and-the-moon”. If everything composes, the moon and I compose to make an object. So does your car and my copy of Wuthering Heights. That’s an object. So yes, it seems we ought to limit what can compose!)
 
 ## Views of objecthood
+
 There’s a few questions posed above.
 
 - **One:** where exactly do we draw the boundary of an object?
@@ -65,11 +67,12 @@ There’s a few questions posed above.
 - **Four:** How much of an object can we replace without it becoming a new object?
 
 ### Drawing the boundaries
+
 Let’s deal with Question One first. Where do we draw the boundaries of objects?
 
 Well, many would be tempted to draw it at some level which had some scientific significance. For example, we might choose the molecular level — the boundary of the object is defined by the border of the molecules which compose the outer layers and the ionic bonds binding atoms together.
 
-**But the more we zoom in, the fuzzier the picture gets.**
+:hl[But the more we zoom in, the fuzzier the picture gets.]
 
 As we know, a staggering [99.9999999999996% of a hydrogen atom is empty](https://education.jlab.org/qa/how-much-of-an-atom-is-empty-space.html); and an approximated [9.9999999999999999999958% of the universe is empty!](https://medium.com/@ruth.ym.ng/what-is-an-object-a-philosophical-exploration-85cd84d3f878) And of course, electron shells (the orbit level of electrons around the atomic nucleus) are almost entirely empty too. So where can we really draw the boundary?
 
@@ -80,6 +83,7 @@ Here’s another option: we might say that defining objects should be done only 
 She’s quite right. We are indeed looking for an answer to the former. But we still may be onto something here. Maybe there is really no such thing as an object itself (independent of human existence) because any boundary-drawing, or ‘carving’, of reality is arbitrary. It could just be a useful fiction to help us navigate the world. Let’s hold onto that thought.
 
 ### Does proximity matter?
+
 Let’s look at Question Two. What level of proximity, if any, constitutes objecthood?
 
 This one’s easier. Very few philosophers are going to endorse the view that proximity is grounds for objecthood. They might be tempted to say it’s a good indicator, or perhaps that it is a necessary condition for objecthood (but probably not sufficient for objecthood). By that, I mean that all parts of objects are by some definition “close” to the other parts, but that isn’t enough to say something is an object.
@@ -87,6 +91,7 @@ This one’s easier. Very few philosophers are going to endorse the view that pr
 Take this example: let’s assume my pen is an object. If contact is sufficient for objecthood, then when I put it in my hand, myself and the pen become an object. Me-and-the-pen is an object. But I’m also sat on a chair, which is on a rug, which is on the living room floor. By that logic, Me-and-the-chair is an object, and Me-and-the-chair-and-the-rug is also an object. You can probably see by this part that this logic takes us to some strange conclusions. Besides, the same point about the emptiness of atoms and space applies here. Really, nothing even touches at all!
 
 ### What about attachment?
+
 What about Question Three? Is attachment sufficient for objecthood?
 
 We run into problems here too. We’ve just said nothing really touches. Indeed, that makes it difficult for things to be attached, too. How set does the glue between two objects have to be in order for it to count as ‘attached’? This idea of attachment seems to be a useful linguistic device used by humans to denote things which, by human standards, cohere.
@@ -94,6 +99,7 @@ We run into problems here too. We’ve just said nothing really touches. Indeed,
 But there’s more. Think about the pen: the parts are not actually attached at all! They’re just shaped in a way such that they can’t fall apart or move out of place. There aren’t any adhesives holding it together.
 
 ### The Ship of Theseus
+
 Finally, let’s tackle Question Four. How much of an object can we replace without it becoming a new object?
 
 This time, we’re not just talking about identifying an object, but working out how to identify one through time. And this presents problems of its own.
@@ -105,9 +111,10 @@ There’s a very famous ship amongst philosophers called the Ship of Theseus. Ac
 It’s really tricky, and the intuition again is that the ship was never really an object at all. Its planks could have been, but planks can also be broken up and remade, and so the problem regresses. This problem is, again, altogether circumvented through the acceptance that there’s no fact of the matter, in reality, as to when objects compose.
 
 ## A better solution
+
 So here’s a thought.
 
-**However we’ve tried to define the boundaries, we’ve found that the way we carve reality has been arbitrary.**
+:hl[However we’ve tried to define the boundaries, we’ve found that the way we carve reality has been arbitrary.]
 
 It seems that there’s nothing about reality which makes it clear where one object ends and another begins, or when objects compose larger objects.
 
@@ -128,6 +135,7 @@ And that’s a view called [Existence Monism](https://plato.stanford.edu/entries
 It’s not the only candidate out there. If you’re interested, there’s a view called [Mereological Nihilism](https://plato.stanford.edu/entries/material-constitution/#Eli) which is a lot simpler than it sounds: there are no composite objects at all (objects composed of other objects), the only objects that exist are the smallest possible units, which philosophers call ‘mereological atoms’. Don’t confuse them with atoms in the scientific sense. Mereological atoms would be much, much smaller; the smallest possible thing. And they never compose a further object. The universe would just be a collection of these atoms on this view.
 
 ## Wrapping up
+
 So there you go. A whistle-stop tour of when something is an object.
 
 Philosophy is something that is done, rather than read. I’m sure, as you’ve been reading, you’ve had a thought or two on some of the debates I’ve presented. Maybe you disagree with some aspects of the argument. Maybe you think there’s a reason to think an idea is implausible. Or maybe you think that the terms of the debate need a more careful definition. That’s great! You’re already doing philosophy.
@@ -135,3 +143,4 @@ Philosophy is something that is done, rather than read. I’m sure, as you’ve 
 I have provided links to some further reading above if you’d like to learn more. What do you think objects are? What do you think constitute objects? [Let me know what you think Twitter!](https://twitter.com/ruthdillonmans)
 
 Undergraduate of Philosophy? [I wrote a dissertation in 2014 on Existence Monism](https://res.cloudinary.com/ruth-ng/image/upload/v1541937660/ruth-ng-dissertation-problems-with-priority-and-the-benefits-of-existence-monism.pdf) which is partly motivated by the difficulties surrounding defining objects.
+

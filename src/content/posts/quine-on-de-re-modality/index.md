@@ -22,6 +22,7 @@ He took a stance against _de re_ modality (the view that objects can have _essen
 I decided to revisit some of the research I completed as a student to explain Quine's view.
 
 ## Groundwork: Intensionalism and Extensionalism
+
 Extensional and intensional definitions are two ways in which we can define objects or concepts.
 
 Intensional definitions give us the necessary and sufficient conditions for a term to be used correctly. For example, an intensional definition of 'bachelor' is 'unmarried man'.
@@ -32,11 +33,14 @@ Now, Quine was an advocate of extensionalism. There were a number of things he l
 
 Here's an important techincal definition of extensionalism that we'll use later:
 
-**Extensionalism: _a context is extensional iff when a term is replaced with a coextensive one, the truth value doesn't change._**
+:::key
+**Extensionalism:** _a context is extensional iff when a term is replaced with a coextensive one, the truth value doesn't change._
+:::
 
 As we will see, _de re_ modality flouts extensionalism.
 
 ## Three grades of modal involvement
+
 Quine distinguished between three grades of "modal involvement" within sentences. The first is unproblematic. The second can be reduced to the first. But the third is unacceptable.
 
 Why? Spoiler! It turns out that the third type requires essentialism. \***\*\*\*\*\*\*\***\*\*\*\*\***\*\*\*\*\*\*\***
@@ -60,6 +64,7 @@ Or, to put it in a nicer way:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;C\*: Something is necessarily greater than 5
 
 ## Predicates vs Statement Operators
+
 To understand the linguistic and metaphysical differences between these, we should bear in mind the difference between predicates and statement operators.
 
 Predicates are the necessary constituents of sentence which attach to singular terms. We can then say whether or not a sentence is true. For example, '\_\_\_ is fickle' is a (one-place) predicate. We can attach a subject such as 'Alice' and creates a whole sentence.
@@ -83,6 +88,7 @@ Now let's go back to Sentence A - &#9723;_'9>5'_. The quotation marks around 9>5
 But Sentence B treats '&#9723;' as a statement operator. The sentence is like this: 'it is necessarily true that \_\_\_'.
 
 ## Why sentences like A and B are unproblematic
+
 Quine doesn't think sentences like B are problematic. Why? Well, let's think about what is _needed_ to create whole sentences from a predicate and statement operator.
 
 In place of Sentence A, we might have written:
@@ -100,6 +106,7 @@ Now, A is consistent with extensionalism, but B doesn't look like it is. But Qui
 Why does this help? Well, the name 9 isn't in the sentence at all. It's just an orthographic accident, in the same way that 'Java' doesn't really appear in 'JavaScript'. Suddenly Sentence B becomes an inoffensive predicate.
 
 ## Interlude: Leibniz's Law
+
 Leibniz's Law, also known as the Identity of Indiscernibles, roughly says that no two objects can have exactly the same properties. Formally:
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&#8704;x&#8704;y(x=y => &#8704;F(Fx <=> Fy) && &#8704;F(Fx <=> Fy) => x=y)
@@ -109,6 +116,7 @@ Or if you prefer: for any x and any y, x is identical to y iff for any property 
 We're about to use this!
 
 ## The Problem with C
+
 Let's remind ourselves of Sentence C.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;C: &exist;x&#9723;(x>5)
@@ -150,9 +158,12 @@ This forces a _de re_ sentence in which we say something is true _of the object_
 Because we can't "quantify across modal operators", as Quine puts it, we should only use analytic sentences, in quotation marks. This entails what's known as Aristotelian Essentialism - that objects can have properties necessarily. But Quine doesn't like this at all. He believes modal concepts are strictly linguistic, they don't correspond to the world. In other words, they're _de dicto_ claims rather than _de re_.
 
 ## Interlude: Barcan Formula
+
 For the next section, it will be useful to understand the Barcan Formula. It goes like this:
 
-**Barcan Formula: _If everything is necessarily F, then it is necessary that everything is F._**
+:::key
+**Barcan Formula:** _If everything is necessarily F, then it is necessary that everything is F._
+:::
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&#8704;x&#9723;Fx => &#9723;&#8704;xFx
 
@@ -161,6 +172,7 @@ For our purposes in understanding Quine, this means that _de dicto_ claims imply
 The Barcan Formula isn't undisputed - for example, it entails that there are no merely possible objects. But for now, let's run with it.
 
 ## Why not _de re_ modality?
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;R: Ralph believes that someone is a spy
 
 The _de re_ version of R is:
@@ -178,6 +190,7 @@ Now recall the Barcan Formula. If Ralph believes that (in general) there are spi
 Now, given the Barcan scheme, Ralph believes there is _someone_ (a particular person) of whom it is true that he is a spy. But that isn't the case. And that, Quine said, is absurd.
 
 ## Against Essentialism
+
 We might say that mathematicians are necessarily rational and not necessarily two-legged. Meanwhile, we might say that cyclists are not necessarily rational and necessarily two-legged.
 
 What, Quine wonders, of an individual who both cycles and is a mathematician? It seems silly to consider her necessarily rational and coincidentially two-legged.
@@ -187,6 +200,7 @@ Since there's no good account of when properties are essential as opposed to acc
 Therefore, Quine continues, there can be no _de re_ modality.
 
 ## Has he done enough?
+
 Whether Quine has done enough is a question for another post (which I intend to write).
 
 This one's already rather long (and somewhat complex).
@@ -198,6 +212,7 @@ In fact, understood my way, almost all sentences would be strictly false.
 Enough of that, for now though!
 
 ## Further reading
+
 - Quine (1960) Word and Object
 - Quine (1966) Three Grades of Modal Involvement
 - Quine (1953) From a Logical Point of View
@@ -205,3 +220,4 @@ Enough of that, for now though!
 - Quine (1995) From Stimulus to Science
 - Kripke (1980) Naming and Necessity
 - Lewis (1986) On the Plurality of Worlds
+

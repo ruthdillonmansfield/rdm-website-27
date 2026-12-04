@@ -18,7 +18,7 @@ _Originally published on 16th September 2017, and updated on 15th June 2025_
 
 ---
 
-**Anything follows from a contradiction.**
+:hl[Anything follows from a contradiction.]
 
 A moon made of cheese. Triangles with five sides. Cats with ten legs. Time flowing backward.
 
@@ -31,9 +31,12 @@ What this proof shows us is that in classical logic, accepting a contradiction a
 So – how does the Principle of Explosion work?
 
 ## Proving the Principle of Explosion
+
 The Principle of Explosion starts with a simple but startling premise:
 
-> Any statement, no matter how absurd, follows from a contradiction.
+:::key[The principle of explosion]
+Any statement, no matter how absurd, follows from a contradiction.
+:::
 
 Okay, so the moon won’t suddenly transform into cheese if you colloquially contradict yourself. But if you could somehow make that contradiction logically true, then anything you imagine – however fantastical – would logically follow.
 
@@ -50,7 +53,7 @@ _"Grass is green, and grass is not green."_
 From this assumption, we can derive two sub-premises to use later:
 
 > **Premise 2:** _A_ is true (from Premise 1)
-
+>
 > **Premise 3:** _A_ is not true (from Premise 1)
 
 - _"Grass is green"_
@@ -60,7 +63,9 @@ From this assumption, we can derive two sub-premises to use later:
 
 Imagine you tell me, _"The grass is green, or I'm a secret agent."_ Even though the second part is completely unrelated and unlikely (unless you’re hiding something!), the whole sentence is still true because the first part – _"The grass is green"_ – is true. We're introducing an "or" – in logic we call this a **disjunction**.
 
-> _Disjunction introduction:_ if a proposition A is true, then the disjunction "A or B" is also true.
+:::key
+_Disjunction introduction:_ if a proposition A is true, then the disjunction "A or B" is also true.
+:::
 
 Only one part of a disjunction needs to be true for the entire statement to hold.
 
@@ -89,11 +94,14 @@ This creates a logical necessity: **if _A_ is false, _B_ _must_ be true.**
 This is the Principle of Explosion in action. The presence of a contradiction makes **anything and everything** true.
 
 ## ...And that's why we ban contradictions
+
 Well, clearly, we don't want any and every propsition to be true! The idea is obviously absurd.
 
 So many types of logic ban contradictions altogether. This rule is known as the Principle of Non-Contradiction, [famously championed by Aristotle](https://plato.stanford.edu/entries/aristotle-noncontradiction/).
 
-> **Principle of Non-Contradiction:** A statement cannot be both true and false at the same time.
+:::key
+**Principle of Non-Contradiction:** A statement cannot be both true and false at the same time.
+:::
 
 The Principle of Non-Contradiction explains why we can dismantle someone's argument by proving a contradiction in someone’s argument. This is the manoeuvre we call [**Reductio Ad Absurdum**](https://iep.utm.edu/reductio/), or ‘reduction to absurdity’.
 
@@ -113,6 +121,7 @@ This is the Principle of Explosion:
 ```
 
 ## Beyond classical logic: paraconsistent logics
+
 One more complication. This proof works in most logics, including classical logic and intuitionistic logic. These logics are said to be **explosive** because they make the principle of explosion true. But there are other systems of logic, [paraconsistent logics](https://plato.stanford.edu/entries/logic-paraconsistent/), which allow contradiction. They reject the Principle of Non-Contradiction and maintain dialetheism: the idea that some statements can be both true and false.
 
 In paraconsistent logic, contradictions are considered potentially useful and help us reason about things like wave-particle duality and paradoxes.
@@ -128,6 +137,8 @@ For example, if you take a quantum particle, it can be in two states at once (se
 [**I wrote in detail about paraconsistent logics here.**](/posts/what-is-paraconsistent-logic/)
 
 ## A personal note
+
 If you're here, you probably value consistency in reasoning and enjoy the process. Maybe you're even a student of philosophy, as I was! You might also consider applying these skills in unexpected ways.
 
 These skills gave me a strong foundation for learning to code – a skill that transformed my career. If you’re in the UK, I studied at [Northcoders](https://northcoders.com). They’re fab.
+

@@ -17,6 +17,7 @@ Pair programming is an extraordinary way to learn, work with others and contribu
 And there's definitely an art to being a great pair. And you want to be a great pair, don't you?
 
 ## 1. Preparing and planning the day
+
 **Care about your pair**! Ask them how they are feeling. Are they tired, or need emotional support? You're both human - this is the best time to check. This should also set the scene for the rest of the day. You might like to say something like: "If you start to feel a bit lost or left out, please let me know. I'd much rather you say. If you don't mind, I'll do the same."
 
 **Plan your work**. What are you hoping to get out of the session? What's the goal? What do you want to learn? If you work for a business that implements agile, what did you commit to in the stand-up?
@@ -26,6 +27,7 @@ And there's definitely an art to being a great pair. And you want to be a great 
 **Check the code**. Where are you up to? What's the starting point? Is everything working as you expect so far? Are tests passing?
 
 ## 2. Work Together
+
 **Listen!** Almost all of us have a habit of focussing on our own ideas, but there will almost always be someone with a better idea - and that person might be your pair. But if you don't listen, you might never know... And don't interrupt. Interrupting means not listening!
 
 **Suggestions (not orders!)** Say "I think a .map() might work well here, what do you reckon?" Don't say "Ok, now create a .map()".
@@ -50,6 +52,7 @@ Commit regularly. This gives you a "save point" in case something goes wrong, es
 **Take breaks!** Resting your eyes and having a stretch are really important. Not just is it good for your body, but it's good for your brain too. And when you get back, you'll be able to look at your project with a fresh pair of eyes!
 
 ## 3. Finishing up
+
 **Clean up.** Check you haven't got any broken tests, messy code or uncommitted changes.
 
 **Push.** Get all of the work you've done up from your local machine and onto GitHub.
@@ -64,3 +67,4 @@ Northcoders lives and breathes an agile-inspired teaching environment, and is th
 ---
 
 If you're thinking about that career change, head over [here](https://northcoders.com/developer-pathway) to find out more!
+

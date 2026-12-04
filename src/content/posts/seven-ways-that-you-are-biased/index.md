@@ -111,3 +111,4 @@ It's uncomfortable to know I'm biased, but it's something we all share.
 I'll leave this one with a photograph from Amy's talk, which is one of the best quotes I've ever seen and which I have carried with me each day since.
 
 <img src="https://res.cloudinary.com/ruth-ng/image/upload/f_auto,q_auto,w_1400/v1567845678/bias-responsibility.png" alt="Bias: what you" loading="lazy" decoding="async">
+

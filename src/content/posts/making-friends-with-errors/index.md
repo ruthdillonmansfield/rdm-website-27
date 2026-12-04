@@ -21,6 +21,7 @@ That's how I used to feel about error messages. In fact, that's how most people 
 This blog post is for anyone who is getting started with coding — especially JavaScript — and who (like most people) find error messages scary!
 
 ## Red is beautiful
+
 Error messages are your friends. They are there to tell you what is wrong, where the problem is and, if you are very lucky, how to fix it!
 
 It's when your code doesn't work and you don't get an error message that you're really in trouble...
@@ -28,6 +29,7 @@ It's when your code doesn't work and you don't get an error message that you're 
 Successful developers see error messages all the time. Seeing, understanding and subsequently solving errors are part of the life cycle of writing code. This process is one all developers must master over time. It's sometimes scary for beginners — and that is normal!
 
 ## How to use error messages to fix your code
+
 We'll step through a few examples later, but first, let's look through the theory. Whenever you get an error message...
 
 1. **Don't panic!** Do not delete all your code! I so often see people delete all the great code they've already written — there might only be a tiny thing that's stopping it working. I know it's tempting (I used to do this all the time!) but keep calm and...
@@ -43,7 +45,9 @@ We'll step through a few examples later, but first, let's look through the theor
 6. If you're still unsuccessful, try **posting a question** on a relevant platform. Stack Overflow is a great place to search for help. If you're applying to Northcoders, you can post your problem in the Northcoders Slack channel. The tech community is very engaged, so hopefully your problem will be solved soon!
 
 ## In practice
+
 ### 1. An example: Syntax Errors
+
 For this blog, we'll be writing our functions in JavaScript — but the principles are similar in the other programming languages, too.
 
 Let's start with one of the most common types of errors for people just starting out with JavaScript. Imagine that we're writing a function <code>multiply</code> that multiplies two numbers together. We write the following:
@@ -75,6 +79,7 @@ Ta dah! Error fixed.
 Let's look at another common error...
 
 ### 2. The Reference Error
+
 Let's imagine we're writing a function <code>reverseNumber</code> that takes a number (for example, 123), and reverses it (321). We're not trying to write the most efficient or shortest solution right now — we just want to get it working. Our code looks like this:
 
 <img src="https://res.cloudinary.com/ruth-ng/image/upload/f_auto,q_auto,w_1400/v1538323103/errors21.png" alt="Code 3" loading="lazy" decoding="async">
@@ -106,6 +111,7 @@ The fixed code just looks like this:
 Let's look at one more common type of error:
 
 ### 3. The Type Error
+
 We're writing a function <code>doubleLetters</code> which takes a string ("hello" for example) and duplicates all of the letters once (output for our example should be "hheelllloo").
 
 We're going to try and do this using the JavaScript method <code>[.map()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map)</code> to loop through the letters of the string and, for each letter, duplicate it by adding the letter to itself before returning it.
@@ -143,6 +149,8 @@ Errors are your best friend when you're writing code. Whilst the examples above 
 Remember: when you see an error, don't panic. The more you code, the more you'll find errors helpful — eventually, they'll become your best friend!
 
 ### Coding course for beginners
+
 If you're enjoying getting started with coding, why not come along to Northcoders' [Introduction To Programming course](https://northcoders.com/introduction) for absolute beginners? It's a great way to get to grips with the basics whilst enjoying the support that comes from a collaborative coding environment designed for people from non-technical backgrounds.
 
 Happy coding!
+

@@ -22,13 +22,17 @@ I am a committed existence monist. In a nutshell, that means I believe there is 
 In this article, I will show how the existence monist can create meaning in language, while motivating their theory by demonstrating exceptional parsimony.
 
 ## What is existence monism?
+
 Existence monism is the view that there is exactly one object. That object is the cosmos. The cosmos is highly varied on the inside, but no area of the cosmos is itself an object.
 
-> A slightly more technical way of putting this is that the cosmos is a mereologically simple structured whole. The cosmos can be said to have a highly varied internal structure, but no genuine proper parts. If it were to have proper parts, they would constitute objects.
+:::key
+A slightly more technical way of putting this is that the cosmos is a mereologically simple structured whole. The cosmos can be said to have a highly varied internal structure, but no genuine proper parts. If it were to have proper parts, they would constitute objects.
+:::
 
 Compare this with existence pluralism. If you say that tables and pens are (genuine) objects (or that mereological atoms are objects, for the mereological nihilists) then you're an existence pluralist. The base case for existence pluralism is just the view that there is more than one object.
 
 ## From unintuitive to parsimonious
+
 <a href="/posts/an-existence-monist-replies-to-incredulous-stare/" target="_blank">In a previous post</a>, I argued that things like pens and people don't exist as unique objects, and that when we use a term like "pen", it's just a useful way of navigating the world.
 
 Next I'm going to dig a little deeper into how we can do away with the ontological commitments attached to talking about objects and properties – in other words, why the fact we use words doesn't have to mean there is a corresponding object.
@@ -53,6 +57,7 @@ To elucidate, let me borrow an argument from Jonathan Schaffer which features in
 I'm going to use this argument as an illustrative resource to show how an existence monist can claim exceptional parsimony for their model at no cost.
 
 ## Doing away with ontological commitments for objects
+
 In a nutshell, I want to show that his premises are true _in some sense_, but notice that he begs the question in simply assuming his body has proper parts.
 
 Let us see why.
@@ -70,6 +75,7 @@ This is the evaluation because the blobject, the only ontological commitment of 
 The statement is not true because nobody exists, nor can their hands. The correctness of saying Jonathan Schaffer’s hands are part of him makes sense his intuition in P1, since the blobject is the ‘truthmaker' for the correctness of the intuition.
 
 ## Doing away with ontological commitments for properties
+
 Properties can be reduced to 'useful' linguistic items in a similar way. Under my interpretation, properties are simply used to demarcate qualitative differences between different subregions that conscious spacetime subregions perceive. Schaffer also offers an argument for the existence of properties:
 
 **P1** There are properties that you and I share
@@ -85,6 +91,7 @@ So the premises of Schaffer's argument are only ordinarily correct, they are not
 Accepting these approaches vastly reduces our ontological commitments and demonstrates potential for outstanding quantitative and qualitative parsimony whilst still offering a fully explanatory account.
 
 ## Rounding up
+
 I have argued that existence monism:
 
 1. Is motivated by exceptional parsimony
@@ -93,6 +100,7 @@ I have argued that existence monism:
 I wrote my undergraduate dissertation on existence monism. <a href="https://res.cloudinary.com/ruth-ng/image/upload/v1541937660/ruth-ng-dissertation-problems-with-priority-and-the-benefits-of-existence-monism.pdf" target="_blank">If you'd like to read it, you can find it here.</a>
 
 ### Appendices
+
 _Some nerdy technical definitions_
 
 If you're into your quantified logic, I've added the QL definitions that I am using for some terms here.
@@ -106,3 +114,4 @@ Where "C' denotes being a concretum:
 Proper Parthood: For our purposes, x is a proper part of O iff it is part of O but not identical with O. Where ‘R' is a relation denoting being–a–proper–part–of:
 
 **Proper Parthood** ≜ ∃x∃y(Rxy → ¬x=y)
+

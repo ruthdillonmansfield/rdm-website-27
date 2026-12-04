@@ -46,13 +46,16 @@ In our everyday speech, we don't bother with such distinctions. We see a pen as 
 
 This sets the scene for the puzzle of the [_Special Composition Question_](https://www.youtube.com/watch?v=pTKBj4Pxq9U), or the **"SCQ"**, originally proposed by philosopher Peter van Inwagen.
 
-> **Special Composition Question (SCQ):** When, if ever, do objects compose?
+:::key
+**Special Composition Question (SCQ):** When, if ever, do objects compose?
+:::
 
 The SCQ is a question in [**mereology**](https://plato.stanford.edu/entries/mereology/), a part of philosophy which is all about parthood – the relations between parts and wholes.
 
 The SCQ has sparked a enormous debate, with philosophers proposing a wild range of answers. We're going to explore some of them.
 
 ## Answer 1: _Sometimes_
+
 **If the answer to the SCQ is "_sometimes_", then _certain_, but not all, combinations of [_mereological simples_](https://plato.stanford.edu/entries/mereology/#AtoOthOpt) give rise to composite objects.**
 
 A mereological simple (or "mereological atom") is an object that has no [proper parts](https://plato.stanford.edu/entries/mereology/#ParParOrd), or in other words, it is an object that cannot be divided into smaller components.
@@ -83,7 +86,9 @@ Proper Parthood ≜ ∃x∃y(Rxy → ¬x=y)
 
 ## **Answer 2: _Never_** (Mereological Nihilism)
 
-> **Mereological nihilism:** objects _never_ compose.
+:::key
+**Mereological nihilism:** objects _never_ compose.
+:::
 
 On this view, there are **no composite objects**. Only mereological simples exist.
 
@@ -109,7 +114,9 @@ Mereological Nihilism ≜ ∃x∃y(Rxy → ¬x=y)
 
 Mereological universalism is an answer to the SCQ that sits on the opposite end of the spectrum to mereological nihilism.
 
-> **Mereological universalism:** objects _always_ compose.
+:::key
+**Mereological universalism:** objects _always_ compose.
+:::
 
 _Any_ motley collection of objects, no matter how disparate or seemingly unrelated, forms a composite object.
 
@@ -138,9 +145,12 @@ Mereological Universalism ≜ ∀x∀y∃z(Rxz ∧ Ryz → ∃w(Rxw ∧ Ryw))
 ```
 
 ## Answer 4: Another _sometimes_ view – _organicism_
+
 Peter van Inwagen's answer to his own question is [_organicism_](https://blackwells.co.uk/bookshop/product/Material-Beings-by-Peter-Van-Inwagen/9780801483066).
 
-> **Organicism**: Composition occurs _only if the object constitutes a life_
+:::key
+**Organicism**: Composition occurs _only if the object constitutes a life_
+:::
 
 :::figure
 ![Deer](./deer.webp)
@@ -161,6 +171,7 @@ Mereological Organicism ≜ ∀x∀y∀z∀w((Rxz ∧ Ryz ∧ Oxz ∧ Oyz) → �
 ```
 
 ## Answer 5: There's no fact of the matter. _Brutal composition._
+
 > **Brutal composition**: There is no definitive answer as to when objects compose.
 
 In other words, there isn't an underlying principle or set of conditions that determines when objects compose or not.
@@ -172,17 +183,20 @@ Brutal composition implies that it's impossible to predict or articulate when co
 If you have a high tolerance for unresolved metaphysical facts, you might be able to make peace with brutal composition, but for me, it is more of a signal that something is wrong with the idea of composition altogether.
 
 ## Is something wrong with the SCQ? A final option: Existence Monism
+
 We haven't arrived at a satisfying conclusion. By now, you may be wondering whether there is something wrong with the SCQ — "When, if ever, do objects compose?". Perhaps it is misdirected.
 
 It starts from an assumption of many-ness, of a reality teeming with separate objects. It then seeks to find out how and when these objects come together to form composite structures.
 
 As an existence monist, I see this as a misstep.
 
-> **Existence Monism**: There is exactly one concrete object — the universe
+:::key
+**Existence Monism**: There is exactly one concrete object — the universe
+:::
 
 On this view, all seemingly separate entities we perceive — pens, stars, humans — are simply subregions of the one-and-only object (the universe). They are not truly distinct or separate but merely patterns of order within the unified whole.
 
-**So the very concept of objects composing becomes moot.**
+:hl[So the very concept of objects composing becomes moot.]
 
 Of course, existence monism goes against the grain of our usual perception of a world filled with distinct entities. It demands a reevaluation of our language and thought structures, which hinge on identifying and differentiating separate things.
 
@@ -198,7 +212,9 @@ Some technical stuff: A concretum x exists, and should any concrutum exist, it m
 
 Existence Monism ≜ ∃x(Cx ∧ ∀y(Cy → x=y))
 ```
+
 ### Further reading/watching
+
 [**Video: The Special Composition Question – Jonathan Tallant**](https://www.youtube.com/watch?v=pTKBj4Pxq9U) – My metaphysics professor from the University of Nottingham explains the SCQ in this great 17-minute video. Very much unlike me, he really knows what he's talking about and is in the thick of the debate today.
 
 **Introductory book: Metaphysics: An Introduction – Jonathan Tallant** – An accessible introduction to a range of topics in metaphysics including material constitution, told through the lens of truthmaking. [Available from Wordery](https://wordery.com/metaphysics-dr-jonathan-tallant-9781350006706/GB)
@@ -210,3 +226,4 @@ Existence Monism ≜ ∃x(Cx ∧ ∀y(Cy → x=y))
 [**Advanced paper: The Argument from Vagueness – Daniel Z. Korman**](https://core.ac.uk/reader/78839150) – A modern re-fleshing of Lewis' argument – which I think is one of the most interesting – for mereological nihilism from vagueness.
 
 [**Advanced paper: The Vagueness Argument for Mereological Universalism – Donald Smith**](https://philarchive.org/archive/SMITVA) – A discussion of mereological universalism, and in particular, how vagueness challenges and shapes how we understand composition.
+

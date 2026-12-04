@@ -21,7 +21,9 @@ Not every philosopher believes that spacetime really exists, or in other words t
 
 But an important debate rages between two camps of substantivalists. Substantivalists may disagree about a fundamental aspect of the way we think about reality:
 
-**_"Are objects are distinct from spacetime?"_**
+:::quote
+“Are objects are distinct from spacetime?”
+:::
 
 If you think they are, you're a **substantival dualist**. Otherwise, you're a **supersubstantivalist** – you think the material objects are identical with spacetime.
 
@@ -38,7 +40,9 @@ I should begin by emphasising that I believe material objects are identical with
 We'll start by looking at a few reasons why we might decide to be supersubstantivalists, before looking at a couple of potential problems with it.
 
 ## Motivations for Supersubstantivalism
+
 ### It's parsimonious and simple
+
 It's not obvious why spacetime could not fulfil the roles which material objects are generally thought to fulfil. And if it can, it's more parsimonious and simple to say that material objects don't exist independently of spacetime – they're identical with it.
 
 For example, if we subscribe to the view that the primary role of material objects is to bear properties _(I don't, but that's not the point)_, a distinction between spacetime and material objects is redundant.
@@ -48,6 +52,7 @@ Wherever we find properties, we would usually assume that there is something to 
 Of course, if we believe that properties have no genuine ontological commitments, we might not find this very convincing. Most philosophers, however, are persuaded by the view that we should include properties in our ontology. Personally I believe they are simply perceptual variations _de dicto_ based on variations in sub-regions of spacetime. Nevertheless, firstly, this may convince someone who believes something must bear properties, and secondly, we need not posit material objects as mere bearers of properties. We might think they serve some other purpose. In this case, if we subscribe to principles of parsimony, the onus would be on the dualist to explain why spacetime could not take on any particular role in place of a material object.
 
 ### No gaps, no overlaps
+
 Each region of spacetime can contain at most one object, and material objects must occupy one, and only one, region of spacetime. _No gaps, no overlaps_, [as Jonathan Schaffer puts it](http://www.jonathanschaffer.org/monism.pdf).
 
 Since fundamental entities like the cosmos must be complete, if the entities do not cover the cosmos then the cosmos would be incomplete, so there can be no gaps. Objects should be freely recombinable (like building blocks). Overlapping entities are “modally constrained" because you cannot let the common part have differing properties, so there can be no overlaps.
@@ -57,6 +62,7 @@ It should not be seen as a coincidence that there can be no gaps nor overlaps in
 One might point out that it seems obvious that areas of spacetime can be empty. [0.0000000000000000000042% of space is empty](https://science.howstuffworks.com/dictionary/astronomy-terms/question221.htm)! But if we take Quantum Field Theory seriously (which we should – see below!), then empty regions are impossible – the field exists everywhere. We can think of it as being a bit like binary – 0s and 1s make up the fabric (rather than simply empty regions).
 
 ### Coincidence of Properties
+
 The fact that both material objects and spacetime have geometrical and mereological properties need not be a coincidence if they are identical.
 
 Giving credence to substantival dualism alongside our standard principles of [modal recombination](https://plato.stanford.edu/entries/possible-worlds/), it should be clearly possible for my pen to have occupied a region of spacetime that was a different space to my pen. Yet this never happens.
@@ -64,6 +70,7 @@ Giving credence to substantival dualism alongside our standard principles of [mo
 That should lead us to believe that either we should seriously question our understanding of modal recombination (which to most will seem undesirable) or wonder whether there is a more obvious reason for the perfect tesselation of spacetime regions and material objects: that they are identical.
 
 ### General Relatvity and Quantum Field Theory
+
 Neither General Relativity nor [Quantum Field Theory](http://plato.stanford.edu/entries/quantum-field-theory/) make any reference whatsoever to material objects at all when modelling the distribution and action of matter. All that is required is a field. As Einstein has it: "physical space and the ether are only different terms for the same thing; fields are physical states of space".
 
 We know that we can describe the electromagnetic state of physical matter completely only by considering particles and waves as a strict duality. So substantival dualism appears to rest upon purely intuitive notions of objecthood and flies in the face of our best science.
@@ -73,6 +80,7 @@ Neither General Relatvity nor Quantum Field Theory require objects at all. My pe
 Indeed, then, the most reliable way of interpreting the models is to take them as representative of spacetime itself.
 
 ### Spatiotemporality
+
 To be spatiotemporal is to be within spacetime. This is straightforward for the supersubstantivalist who can avoid some modal problems which arise when positing such a plethora of extra entities.
 
 Let's consider a car. The engine is part of the car, and a particular piston is part of the engine. My pen is composite, so, necessarily, the piston is part of the car. There's a necessary relation between parthood and occupation to which the substantival dualist can, as far as I can see, give no answer.
@@ -80,7 +88,9 @@ Let's consider a car. The engine is part of the car, and a particular piston is 
 For the supersubstantivalist, this is not a problem since no occupation relation is posited in the first place.
 
 ## Two Problems with Supersubstantivalism
+
 ### Intuition
+
 _"'A region of spacetime bounded out the door and barked at the mailman' – it sure sounds strange to say!"_ – Theodore Sider
 
 Intuition is not a guide to reality. It's not intuitive that only 0.0000000000000000000042% of the universe has any matter in it. It's not intuitive that the expansion of the universe is accelerating constantly. History has taught us to be suspicious of appeal to intuition in science and in philosophy.
@@ -88,6 +98,7 @@ Intuition is not a guide to reality. It's not intuitive that only 0.000000000000
 Ordinary language has boundaries, and we're surely far past them here. Notions of objecthood and location are built into our everyday language because it helps us navigate the world.
 
 ### Modality
+
 We can use Reductio Ad Absurdum to provide a _prima facie_ argument against supersubstantivalism.
 
 1 My pen is a region of spacetime
@@ -111,6 +122,7 @@ Another thing we could say is that P1 and P2 are context dependent, and they can
 However we approach it, it seems there are a number of good replies we could make to the dualist.
 
 ## We should be supersubstantivalists
+
 In all of the cases we've seen, it looks as though positing material objects is redundant. In fact, not only is dualism wholly unecessary for explaining reality and thus flying in the face of naturalistic principles, but loses out to supersubstantivalism in terms of theoretical virtue.
 
 If you're academically interested in this topic, you may like to read:
@@ -120,3 +132,4 @@ If you're academically interested in this topic, you may like to read:
 - [Jonathan Schaffer – Monism: The Priority of the Whole](http://www.jonathanschaffer.org/monism.pdf)
 
 - [Bradford Skow – Once Upon A Spacetime](http://web.mit.edu/bskow/www/research/onceuponaspacetime.pdf)
+

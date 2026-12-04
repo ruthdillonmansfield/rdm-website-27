@@ -22,6 +22,7 @@ To this day, it's one of my very favourite books.
 What's so compelling about multiverse theories is that at least some of them are _logically entailed_ by mainstream theories of physics. We'll look at some extraordinarily weird, wonderful yet scientifically serious predictions of modern physics, and their jaw-dropping implications.
 
 ## What is the "multiverse?" anyway?
+
 The "multiverse" is a really broad term.
 
 Loosely, it refers to the possibility of **collections of multiple universes**.
@@ -29,7 +30,8 @@ Loosely, it refers to the possibility of **collections of multiple universes**.
 As we'll discover, though, there are numerous _types_ of multiverse being discussed, multiple of which could be true at the same time.
 
 ## The four levels of the multiverse
-**In _Our Mathematical Universe_, he suggests four distinct _levels_ of the multiverse, each stemming from a different area of physics and cosmology.**
+
+:hl[In _Our Mathematical Universe_, he suggests four distinct _levels_ of the multiverse, each stemming from a different area of physics and cosmology.]
 
 Each is immense beyond words, and fascinating in its own right.
 
@@ -40,17 +42,24 @@ Along the way, I'll try to explain how some major modern theories of physics fit
 I'm not a physicist – just a nerdy philosophy grad who loves cosmology – but I'll point out some further reading at the end and along the way.
 
 ### Level I: The Quilted Multiverse
+
 To explain what the Level I multiverse is, I'll start with what a [Hubble volume](https://en.wikipedia.org/wiki/Hubble_volume) is. A Hubble volume is a volume of space with a radius around 14 billion light-years across – a volume representing everything currently visible from Earth, the boundaries of our "local" visible universe.
 
-**So, the idea of the Level I multiverse is that if space is infinite, then there must be an infinite number of Hubble volumes.**
+:::key[Level I]
+So, the idea of the Level I multiverse is that if space is infinite, then there must be an infinite number of Hubble volumes.
+:::
 
 In Tegmark's words, Level I multiverses are:
 
-> _"Distant regions of space that are currently but not forever unobservable; they have the same effective laws of physics but may have different histories"_
+:::quote{cite="Max Tegmark"}
+“Distant regions of space that are currently but not forever unobservable; they have the same effective laws of physics but may have different histories”
+:::
 
 Parallel universes aren't in themselves a theory. Rather, they're a _prediction_ of other theories. The Level I multiverse is a _prediction_ of inflation. You can't have inflation without the Level I multiverse. Tegmark explains:
 
-> _"An important thing about physics theories is that if you like one, you have to buy the whole package... You can't buy general relativity with the black holes removed... In the same way, parallel universes aren't optional in eternal inflation."_
+:::quote{cite="Max Tegmark"}
+“An important thing about physics theories is that if you like one, you have to buy the whole package... You can't buy general relativity with the black holes removed... In the same way, parallel universes aren't optional in eternal inflation.”
+:::
 
 I don't want to get too mind-bending too early, but an implication of a Level I universe is that you aren't the only copy of yourself.
 
@@ -63,19 +72,24 @@ That follows from two assumptions, both of which are generally accepted within t
 I can't finish this section without at least nodding to what to me feels like an elephant in the room. _How could an infinite space fit inside a finite volume, or be created in a finite time?_ Well, I'd love to try and answer that, but it's a huge question with a huge answer. The long and short of it is that, through the magic of mathematics, an infinite volume _can_ fit inside a finite volume. A lot of the magic happens inside the theory of general relativity, which, in very broad strokes, shows that because spacetime can bend in surprising ways, its geometry allows for infinite possibilities within finite regions. Fractals are a good way of thinking about this – infinite structures can exist within finite boundaries.
 
 ### Level II: The Inflationary Multiverse
+
 Eternal inflation predicts more than just the Level I multiverse. It predicts the Level II multiverse, too.
 
 Unlike the Level I multiverse, it's impossible _even in principle_ to jump between Level II areas of spacetime, because inflation is creating intervening space faster than you can travel.
 
 So what are Level II multiverse regions? Tegmark describes them as:
 
-> _"Distant regions of space that are forever unobservable because space between here and there keeps inflating; they obey the same fundamental laws of physics, but their effective laws of physics may differ"_
+:::quote{cite="Max Tegmark"}
+“Distant regions of space that are forever unobservable because space between here and there keeps inflating; they obey the same fundamental laws of physics, but their effective laws of physics may differ”
+:::
 
 In the Level I multiverse, all of the possible Hubble volumes obeyed the same laws of physics – our laws. What's cool is that in the Level II multiverse, the _effective_ laws of physics might differ, though we need to look a bit deeper to flesh out what that means.
 
 Tegmark explains:
 
-> _"If you were a fish who'd lived your entire life in the ocean, you might make the mistake of thinkng of water not as a substance, but as empty space... You'd probably have no idea that water can exist in three different phases – solid, liquid and gaseous – and that your "empty space" was simply the liquid phase, a particular solution to the equations describing water"_
+:::quote{cite="Max Tegmark"}
+“If you were a fish who'd lived your entire life in the ocean, you might make the mistake of thinkng of water not as a substance, but as empty space... You'd probably have no idea that water can exist in three different phases – solid, liquid and gaseous – and that your "empty space" was simply the liquid phase, a particular solution to the equations describing water”
+:::
 
 There's now mounting evidence that our empty space, following this example, also has other phases.
 
@@ -88,9 +102,12 @@ Why's all this important?
 Well, it's because eternal inflation _necessarily entails_ all possible kinds of space. Maybe all 1 × 10^500 of them. Back in the early days, when the universe was full of energy, there was enough energy – more than enough – to change the phase of space. Each region would inflate to become an enormous region, but become separated by inflating boundary regions.
 
 ### Level III: The Many Worlds Interpretation of Quantum Mechanics
+
 The Level III multiverse is rooted in the Many Worlds Interpretation (MWI) of quantum mechanics.
 
-**According to this theory, every time a quantum event occurs, the universe splits into multiple branches. Each branch contains one of the possible outcomes of the quantum event.**
+:::key[Level III]
+According to this theory, every time a quantum event occurs, the universe splits into multiple branches. Each branch contains one of the possible outcomes of the quantum event.
+:::
 
 This leads to an immense number of parallel universes, each representing a distinct sequence of events and choices.
 
@@ -125,6 +142,7 @@ _"Do you feel like you're orbiting the Sun at 30 kilometres per second?"_ asked 
 _"Touché!"_, replied DeWitt.
 
 ### Level IV: The Mathematical Universe Hypothesis (MUH)
+
 > _Our reality isn't just described by mathematics – it **is** mathematics._
 
 Well, that's certainly parsimonious. If true, it explains the uncanny predictive power of maths to explain reality.
@@ -133,13 +151,16 @@ Earlier, we saw that the Level I and II multiverses are implied by inflation.
 
 The Level IV multiverse is a non-negotiable outcome of something Tegmark calls the _Mathematical Universe Hypothesis_ (MUH), which is this view that reality is a mathematical structure.
 
-**The Level IV multiverse is a vast, infinite set of every possible (mathematically consistent) mathematical structure.**
+:::key[Level IV]
+The Level IV multiverse is a vast, infinite set of every possible (mathematically consistent) mathematical structure.
+:::
 
 That would mean worlds can have completely unrecognisable physical laws compared to our own.
 
 Most mathematical structures – take a dodecahedron – can't sustain self-aware substructures (like humans). So the (infinite) set of multiverses is mostly a desert devoid of life, which is confined to a tiny subset of inhabitable "Goldilocks" multiverses. This also goes for our Level II multiverse, where life is only possible in a tiny percentage of multiverses where the effective laws of physics allow for the conditions of life. A tiny tweak in, say, the strength of the gravitational constant or the mass of the electron, would make life impossible.
 
 ## Arguing about the multiverse
+
 **This is really important: parallel worlds are not theories. [They are _predictions of theories_](https://blogs.scientificamerican.com/guest-blog/are-parallel-universes-unscientific-nonsense-insider-tips-for-criticizing-the-multiverse/)**.
 
 Interestingly, the vast majority of writers on the multiverse, which include Max Tegmark alongside other prolific physicists such as Brian Greene and Michio Kaku, do not explicitly assert that the multiverse exist. Rather, they explain the conditions required for the multiverse to exist.
@@ -161,6 +182,7 @@ It turns out to be difficult, though not impossible, to do either without reject
 **\***_Or, you could argue either against the method of scientific enquiry, or if you really wanted to, you could argue against classical logic, which is left-field but really interesting – [I wrote a blog](/posts/what-is-paraconsistent-logic/) about that!)_
 
 ## FWIW...
+
 I'm not a physicist, nor a mathematician, so I wouldn't presume to assign any truth value to any of the scientific matters. What I will say is that we should be willing to accept the logical consequences of our commitments in physics. I've never been keen on what has elsewhere been called "incredulous stare" quasi-arguments against _prima facie_ unintuitive concepts, and [have argued against them](/posts/an-existence-monist-replies-to-incredulous-stare/).
 
 At the same time, I have two thoughts about the argument against parallel worlds from _parsimony_ – in simple terms, that's the idea we should prefer simpler explanations with less baggage ("ontologically light") when all else is equal.
@@ -173,9 +195,11 @@ Rather than having to explain why we, here on Earth, are so special and how ever
 
 We simply say that we're not special at all – our existence is a logical inevitability. We say the wave function never collapses – observation has nothing to do with it.
 
-**Perhaps, on reflection, it's the logical parsimony we should value, rather than the non-proliferation of physical matter.**
+:hl[Perhaps, on reflection, it's the logical parsimony we should value, rather than the non-proliferation of physical matter.]
 
 ### _Further Reading_
+
 **_Our Mathematical Universe: My Quest for the Ultimate Nature of Reality_ – Max Tegmark** – Possibly my favourite book ever written. Seriously! A lively, lucid journey through astonishing subject matter. [Available from Hive](https://www.hive.co.uk/Product/Max-Tegmark/Our-Mathematical-Universe--My-Quest-for-the-Ultimate-Nature-of-Reality/12827492)
 
 **_Just Six Numbers_ – Martin Rees** – Explores how our existence wouldn't have been possible had six numbers that describe the nature of our universe. Interesting context with the "fine-tuning" argument in mind. Chapter 7 is about inflation. [Available from Hive](https://www.hive.co.uk/Product/Martin-Rees/Just-Six-Numbers/16582157)
+

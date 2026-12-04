@@ -33,7 +33,9 @@ export function remarkBlocks() {
             return;
           }
           case 'quote': {
-            h(node, 'blockquote', { className: ['pull'] });
+            // long quotes get a smaller size so they stay readable
+            const words = toString(node).split(/\s+/).filter(Boolean).length;
+            h(node, 'blockquote', { className: words > 35 ? ['pull', 'pull-long'] : ['pull'] });
             const cite = node.attributes?.cite;
             if (cite) node.children.push({ type: 'paragraph', data: { hName: 'p', hProperties: { className: ['pull-cite'] } }, children: [{ type: 'text', value: cite }] });
             return;

@@ -76,3 +76,4 @@ Generally, if a job is that bad that I can't bear to do it myself, I usually do 
 ## Common Sense
 
 Be kind. I like to think I have a brilliant relationship with my employees, and that's been built through honesty and by treating them like humans. Sounds obvious, but so many managers aren't like this at all. I care about my employees, and you should too. Happier employees work harder, produce more and share their ideas. It's possible to manage someone effectively and show them you care about them as a person at the same time. And the nicest part is, the feeling will be reciprocated and motivate you in return, and make you happier too.
+

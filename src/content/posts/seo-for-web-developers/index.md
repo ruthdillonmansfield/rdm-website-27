@@ -16,7 +16,9 @@ coverCredit: Ethan Sees
 
 A little SEO knowledge goes a long way for a web developer.
 
-**SEO, or Search Engine Optimisation, is all about helping the right users find your site by being visible in search results.**
+:::key
+SEO, or Search Engine Optimisation, is all about helping the right users find your site by being visible in search results.
+:::
 
 And SEO is most successful when marketers and developers work together. While marketers will often be best-placed to have SEO knowledge for marketing performance, they'll often not have the technical knowledge to know how to implement it.
 
@@ -25,13 +27,14 @@ This is where developers come in. Knowing SEO basics helps developers understand
 I more or less started my career as a front-end software developer. One way or another, I ended up transitioning through technical growth marketing into being a full-time marketer. I've worked through some interesting SEO scenarios with dev teams and often talk to devs about SEO. So I wanted to share my perspective in the hope you'll find it useful.
 
 ## What is SEO, and where do devs come in?
+
 SEO is all about the process of optimising your site in order to rank as highly as possible in search engines.
 
 To do that, we have to convince search engines like Google or Bing that we're worthy of that high ranking.
 
 We can do this convincing it through **technical means** (like site structure and site speed) and **creative means** (like writing great content and link building).
 
-**Web developers should think about SEO as as an integral part of both their process and their responsibility.**
+:hl[Web developers should think about SEO as as an integral part of both their process and their responsibility.]
 
 _That doesn't mean being an SEO expert!_ But there's still a significant role to play in SEO – there are some things, particularly architectural and technical choices, which often only devs can implement and are best-placed to understand.
 
@@ -44,7 +47,9 @@ I think there are three parts to this:
 But what do devs really need to _know_ about SEO? That's what we'll cover for the rest of this post, and I've broken it down into 5 big topics, starting with...
 
 ## 1. Every site should have these two things
+
 ### First, a robots.txt
+
 Your `robots.txt` file tells search engine robots _how_ to crawl your site.
 
 In particular, it'll tell them which parts to crawl, and which parts _not_ to crawl. [Here's Moz's guide](https://moz.com/learn/seo/robotstxt), and a simple example...
@@ -68,6 +73,7 @@ In practice, you'll find this useful to prevent crawling of pages that search en
 - Include the location of your sitemap.
 
 ### Second, a sitemap
+
 Your sitemap is a file that helps search engines discover your pages. There's not really any need to get into the technical stuff, but in short, Google uses your sitemap to learn about your pages, learn which ones are important and download them quickly. [Here's Google's guide to sitemaps](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap)
 
 **How to do it:**
@@ -83,7 +89,9 @@ Your sitemap is a file that helps search engines discover your pages. There's no
 - If you use a CMS, it might create your sitemap for you!
 - Different search engines work in different ways, and they won't always "obey" your sitemap. Think of it more like a _request_ to the search engine.
 
-> **Takeaway** – Make sure your site has a robots.txt hosted in the root directory that points to a sitemap
+:::key[Takeaway]
+Make sure your site has a robots.txt hosted in the root directory that points to a sitemap
+:::
 
 **Useful tools:**
 
@@ -91,9 +99,12 @@ Your sitemap is a file that helps search engines discover your pages. There's no
 - [Google Search Console](https://search.google.com/search-console) for monitoring, maintaining, and troubleshooting your site's presence on Google
 
 ## 2. Structuring a site
+
 You'll probably get regular requests for new pages and directories from marketers, and making sure it's all structured in a sensible way is a joint effort.
 
-> **Takeaway:** URLs should be **intuitive**, **readable** and **reflect the content** of the page.
+:::key[Takeaway]
+URLs should be **intuitive**, **readable** and **reflect the content** of the page.
+:::
 
 As a marketer, I love it when developers ask good questions about this. Challenging a structural change or string that hasn't been thought out is a great way to make sure the site gets extended in a sustainable, user-friendly way.
 
@@ -113,6 +124,7 @@ Breadcrumbs ("guidance, find-a-skills-bootcamp") from the URL in Google
 :::
 
 ## 3. What good site hygiene looks like
+
 It's a team effort between devs and marketers to maintain the technical health of our website.
 
 It's a good idea for _both_ marketers and developers to audit site health. Each will have their own expertise and knowledge, and know when to raise different types of problems.
@@ -126,24 +138,29 @@ SEMRush's site audit dashboard
 :::
 
 ### A note about response codes
+
 Response codes matter, so I reckon it's worth an aside to cover the big three...
 
 - **200 (OK)** – Make sure all your pages return this by default, unless there's a reason.
 - **404 (Not Found)** – Broken links? Fix 'em. They impact your site's credibility in search engines' eyes (and are rubbish for users, too.)
 - **301 (Permanent redirect)** - This is **crucial** when we change the URL of pages, because it points the "SEO juice" from the old page to the new page. We call that _link equity_. If we don't do this, we lose all the ranking power from the old page!
 
-> **Takeaway** – Audit your site and fix errors that get flagged.
+:::key[Takeaway]
+Audit your site and fix errors that get flagged.
+:::
 
 **Useful Tools:**
 
 - **SEO Audit Tools:** [SEMRush](https://www.semrush.com/siteaudit/) is my favourite. There's also [ahrefs](https://ahrefs.com/) which is another big player.
 
 ## 4. Building pages search engines (and humans) love
+
 Developers are going to be the ones leading the way on some aspects of SEO-friendly site-building.
 
 And, sometimes, us marketers will send briefs which might not consider or cover some SEO best practices. Front-end developers should be there to stop things falling through the cracks.
 
 ### Mobile-first indexing
+
 Developers need to know that Google now uses [**mobile-first indexing**](https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing). In other words, what's on your mobile site predominantly determines how Google indexes and ranks you.
 
 Use the **Page Experience** tool in Search Console to check how Google sees your pages.
@@ -151,6 +168,7 @@ Use the **Page Experience** tool in Search Console to check how Google sees your
 These days, having different content rendering on mobile vs desktop [isn't generally a good idea](https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing).
 
 ### Speed is key
+
 A slow-loading website is a surefire way to turn off both potential customers and search engines. Page speed is a critical factor in SEO rankings and user satisfaction.
 
 Site speed is a big topic [(for a more thorough overview, here's the Moz guide)](https://moz.com/learn/seo/page-speed), but here are some of the headline principles:
@@ -170,6 +188,7 @@ Google Pagespeed Insights
 :::
 
 ### Metadata devs should implement by default
+
 Site metadata tells search engines about your pages. Every marketing page needs:
 
 - **A title tag** – displayed on search engine results pages (SERPs) and browser tabs. Max 60 chars.
@@ -207,12 +226,15 @@ There are more! But these are the ones I think devs should be implementing by de
 ```
 
 ### Devs should know some simple things about headings
+
 Headings and SEO are a marketer's area of knowledge [(more here)](https://clictadigital.com/how-to-use-h1-h2-and-h3-header-tags-for-seo-effectively/), but every front-end dev should know the basics:
 
 - 1 `h1` tag per page
 - Use `h2` tags to organise sections, and `h3`s for even more granularity within those sections
 
-> **Takeaway:** The best pages are those built with both search engine guidelines and human user experience in mind
+:::key[Takeaway]
+The best pages are those built with both search engine guidelines and human user experience in mind
+:::
 
 **Useful Tools:**
 
@@ -221,11 +243,12 @@ Headings and SEO are a marketer's area of knowledge [(more here)](https://clicta
 - **Image optimisation tools:** [PicMonkey](https://www.picmonkey.com/) or [Adobe's free tool](https://www.adobe.com/express/feature/image/resize) for reducing file sizes. [Kraken](https://kraken.io/) is a personal favourite of mine that offers slick lossless compression with an API.
 
 ## 5. Static or dynamic? _(A common source of enormous, costly mistakes!)_
+
 When I first started working with one of my previous employers, the devs were super proud of the site they'd built. They explained how the content dynamically updated in real-time, so all the different elements of a page were fresh and fetched straight from their individual sources. It was clearly a labour of love. From a technical point of view, I'd have been proud to have created what they had.
 
 But it was a huge head-in-hands moment.
 
-**Dynamically generated sites are usually\* a _huge_ SEO headache**.
+:hl[Dynamically generated sites are usually\* a _huge_ SEO headache.]
 
 _\*This is sort of nuanced, but it doesn't matter too much here. There are counterexamples where dynamic content doesn't matter (maybe service pages, user comments), but as a rule of thumb, most of your site should probably be static._
 
@@ -237,9 +260,12 @@ Statically-served sites have a bunch of other advantages in general. They're muc
 
 Another alternative is server-side rendering (SSR), where content is generated on the server and sent to the client as HTML. SSR is a middle ground – it lets us enjoy some of the SEO benefits of static sites, while being able to allow for flexibility and interactivity.
 
-> **Takeaway** – If your site's dynamically rendered, you probably have a project on your hands
+:::key[Takeaway]
+If your site's dynamically rendered, you probably have a project on your hands
+:::
 
 ### Using a CMS for static or server-side rendered sites
+
 You may well already have a Content Management Systems (CMS), especially if you're at a medium or large business. Without one, managing content on static sites can be a pain. A CMS allows your marketers to manage your website's content without needing to manually update code.
 
 A **headless CMS** provides content as data over an API, which can be integrated with static and server-side rendered sites. They're ideal for capturing the SEO benefits of static sites with the ease of content management. Your marketers will love having a CMS, and if you haven't got a small site, you'll absolutely need one.
@@ -251,6 +277,7 @@ A **headless CMS** provides content as data over an API, which can be integrated
 - **CMS:** [Contentful](https://www.contentful.com/) for heavyweight use cases (has version control and much more), [Prismic](https://prismic.io/) is a fast-growing challenger. Both are great.
 
 ## That's it (for now)
+
 SEO is an enormous topic. But, honestly, most web developers won't have to worry about getting into the detail - knowing the basics along with some technical best practice is often enough.
 
 It doesn't need to be complicated. But when you're confident in implementing basic best practices by default, spotting problems and fixing issues, you'll find that little bit of knowledge has a big impact (and can increase your stock value on the job market, too).
@@ -258,3 +285,4 @@ It doesn't need to be complicated. But when you're confident in implementing bas
 A little SEO knowledge goes a long way. Promise!
 
 _PS. While I know a fair bit about SEO, I'm not an expert – and SEO moves really fast! If you see something that isn't quite right or out of date, or want to share your thoughts, I'd love to hear from you. [You can contact me here.](/contact/)_
+

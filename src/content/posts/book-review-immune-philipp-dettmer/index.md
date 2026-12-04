@@ -25,6 +25,7 @@ I was first introduced _Immune_ through an extraordinary YouTube channel called 
 The founder of Kurzgesagt, Philipp Dettmer, is the author of this book. And he says himself that he's a pretty unlikely science communicator – as he says, he paid no attention at school and dropped out at 15. But he met an inspirational teacher that showed him that if you present things differently, they become fascinating.
 
 ### A new world to discover inside our bodies
+
 The immune system is cool, exciting (and sometimes kinda scary), and you can feel Dettmer's excitement all the way through. It felt like a shared journey. And it was so sharable, intermittently throughout the book I'd say to my partner, "Hey, I just learned something! Did you know..." to which they'd agree "I didn't know that. That _is_ cool!"
 
 For us, today might be a day like any other. But most of us are blissfully unaware of the constant dramas unfolding within us.
@@ -48,6 +49,7 @@ Despite the fact that without our immune system, we'd be dead within days, it's 
 Maybe that's because it's so complex, there aren't many science communicators able to tackle it confidently. Fortunately, Dettmer's here to save the day.
 
 ### One of the most readable books I've read
+
 It's written in refreshingly conversational, plain English. It couldn't be further from, say, a textbook..!
 
 Structurally, it's broken down into very digestable chunks. There's a lot in the book, but most chapters have between three and eight pages of text, and maybe an illustrated page or two – which makes it easy to dip in and out of too.
@@ -59,6 +61,7 @@ And it's a _beautiful_ book, too. It's got plenty of stunning illustrations that
 For those that are into this kind of thing, the hardback edition is beautifully made, satisfyingly weighty and printed with vibrant colours – heck, it even _smells_ good (know what I mean?!)
 
 ### Something to get you started
+
 Kurzgesagt videos are awesome! Here's one to kick off with, if it's a new channel for you.
 
 ::youtube{id="LmpuerlbJu0"}
@@ -66,3 +69,4 @@ Kurzgesagt videos are awesome! Here's one to kick off with, if it's a new channe
 _Courtesy of kurzgesagt.org_
 
 In the UK, _Immune_ by Philipp Dettmer is [available from Blackwell's here](https://blackwells.co.uk/bookshop/product/9781529360684?gC=5a105e8b&gclid=EAIaIQobChMI3PGWmKGk9QIVSbDtCh33VgxSEAQYASABEgLg__D_BwE) or [from Waterstones here](https://www.waterstones.com/book/immune/philipp-dettmer/9781529360684). Find a place to [buy it internationally here](https://linktr.ee/ImmuneBook).
+

@@ -106,3 +106,4 @@ There’s no such thing as cookie-cutter CV perfection
 What consitutes a ‘perfect’ CV for you depends on your writing style, your experience and the job you’re applying for.
 
 But follow these guidelines and you will be one big step closer to your first Junior Developer job!
+

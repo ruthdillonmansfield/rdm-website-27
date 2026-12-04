@@ -15,9 +15,12 @@ Most people have heard of Ockham's Razor. Many accept this principle without eve
 In this (yes, rather nerdy) post, I want to go through the processes of understanding, challenging and assessing the Razor in a bid to decide to what extent it should ever be used in philosophy (and, indeed, beyond).
 
 ## What is Ockham's Razor?
+
 The modern canonical definition goes something like this:
 
-**_Do not multiply entities without necessity._**
+:::quote{cite="Ockham's razor"}
+Do not multiply entities without necessity.
+:::
 
 Oddly enough, William of Ockham never actually said this – but the sentiment, at least, did come from him.
 
@@ -26,6 +29,7 @@ In philosophy, Ockham's Razor is a tool which can be used to help to assess the 
 But it hasn't gone without opposition and should not go without scrutiny. We'll explore Ockham's Razor more deeply by examining the important parts of the requirement not to multiply entities without necessity.
 
 ## What does it mean to "multiply"?
+
 On reflection, _prima facie_, it's a little worrying to think that in metaphyics, we should (all other things equal) always prefer theories with fewer entities. It is one thing to try to keep one's ontology slim by rejecting, say, the existence of mathematical objects. But if I create a theory of a possible world that contains 1000 concrete objects, and you respond with a theory that contains 999, it's hard to see why we should prefer it.
 
 Perhaps there should be more to it than simply saying that we should not multiply _any entity_ without necessity. We can choose either to be very generalistic ("entity") or highly specific ("mathematical objects", "second-order properties" or "concreta"). Perhaps Ockham's Razor is concerned only with multiplying _types_ of entities by necessity.
@@ -41,6 +45,7 @@ Now, Avogadro could have assumed that the number of atoms per molecule was 4 at 
 Before using the Razor, we need to think about how general we are being about types or tokens.
 
 ## What count as "entities"?
+
 Do we count entity-hood as binary (i.e. something either counts as an entity, or it doesn't) or do different types of entity have different weights?
 
 Let's think about the two opposite ends of the spectrum when it comes to answering the Special Composition Question: when do objects compose? The mereological nihilist believes that objects never compose, so the only type of object is a merological simple or "atom". But the mereological universalist says they always compose, so there is an object in existence which is the-Moon-and-a-sixpence, and an Eiffel-Tower-and-the-core-of-Venus object.
@@ -52,6 +57,7 @@ But if we are forced to either exclude or include these entities and give them v
 Some philosophers, such as Jonathan Schaffer and Ross Cameron, have challenged the open definition of "entities", preferring to add a qualifier that only _fundamental_ entities should not be multiplied without necessity. This, however, has been challenged.
 
 ## What counts as "necessity"?
+
 Where do we draw the line as to what counts as "necessary"? What if positing an extra entity is not strictly _necessary_ but would be incredibly helpful in allowing us to avoid other theoretical vices, such as counter-intuitiveness?
 
 On the other hand, what is a good reason for something to be necessary? If I say it is necessary because I enjoy doing it, and to me that constitutes necessity, one would imagine Ockham wouldn't have been too impressed.
@@ -61,6 +67,7 @@ We could even question whether we need to say "without necessity" at all. If we 
 It's not clear cut, and this is something which must be considered when invoking Ockham's Razor.
 
 ## The verdict
+
 To the avid enthusiast of theoretical virtue, in clear-cut cases, there is no obvious reason not to use Ockham's Razor to help us decide which theory to prefer. After all, the fewer entities in a theory, the less there is to be wrong about.
 
 However where Ockham's Razor is used as part of a wider theoretical calculus which might, for example, consider other virtues such as parsimony, simplicity, unification and intuitiveness; it's important to think carefully about how we are qualifying the rather open aspects of the principle.
@@ -76,3 +83,4 @@ _Further Reading_
 [What Not to Multiply without Necessity - Jonathan Schaffer](http://www.jonathanschaffer.org/laser.pdf)
 
 [Do Not Revise Ockham's Razor Without Necessity – Sam Baron and Jonathan Tallant](http://eprints.nottingham.ac.uk/35006/1/Do%20not%20revise%20Ockhams%20razor%20Accepted.pdf)
+

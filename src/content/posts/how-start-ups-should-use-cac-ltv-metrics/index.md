@@ -17,7 +17,7 @@ I've spend the last seven years of my career in start-ups, from early-stage to e
 
 We can't just Google "what should our Customer Acquisition Cost be". The right answer for us at our growth-driven start-up won't be the same.
 
-**That's because, firstly, we don't have the same data available to us, and secondly, our goals aren't the same as typical businesses.**
+:hl[That's because, firstly, we don't have the same data available to us, and secondly, our goals aren't the same as typical businesses.]
 
 The earlier-stage we are, the more true that often is.
 
@@ -28,6 +28,7 @@ When we understand how they need to work, we're giving ourselves power – the 
 **I don't claim to be an expert – I'm just sharing knowledge and experiences I've picked up over time. If you've got thoughts or feedback, [please feel very welcome to get in touch!](/contact/)**
 
 ## 1. Customer Acquisition Cost (CAC)
+
 > Customer Acquisition Cost (CAC) measures the total cost of acquiring a new customer.
 
 To calculate CAC, also called _Cost Per Acquisition_ or _CPA_, we divide the total marketing and sales expenses by the number of new customers acquired in a specific period.
@@ -43,6 +44,7 @@ Traditionally, marketers will segment CAC, and use it to indicate which tactics,
 At start-ups, the metric can do even more heavy lifting – we can use CAC to assess the success of experiments and develop a fuller picture of what channels and tactics work. More importantly, we can compare CAC to the lifetime value of each customer (more on this later) to help us predict the sustainability of our growth, set budgets and more. And it's a [core metric](https://foundersnetwork.com/blog/startup-metrics/) for our conversations with investors. As we grow, we use CAC – typically blended CAC – as an indicator of overall business health.
 
 ### What should be included in CAC?
+
 What we include in CAC depends on what we're using it for.
 
 Typically, writers on this topic will tell us that CAC should capture **direct** costs associated with both **marketing** and **sales**. But we have to decide whether we're including **indirect** costs.
@@ -84,6 +86,7 @@ Keeping the calculation simple and focused on direct acquisition costs might be 
 Meanwhile, if our use case is just comparing the performance of paid marketing channels, I'd probably be excluding salaries.
 
 ### What should our CAC be?
+
 Sorry – cop-out incoming! It depends.
 
 We're best off thinking about CAC in relation to the _value_ that each customer brings over the lifetime of their relationship with our business (the lifetime value, or LTV).
@@ -91,9 +94,12 @@ We're best off thinking about CAC in relation to the _value_ that each customer 
 We haven't talked about LTV yet, or the relationship between the two – so let's get into that now.
 
 ## 2. Lifetime Value (LTV)
+
 At start-ups, we need to develop an idea of the value of a customer over the course of their relationship with the business quickly. This is **Lifetime Value**, or **LTV**, also called _Customer Lifetime Value_ or _CLV_. It helps us evaluate and project key things like long-term profitability.
 
-> Lifetime Value (LTV) measures the total revenue a business can expect from a single customer throughout their relationship with our company.
+:::key[Definition]
+Lifetime Value (LTV) measures the total revenue a business can expect from a single customer throughout their relationship with our company.
+:::
 
 :::figure
 ![How LTV is calculated](./ltv.png)
@@ -104,6 +110,7 @@ Simplified LTV calculation
 That's simplified – in reality, how we calculate LTV depends on our business model...
 
 ### How should start-ups calculate LTV?
+
 This is tough! I've found that sitting down with sparse numbers and trying to apply one-size-fits-all wisdom doesn't achieve much.
 
 We usually just don't _have_ the data we need to accurately predict LTV.
@@ -112,7 +119,7 @@ The second challenge is that, much more than more mature businesses, we have to 
 
 But we need LTV to assess long-term business viability, and potentially demonstrate returns on investment to investors.
 
-**Most teams calculate LTV based on the average purchase value, purchase frequency and average customer lifespan.**
+:hl[Most teams calculate LTV based on the average purchase value, purchase frequency and average customer lifespan.]
 
 **When we use LTV for our start-up, we have to do things a bit differently. Here are some things I think about when modelling:**
 
@@ -130,7 +137,7 @@ It's all going to be a lot more speculative since we can't rely on established p
 Simplified LTV workings for a B2C eCommerce business
 :::
 
-**But a word of warning: over-optimism is dangerous (my fingers have been thoroughly burned – but I've also learned that the vast majority of directors and founders will tend towards over-optimism. Same with assuming sales will close, if that's familiar..!) Forward-looking assumptions need justification. Avoid those "finger in the air" temptations.**
+:hl[But a word of warning: over-optimism is dangerous (my fingers have been thoroughly burned – but I've also learned that the vast majority of directors and founders will tend towards over-optimism. Same with assuming sales will close, if that's familiar..!) Forward-looking assumptions need justification. Avoid those "finger in the air" temptations.]
 
 For subscription models, we have to make the calculation based on our expected monthly recurring revenue (MRR), and consider our expected churn rate.
 
@@ -143,6 +150,7 @@ Simplified LTV workings for subscription-based businesses
 Finally, while a more typical use of LTV might not need it (e.g. using LTV in marketing), consider taking into account direct costs like hosting and support. It'll give a more accurate picture of how scaling needs to happen and how healthy the relationship between CAC and LTV is – more on this very shortly.
 
 ### How to go about improving LTV
+
 I used to work at a tech education start-up which essentially sold one product. We spent years working out how to extend our relationship with our customers, and it involved all kinds of stuff, from expanding our set of products, working out how to get customers to chain purchases, improving the support and playing with pricing.
 
 I come from growth marketing, and I think the [growth marketing approach](/posts/what-growth-marketing-is-not/) – particularly, being concerned with the entire customer lifecycle, not just acquisition – is what is needed here for many start-ups.
@@ -160,9 +168,12 @@ But the step before that is establishing product-market fit. If we've not found 
 When we have delighted customers, we're likely to increase LTV.
 
 ## 3. The CAC:LTV Ratio
+
 > The CAC:LTV ratio helps us compare the value of a customer and the cost of acquiring them.
 
-**If your ratio is 1:3, then your lifetime value is three times the cost of acquiring a customer. It means that for every $1 you spend, you get $3 back.**
+:::key
+If your ratio is 1:3, then your lifetime value is three times the cost of acquiring a customer. It means that for every $1 you spend, you get $3 back.
+:::
 
 Generally, businesses use LTV:CAC to decide how to allocate budget for marketing, sales and customer service.
 
@@ -171,19 +182,20 @@ In growth marketing, we can use it to tell whether the investment in acquiring c
 Leaders can use the CAC:LTV ratio to help tell whether spending on customer acquisition is sustainable and if it aligns with long-term profitability goals. This ratio (and these metrics) are super useful for modelling scenarios, and planning for them – doing this shows how different strategies could impact our future financial health.
 
 ### What start-ups should look for in CAC:LTV
+
 When we're in a start-up, we have to think about CAC:LTV in a different way than we otherwise would.
 
 Outside of start-ups, a healthy ratio would be one where the lifetime value of a customer significantly exceeds the cost of acquiring them. It's a bit unhealthy to generalise, but as a yardstick, we might expect it to take around **a year** to recoup the cost of acquiring a customer, and a ratio of **1:3** is broadly considered to be roughly ideal. Really though, what a "good" CAC:LTV ratio looks like depends very heavily upon our industry and business model.
 
 Early-stage startups might have a lower ratio due to aggressive growth tactics. And this is usually acceptable to investors.
 
-**The conventional wisdom just doesn't apply in quite the same way at start-ups focussed on rapid growth.**
+:hl[The conventional wisdom just doesn't apply in quite the same way at start-ups focussed on rapid growth.]
 
 When we're focussed on rapid growth, it's acceptable to do things that **don't scale**, when we have a good reason. Obviously, we have to make these decisions in the context of our cashflow and burn rate.
 
 I've spent time with a SaaS startup that were still confirming product-market fit. Feedback and close relationships with customers were far more valuable than the expected revenue, so we were willing to pay much more than usual for an acquisition. Each customer was an invaluable opportunity to learn, test the conversion funnel and the sales process, and improve the product.
 
-**I can think of a number of other good justifications for a lower CAC:LTV ratio. Here are a few – there will be many more!**
+:hl[I can think of a number of other good justifications for a lower CAC:LTV ratio. Here are a few – there will be many more!]
 
 - Building close customer relationships in return for feedback
 - Going for the word-of-mouth approach
@@ -204,6 +216,7 @@ Naturally, the goal and focus has ultimately got to be reaching a sustainable, h
 Remember that if you're not including net profit and costs in LTV, when using CAC:LTV for high-level strategic purposes or financial reporting, we have to factor those in. Otherwise, we can't tell if the business model is sustainable.
 
 ### When CAC:LTV looks low
+
 As we scale, it becomes more important to bring our CAC:LTV ratio towards a healthy benchmark.
 
 A low CAC:LTV (relative to our benchmark and growth stage) is telling us that we're spending too much to acquire customers, relative to the value they're bringing.
@@ -217,17 +230,19 @@ In this situation, I'd be asking:
 **3. Can we improve our products or services?** Perhaps there are ways for us to improve our value proposition. If we can do that, maybe we can increase spend or increase purchases per customer. We might also consider our pricing strategy.
 
 ### When CAC:LTV looks high
+
 This is a great problem to have, especially for a start-up. But it can be a sign we're missing opportunities.
 
 Why? Well, if we're spending very little to get new customers, and customers have a high value over their lifetime, we could be under-investing in getting new customers.
 
-**In other words, a high CAC:LTV means we may have untapped growth potential.**
+:hl[In other words, a high CAC:LTV means we may have untapped growth potential.]
 
 How we tap that potential is of course a big strategic conversation, but we might consider things like investing more in customer acquisition, or looking into new markets or products.
 
 Quick word of warning though – before acting on a high CAC:LTV, be sure to know what's driving it! If it's the result of short-term tactics that don't scale, those need to be dealt with first.
 
 ## Wrapping up
+
 When we're wrestling a start-up, we have to adapt metrics and use them in a way that makes sense for our unique journeys.
 
 The conventional wisdom that suits established businesses doesn't always apply in the same way.
@@ -235,3 +250,4 @@ The conventional wisdom that suits established businesses doesn't always apply i
 But when we use them right, CAC, LTV, and the CAC:LTV ratio can give us plenty of power.
 
 **I don't claim to be an expert, and I'd love to hear your thoughts. Do you agree with these insights, or do you have a different perspective? Have any of your own words of widwom? [Please get in touch with me here!](/contact/)**
+

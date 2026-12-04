@@ -25,6 +25,7 @@ But this is almost an aside. By a country mile, what matters most is that this b
 Olusoga takes us all the way from arrival of the first black people in Britain in the 16th century through various eras, each characterised by a different relationship between the British Isles and the black people in Africa and the Caribbean, and a different British social and political climate within which the understanding and position of black people sociological imagination evolved constantly.
 
 ## The Forgotten History of the British Slave Trade
+
 The determination of British politicians since the middle of the 20th century to expunge all evidence and knowledge of Britain's slave trade and practice of slavery leaves most of us with very little knowledge of Britain's enormous role in the exploitation of black lives. In fact, most of us can picture American slavery more clearly than British slavery.
 
 We learn about how it came to be that half of all of the Africans who were taken captive during the slave trade in the 18th century were transported over the ocean by British ships and the horror they endured which must never be forgotten – and how, against the rise of Christian philanthropy amongst other ideas and movements, a moral fervour against slavery grew on the British Isles leading to an enormous movement of abolitionism spanning all levels of society. Meanwhile, violent rebellions began in the colonies. It finally led to the abolition of the slave trade and slavery respectively in 1808 and 1883, but the role that the enslaved people had in their own emancipation is largely forgotten.
@@ -34,6 +35,7 @@ Most fascinating, if not alarming, was learning about the first time that the di
 The slave trade shaped the modern world, and its legacy lingers even now, shaping our lives. In fact, the British taxpayer only stopped paying back the enormous debt taken out in the 19th century to "compensate" slave owners for the loss of their "property" in 2015.
 
 ## Post-Abolition – The Contradiction of Abolition and Racism
+
 Olusoga shows us two sides to what happened between abolition and the World Wars. Yes, Britain did take the lead in ending slavery worldwide. There was a great sense of moral superiority and over the next few decades being anti-slavery became widely thought of as a feature of being British – but the truth was that racist ideas permeated the minds of white British people. That black people were suited to labour. That they were unintelligent. That they did not progress into adulthood in the same way as white people. Anti-slavery did not equate to non-racism. This was the other reality of post-abolition Britain. By the second half of the century, despite widespread celebration and knowledge of the achievements and fame of black people, racial attitudes were hardening and sympathy for black people was dwindling, fuelled by the importation of American racism and Social Darwinism, which was used to argue that black people were suited to servitude. Meanwhile not only was effort was made to help the newly liberated former slaves build new lives for themselves but white commanders oversaw violence and murder against black people.
 
 He also highlights the hypocrisy of the Industrial Revolution. Our memory of this time – a proud history of coal, iron and cotton – misses out the central aspect of the Revolution – the complete dependence of this period on American slavery. Enslaved black people spent their entire lives producing the cotton that fuelled the Revolution.
@@ -43,6 +45,7 @@ When European nations carved up the African continent during the Scramble for Af
 Racial attitudes towards black people all the way into the 21st century are predicated upon the centuries of rapidly evolving racist ideology that have come before – so deeply rooted in each of us today that only a concerted effort over the course of our lives can hope to uproot them.
 
 ## The World Wars and Beyond
+
 Olusoga demonstrates how a very deliberately anti-black system, anti-black policy and the whitewashing of history became rife after the beginning of the First World War. Politicians during the war and after went to great pains to exclude black people from service, systematically remove their achievements from record, remove them from Britain and prevent their entry, and plot to portray black people as lazy and immoral. Violent acts of racism by the masses and abuse by the police are forgotten by our history books.
 
 Black names were omitted from the columns past which troops marched at the Victory Parade, which West Indian or African troops were not permitted to take part in. The press described black people as "savages" and the first ever state-sanctioned race discrimination came about in 1920, where black seamen in Britain were forced to register with the police and prove their nationality, or else be issued with an "Aliens Card", making deportation far easier. Between the wars, black people were driven from their homes and lynched by enormous mobs of racist white people who felt black people were, for example, endangering white women or taking their jobs. But this history is never taught.
@@ -52,6 +55,7 @@ Numerous attempts were made to prevent the arrival of the _Empire Windrush_, a s
 Racism didn't end with slavery. It didn't end a century ago. It didn't end in the 1980s, when the Met police launched racist campaigns against black people. To believe that racism is all but gone is a myth that it is dangerous to believe – and it is black people who will bear the brunt of our ignorance, yet again. History cannot be allowed to carry on repeating itself.
 
 ## A duty to learn
+
 This doesn't scratch the surface. I've only shared with you a few of the things that stuck in the front of my mind – there is _so_ much more to uncover in this book alone, not to mention beyond. Triumphs of black people which changed the course of history, great achievements of Africans and West Indians across three continents, but also great tragedies and abuse and loss of black life in numbers the human brain isn't wired to understand. Yet we must try.
 
 All white and white-passing people should learn black history. In fact, black history cannot be separated from "history" – it's far too deeply interwoven. But the history we are taught at school is whitewashed. And make no mistake – the fact that children are taught government-approved white-washed history is political.
@@ -59,3 +63,4 @@ All white and white-passing people should learn black history. In fact, black hi
 David Olusoga is the perfect guide through this forgotten history that needs now more than ever to be remembered again.
 
 I would love to hear and share your recommendations. If you have a book, podcast, documentary or something else to suggest, [pop me a message on Twitter](https://twitter.com/RuthYMNg/).
+

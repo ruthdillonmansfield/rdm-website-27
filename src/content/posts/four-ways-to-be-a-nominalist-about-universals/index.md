@@ -23,6 +23,7 @@ In this blog, I'll offer a very high level view how universals answer this quest
 So, what is it about my banana that gives it its "yellowness"?
 
 ## One answer: universals
+
 Disclaimer: As a stubborn ontological minimalist, I don't like universals very much. I find the idea unparmonious since it adds some - if not several - layers of unecessary complexity on top of our best science (although this, by itself, should not be our only motivation. I'm not too sure about naturalism!)
 
 Let's imagine for a moment that I have two bananas in a bowl.
@@ -31,16 +32,20 @@ These two objects all have something in common. They're all the same colour. We 
 
 According to some, universals _are_ what explains the similarity: they all share common qualities or characteristics, or in other words, they borrow from the universal of "yellowness".
 
-**So universals are abstract entities which can be instantiated by any number of objects or "particulars".**
+:::key
+So universals are abstract entities which can be instantiated by any number of objects or "particulars".
+:::
 
 It's important that on this understanding, particulars are concrete objects and universals are abstract objects. By-the-by, universals aren't all properties - they can also explain types or kinds, such as mammals, as well as relations, such as left-of or sister-of.
 
 ## Four options
+
 We have a choice. We can either be realists about universals, nominalists (who deny universals are necessary to explain why things seem to have properties) or conceptualists (who deny universals exist, but admit that they do _in the mind_).
 
 I explore in whistle-stop detail four of the more historically important types of nominalism about universals.
 
 ## 1) Trope Nominalism
+
 Why think that our two bananas all get their "yellowness" from the same place?
 
 Trope nominalists think there _are_ instances of properties. They call them "tropes". Tropes do a lot of the ontological hard work for us by constructing both properties and particulars.
@@ -56,6 +61,7 @@ But when we start to get a bit more 'meta', this idea doesn't hold up to scrutin
 So what then? A second-tier trope that itself "sticks" to first-tier tropes? This looks like it could start getting a bit messy, in a regressive kind of way...
 
 ## 2) Class Nominalism
+
 A class nominalist would say that all it means for something to be red is for it to belong to the _class_ of all red things.
 
 Property _x_ exists if there is something that is _x_.
@@ -71,6 +77,7 @@ An appeal to Lewis' [Modal Realism](/posts/celebrating-david-lewis-modal-realism
 Indeed, it's not even obvious that this is enough. It only works for contingent properties - but what about necessary properties of objects? We want to believe that the set of all the things with three sides is the same as the set of things with three corners. But being confronted with two sets of the same kind of thing doesn't distinguish the properties.
 
 ## 3) Resemblance Nominalism
+
 This kind of nominalism cuts out this talk of truly existent properties, and I think that can only be for the better.
 
 Resemblance nominalists say that Banana A has the property of "yellowness" if it _resembles_ other things which are also yellow, like Banana B. More broadly, the thing that makes it true that _"x is p"_ is that _x_ resembles other things which are _p_.
@@ -80,6 +87,7 @@ The matter that needs scrutiny here is this - what makes it true that _x_ resemb
 As with class nominalism, the resemblance nominalist must face the objection of _coextensive properties_, and could handle the objection in the same way.
 
 ## 4) Predicate Nominalism
+
 Predicate nominalism was championed by none other than Quine. The predicate nominalist will believe, broadly, that properties exist _in name only_.
 
 We call bananas "yellow", but there isn't some corresponding property of "being yellow".
@@ -91,6 +99,7 @@ To deny this - as Quine did - is to be what is known as an _Ostrich Nominalist_,
 This has the benefit of being very parsimonious. We're not making any ontological commitment to anything except for particulars.
 
 ## Reflecting on our options
+
 There are plausible routes down any of these roads. Whilst they may need some degree of fine-tuning, there are defensible philosophical positions within each.
 
 One may be suspicious that something is wrong with the debate as a whole. I certainly share a suspicion about the very idea of properties, never mind universals, and make it my mission to create an ontological account of reality which does away with these notions. There's something suspicious, too, about the idea of particulars, but I won't get into that here.
@@ -105,3 +114,4 @@ If you're interested in reading further, you may like to take a look at:
 - Lewis, D 1986, On the Plurality of Worlds
 
 Enjoy!
+

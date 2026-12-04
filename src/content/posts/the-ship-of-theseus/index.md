@@ -16,32 +16,34 @@ coverAlt: ''
 ---
 
 ## The Paradox of the Ship of Theseus
+
 The Ship of Theseus is an ancient Greek thought experiment about identity and identity change. It was first recorded by Plutarch and famously discussed by the likes of [Heraclitus](https://www.thecollector.com/greek-philosopher-heraclitus-ephesus-quotes/) and [Plato](https://www.thecollector.com/plato-philosophy-breakthroughs/).
 
 Central to this paradox is a ship associated with Theseus, which, over time, had each of its wooden parts replaced as they wore out.
 
 Eventually, every single piece of the ship was replaced with a new one, leaving us with a puzzling question:
 
-**Is this renovated ship still the same Ship of Theseus, or has it transformed into something entirely different?**
+:hl[Is this renovated ship still the same Ship of Theseus, or has it transformed into something entirely different?]
 
 ## The ontological status of the ship
+
 That's philosophical jargon for "what's the nature of the ship's being and identity?"
 
 There are three possibilities:
 
-**1. The ship is still the Ship of Theseus**
+### 1. The ship is still the Ship of Theseus
 
 If this turns out to be the case, we must then ask:
 
 > How did the ship maintain its identity? Why?
 
-**2. The ship is no longer the Ship of Theseus**
+### 2. The ship is no longer the Ship of Theseus
 
 If this turns out to be the case, we must then ask:
 
 > When did the ship cease being the Ship of Theseus? Why?
 
-**3. There never was a Ship of Theseus**
+### 3. There never was a Ship of Theseus
 
 If this turns out to be the case, we must then ask:
 
@@ -50,9 +52,10 @@ If this turns out to be the case, we must then ask:
 The Ship of Theseus is mythical, but the thought experiment draws parallels with things we care very much about. Like _ourselves_. Human cells are completely replaced roughly every seven years, yet we want to argue we retain our identity, just like the Ship of Theseus.
 
 ## Two ships
+
 Thomas Hobbes extended the puzzle centuries later.
 
-**If we gathered all of the old planks and used them to build a second ship, which ship – if either – would be the original Ship of Theseus?**
+:hl[If we gathered all of the old planks and used them to build a second ship, which ship – if either – would be the original Ship of Theseus?]
 
 :::figure
 ![Two Ships of Theseus? Hobbes](./two-ships.jpg)
@@ -68,6 +71,7 @@ We now have four possible answers.
 4. Neither ship is the Ship of Theseus
 
 ## Beginning to solve the paradox
+
 Let's start by asking – what constitutes the _identity_ of the ship? We have a few rough options:
 
 1. **Materialist view:** The physical components of the ship make up the Ship of Theseus
@@ -75,7 +79,8 @@ Let's start by asking – what constitutes the _identity_ of the ship? We have 
 3. **Culturalist view:** The history and cultural significance determine the identity of the Ship of Theseus
 
 ## The materialist view
-**The materialist view is that the identity of an object is tied to its physical components.**
+
+:hl[The materialist view is that the identity of an object is tied to its physical components.]
 
 According to this perspective, the Ship of Theseus retains its identity as long as the original materials remain. Once a single component is replaced, the ship loses its identity as the original Ship of Theseus. Variations of materialism have been defended since all the way back in ancient Greek philosophy by the likes of Aristotle, and since by the likes of Locke and Van Inwagen.
 
@@ -94,6 +99,7 @@ Robin? :credit[Ted Torques]
 But what about the structuralist and culturalist views? Before we get into these, I want to add some more technical colour by distinguishing between two types of identity.
 
 ### Strict Identity vs. Loose Identity
+
 In philosophy, there's a distinction between **strict identity** and **loose identity**. Understanding it will be useful here.
 
 **Strict identity** follows the principles of [_Leibniz's Law_](https://plato.stanford.edu/entries/identity-indiscernible/) – also called the _Identity of Indiscernables_, which states that if two objects are identical, they must share all the same properties.
@@ -107,6 +113,7 @@ Loose identity, on the other hand, permits some alterations in an object's prope
 We could say, if we wanted to, that the Ship of Theseus remains the Ship of Theseus in the sense of _loose identity_ – explaining why we can still refer to it in everyday discourse – but that it loses _strict identity_.
 
 ## Culturalism
+
 We're now in a position to discuss the culturalist view. This is the view that the history and cultural significance determine the identity of the Ship of Theseus. When we talk about the ship through the lens of culturalism, we're generally interested in _loose identity_.
 
 Under the culturalist view, the renovated Ship of Theseus would still be considered the same ship because it retains its connection to the original ship through its history and the shared understanding of its significance. This view allows for the notion of continuity and preservation of identity through the context in which the object exists.
@@ -120,9 +127,10 @@ There's still an interesting debate to have, though, about how we confer (loose)
 More on this later.
 
 ## Structuralism
+
 Let's look at another more ontological option – the structuralist view.
 
-**Perhaps the structure and form of an object are more important than its physical components.**
+:hl[Perhaps the structure and form of an object are more important than its physical components.]
 
 That would mean maintaining the same structure, even with different materials, would preserve its identity.
 
@@ -131,6 +139,7 @@ This viewpoint allows us to account for changes in an object's physical componen
 But there are problems with structuralism. Let's look at two big ones. We'll start with the problem of vagueness (which is also a problem with materialist views) and then look at the problem of multiple identical objects.
 
 ### The Sorites Paradox and vague identity
+
 When does a heap of sand cease to be a _heap_, if we remove grains one by one?
 
 :::figure
@@ -160,6 +169,7 @@ If they are identical, then any property that Lumpl has, Goliath must also have,
 Both the Sorites Paradox and the Lumpl and Goliath thought experiment reveal that our language and cognition may not be well-equipped to handle such complex and nuanced issues. Perhaps this vagueness is a feature of our language and cognition, rather than an inherent property of objects themselves.
 
 ## Four-Dimensionalism: A satisfying solution?
+
 [Four-dimensionalism](https://plato.stanford.edu/entries/temporal-parts/) proposes that objects extend in time as well as space, forming four-dimensional "space-time worms".
 
 The four-dimensional Ship of Theseus is a series of slightly different, temporal parts of one four-dimensional object.
@@ -175,6 +185,7 @@ The theory has intriguing implications for understanding things like personal id
 Just as the ship, we humans consist of a series of temporal parts making up our four-dimensional 'self'. This perspective recognizes each moment of our existence as a part of our interconnected four-dimensional being.
 
 ## Wrapping up
+
 The Ship of Theseus is a thought experiment, but you and I are not. We feel we want to satisfy our intuition that we are numerically identical to ourselves when we were three years old. Preserving that intuition turns out to be complicated.
 
 For what it's worth, I'm happy to say there is no fact of the matter about at what points the Ship of Theseus is the Ship of Theseus, and indeed, when it is not.
@@ -190,6 +201,8 @@ Enough of that for now, but I [defend existence monism from the incredulous star
 In the end, even if we were to accept that objects like the Ship of Theseus are "convenient fictions," these fictions have real-world consequences. They shape our interactions, our morality, our laws, and our self-understanding. We may not be able to pin down the essence of identity or locate the precise boundary where one identity becomes another, but that does not make the journey any less worthwhile.
 
 ### Further reading/watching
+
 **Advanced book: Writing the book of the world – Theodore Sider** – All about structure, or "joint carving," and how it underpins our understanding of the world. Challenging but rewarding. [Available from Wordery](https://wordery.com/writing-the-book-of-the-world-theodore-sider-9780199687503)
 
 **Introductory book: Metaphysics: An Introduction – Jonathan Tallant** – An accessible introduction to a range of topics in metaphysics from the person who kindly supervised my dissertation. In particular, he covers material constitution, told through the lens of truthmaking. [Available from Wordery](https://wordery.com/metaphysics-dr-jonathan-tallant-9781350006706/GB)
+

@@ -19,13 +19,16 @@ In the grand scheme of things, I know almost nothing about crypto trading. I kno
 
 Like almost every amateur trader, I have made loads of mistakes, and wanted to share them as a word of solidarity and insight to those who are dabbling, or thinking about dabbling, in the murky world of crypto trading.
 
-**_This isn't financial advice. I am an amateur trader sharing my mistakes and experiences._**
+:::key[Heads up]
+This isn't financial advice. I am an amateur trader sharing my mistakes and experiences.
+:::
 
 My overall strategy is medium-term wins. I try to be selective, executing at most one or two trades per month. Bear in mind that everyone's strategy will be different. You'll have different goals to me, and a different approach to risk. When I started investing in crypto, I was looking for medium-term wins. My strategy was certainly not HODL, but I didn't want to get into short-term trades lasting days either. I was looking for more gradual progress, planning exit strategies contingent on performance and sticking to them.
 
 This post is about a few of my biggest, pivotal failures and the lessons learned from them. After all, the best way to learn lessons is by proxy..!
 
 ## 1. I got emotional and lost money
+
 It's April 2017, and I believe Ethereum is going to blow up. I've bought in at roughly $85, and I've spent countless hours late at night researching blockchain, cryptocurrency, trading principles, all that jazz. I had a clear plan, with an exit strategy and a stop loss. The price rose steadily to start with, until reaching a high of $290 roughly late May. Then it started to plummet down to $200.
 
 _Panic._ Had I been hoodwinked into buying a dream? Was I about to lose all the money I'd invested? _Sell._
@@ -33,6 +36,7 @@ _Panic._ Had I been hoodwinked into buying a dream? Was I about to lose all the 
 My stop loss wasn't even close. I bought back into Ethereum at roughly $260 and sold it again around $350, bought it back at $400, and eventually sold for an overall decent profit near its all-time high. But not before panic selling the coin twice on the way up. Despite the fact that the technical analysis could have told me my choices were poor, despite the fact that selling when those patterns occured was not part of the plan devised for the type of trader I was, I let my emotions lead me and they ate into the profit I made in the end. _Just one example... I have done this numerous times!_
 
 ## 2. I forgot what kind of trader I am, and I lost money
+
 As I mentioned before, my strategy is medium-term wins, making selective trades. But in 2018, I started to forget what my strategy was. By mid-2017, I was getting confident. Too confident. Frequenting CryptoPanic and CoinTelegraph, learning (theoretically) how to read technical indicators, all that stuff.
 
 Truth is (and I'll get onto this topic later) a little knowledge is a dangerous thing. It triggers overconfidence. I had a few of big wins in the likes of Icon, Ontology and particulary EOS, which I got into right at the very start and sold at pretty much the right moment.
@@ -42,6 +46,7 @@ By this point, I'm overestimating my knowledge and ability. I'm excited. My emot
 I forgot what kind of trader I was, and what my plan was, and what my goals were, over an expensive period of a few months. Sure, I had fun doing it – but it didn't turn me a profit..! To this day, I am constantly resisting the temptation to stray from my strategy.
 
 ## 3) I jumped on a bandwagon, and I lost money
+
 I know, I know... if it's news, it's probably already too late.
 
 _But FOMO is real._
@@ -51,6 +56,7 @@ One example, then. The big one. Ripple exploded in early 2019. And I was _kickin
 Having (hopefully) learned this lesson by 2021, I have, thus far, resisted the tempation to buy Dogecoin...
 
 ## 4) I thought I was a self-certified technical analyst, then I lost money
+
 Spoiler: I wasn't.
 
 I'm a bit of a nerd, and I _loved_ learning about technical analysis. Anyone who knows me professionally will know I love data. Technical analysis is a data nerd's dream. Hours of videos were consumed, countless blogs read.
@@ -92,3 +98,4 @@ Don't get caught in hype. The people who got rich in crypto are, often, very luc
 None of this is financial advice. I'm an amateur, sharing my experiences. Your capital is at risk and you might get back less – even signficantly less – than you put in.
 
 What lessons have you learned trading crypto? Do you have another viewpoint? [Let me know at @RuthYMNg on Twitter!](https://twitter.com/ruthymng)
+

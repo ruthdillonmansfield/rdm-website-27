@@ -16,6 +16,7 @@ coverAlt: ''
 The endeavour of discovery is a pure joy. Here are six books that have captured my imagination the most. Without further ado…
 
 ## Other Minds
+
 ### Peter Godfrey Smith - 2018
 
 Godfrey Smith invites us into a world beneath the waves, where - contrary to what is widely known - intelligent life envolved _twice_.
@@ -27,6 +28,7 @@ You've probably never wondered what it would be like to have almost independent 
 <img src="https://res.cloudinary.com/ruth-ng/image/upload/f_auto,q_auto,w_1400/v1560680510/20190616_110440-01.jpg" alt="Other Minds" loading="lazy" decoding="async">
 
 ## The World Without Us
+
 ### Alan Weisman - 2007
 
 A beautiful yet haunting and meticulously researched thought experiment. This book is a total gem.
@@ -38,6 +40,7 @@ Weisman does all this without judgement - he simply - very prosaically - present
 <img src="https://res.cloudinary.com/ruth-ng/image/upload/f_auto,q_auto,w_1400/v1560680518/20190616_110142-02.jpg" alt="The World Without Us by Alan Weisman" loading="lazy" decoding="async">
 
 ## Factfulness
+
 ### Hans Rosling - 2018
 
 The late Hans Rosling was deeply passionate about helping people think clearly about the way the world is.
@@ -51,6 +54,7 @@ Bill Gates said that this was one of the most important books he'd ever read, an
 <img src="https://res.cloudinary.com/ruth-ng/image/upload/f_auto,q_auto,w_1400/v1560680515/20190616_110232-01.jpg" alt="Factfulness" loading="lazy" decoding="async">
 
 ## Our Mathematical Universe
+
 ### Max Tegmark - 2014
 
 Enthralling! Max Tegmark, a professor of physics at MIT, is my favourite physicist. He describes his approach to his work as a "Jekyll/Hyde strategy": writing respectable, mainstream papers during the day, but indulging in "wacky" papers on the ultimate nature of reality by night.
@@ -64,6 +68,7 @@ I don't happen to agree, but that doesn't stop this being one of my favourite bo
 <img src="https://res.cloudinary.com/ruth-ng/image/upload/f_auto,q_auto,w_1400/v1560680509/20190616_110222-01.jpg" alt="Our Mathematical Universe" loading="lazy" decoding="async">
 
 ## Sapiens
+
 ### Yuval Noah Harari - 2015
 
 It's already a classic, and it deserves to be.
@@ -75,6 +80,7 @@ Although slightly prone to sweeping statements and a touch of sensationalism at 
 <img src="https://res.cloudinary.com/ruth-ng/image/upload/f_auto,q_auto,w_1400/v1560680501/20190616_110333-01.jpg" alt="Sapiens" loading="lazy" decoding="async">
 
 ## What We Cannot Know
+
 ### Marcus du Sautoy - 2016
 
 Where is the boundary past which our curiosity can never take us?
@@ -86,3 +92,4 @@ There were a few pages I had to read twice and occasionally more as it does get 
 <img src="https://res.cloudinary.com/ruth-ng/image/upload/f_auto,q_auto,w_1400/v1560680518/20190616_111220-02.jpg" alt="What We Cannot Know" loading="lazy" decoding="async">
 
 I would love to hear your recommendations! What should I read next? [Let me know on Twitter!](https://twitter.com/RuthYMNg)
+

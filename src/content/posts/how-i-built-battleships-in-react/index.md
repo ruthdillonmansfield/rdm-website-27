@@ -29,11 +29,14 @@ I rebuilt the game from scratch in 2022 and carried on improving computer logic 
 - **Improve the computer strategy** – The old code was inefficient at uncovering ships when it found them. Now, it's much faster at establishing where to search when it finds one. (✅ Definitely better!)
 - **Get the computer to win half the time** – This was always the goal. I'm not quite there yet, but could be getting close... (❌ Closer though)
 
-> [Head over here](https://battleships-rdm.netlify.app/) to play my version of Battleships 🎉
+:::key[Play it]
+[Head over here](https://battleships-rdm.netlify.app/) to play my version of Battleships 🎉
+:::
 
 _Found a bug, or got some feedback or ideas? [Contact me here!](/contact/)_
 
 ## The front end
+
 The front end was the easy part, really.
 
 It's built in **React 18** with **Styled Components** for styling. First, I span up a simple React app with `create-react-app`.
@@ -53,7 +56,9 @@ Setup mode
 While in setup mode, the player can choose to alter the size of the grid, or change the number of ships which will be placed on the grid.
 
 ## Playing the game
+
 ### 1. Setting up the grid
+
 When we begin a game, we generate two grids representing parts of our ocean. There's one grid for the player and one for the computer. The grids are represented by an array of arrays.
 
 - Each **grid** lives within a **`Grid`** React component.
@@ -88,6 +93,7 @@ const generateGrid = (width = 10, height = 10) => {
 We can see that each cell is being given default information about itself, including whether or not it contains a ship, whether it's been discovered, what it's name is (the name of the ship), and the length of the ship.
 
 ### 2. Preparing a game
+
 By default, five boats are placed at random onto each of the two empty grids. In standard Battleships, these boats are the Carrier, Battleship, Cruiser, Submarine and Destroyer.
 
 :::figure
@@ -122,6 +128,7 @@ The **`tryToPlace`** function tries to position the battleship on a grid. Given 
 Details about which cells different ships are occupying are then passed back to the **`Grid`** and down to their respective **`Cell`**. The player can see the placement of their ships on their grid.
 
 ### 2. The player takes their first turn
+
 The player begins by firing a figurative cannonball at the computer's grid, in their bid to discover their ships. They do this by clicking a cell.
 
 :::figure
@@ -155,7 +162,8 @@ If it's a hit – that is to say, they've fired on a ship – the cell will tur
 ```
 
 ### 3. The computer decides its strategy
-**At the start of the game, the computer will decide on a strategy.**
+
+:hl[At the start of the game, the computer will decide on a strategy.]
 
 The computer knows that ships will always take up at least two cells, so it will begin examining even and odd cells on alternating rows, for example by searching in diagonal lines.
 
@@ -176,6 +184,7 @@ The computer's search strategy continues
 :::
 
 ### 4. The computer finds a ship
+
 :::figure
 ![The computer finds a ship](./ship1.png)
 
@@ -205,7 +214,7 @@ It needs to check the cells adjacent to the cell with the ship.
 
 So it adds the adjacent cells to the empty array in the strategy called **`strategy.next`**. It also stores the coordinates of the first hit in **`strategy.firstHit`**, and starts keeping track of the ship cells it has hit in **`strategy.boatHits`**.
 
-**By default, cells in `strategy.next` will always be checked first.**
+:hl[By default, cells in `strategy.next` will always be checked first.]
 
 ```javascript
 strategy = {
@@ -226,7 +235,7 @@ The computer's tries to work out which direction the ship is in
 
 In this case, the adjacent cell **below** turns out also to be a ship. It can tell by comparing the coordinates of the first hit with the current hit.
 
-**The computer has worked out the direction it has to search in.**
+:hl[The computer has worked out the direction it has to search in.]
 
 Now, it records this information in **`strategy.direction`** and adds the next adjacent cell below to **`strategy.next`**.
 
@@ -274,12 +283,14 @@ strategy = {
 ```
 
 ### Other computer tricks
+
 There's much more I want to do with the computer's logic, but here are some of the tricks I've implemented:
 
 - **Re-strategising**. When the computer has found all but two boat cells, it'll re-prioritise the plan. Now, it prioritises cells which have at least two undiscovered cells on either side.
 - **Avoiding lone cells** If a cell is surrounded on all sides by discovered cells which are not ships, it'll skip searching them.
 
 ### The end of the game
+
 When either you or the computer have bombed all of their opponents' ships, the game's over! At the end, you'll get to see where all the ships were.
 
 _Don't mind the faint dots on the screenshot – there's a little pyro fireworks animation that runs at the end, made from CSS animations! That would be a whole blog in itself, so I won't discuss it here_
@@ -297,6 +308,7 @@ The computer wins
 :::
 
 ## The game's logic
+
 The **`Game`** react component lives with its other components in **`./src/components`**. It has a few methods which make all the logic run:
 
 - **handleSetup:** Initializes a game with the chosen setup.
@@ -326,29 +338,34 @@ The file structure and logic
 :::
 
 ## Some learnings
-**1. Get modular**
+
+### 1. Get modular
 
 My first versions of logic functions like `createGame` and `computerStrategy` were sometimes _enormous_. I thought I was starting on the right foot by having all these functions, but I ended up modularising masssively.
 
 Now I have a whole bunch of helper functions that I use all the time and save so much effort. Plus, everything's far more readable.
 
-**2. TDD, religiously**
+### 2. TDD, religiously
 
 I _did_ do TDD for this project. But sometimes I'd be tempted to make changes to the code without going to the tests first.
 
 This turned out to be _not_ a good idea. I'd break stuff without realising it was broken, and also get false negatives and positives which would remain undiagnosed for really too long.
 
-**Bonus: Deep cloning**
+### Bonus: Deep cloning
 
 Somewhat lazily, I avoided mutations in React by using the spread operator. I learned the hard way that this _doesn't_ create deep copies, and I needed to use `JSON.parse` with `JSON.stringify`. I also learned that this won't work on some data types like functions, regular expressions and dates – but this was okay for my use cases.
 
 ## That's it!
+
 This has been my favourite personal project that I've worked on, which I suppose is why I keep coming back to it. I think it's because the computer logic for Battleships has so much scope to be extended. The job of a developer building this game is to spot in-game situations where there are opportunities for better decisions, and work out how to translate that into changes in the computer strategy.
 
 If you're looking for a fun side-project and want to challenge the logical parts of your brain, this is a great, language-agnostic and tool-agnostic choice.
 
-> **[Play the game here](https://battleships-rdm.netlify.app)**
+:::key[Play it]
+[Play the game here](https://battleships-rdm.netlify.app)
+:::
 
 _[View the repo on GitHub](https://github.com/ruthdillonmansfield/battleships2)_
 
 _Found a bug, or got some feedback or ideas? [Contact me here!](/contact/)_
+

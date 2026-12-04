@@ -21,7 +21,9 @@ Over the last few years, I've tried out various methods for managing my time. Wh
 But getting scheduling and task priority right can help you become far more productive, energised and successful. In this post, I'll share 6 ideas that I like, explain how they work and whom they might be useful for. I hope you find something in here that will be useful for you!
 
 ## 5 Ideas
+
 ### 1. Shorten the Backlog, Maintain Priority: The GTD Method
+
 David Allen's advocates a very specific method for scheduling in his best-selling book _Getting Things Done_.
 
 For any given task, ask yourself: _is it actionable_? If not, either discard or archive it. If so, then **if the task can be completed in less than 2 minutes, do it straight away**. Otherwise, schedule it for the future.
@@ -39,6 +41,7 @@ Allen says we should always be asking "what is the next possible action?" - of c
 **Bad if**: You're looking for something that helps you prioritise your tasks in detail, or how you're feeling creatively or how much energy you have affects the way you work
 
 ### 2. Eisenhower: Is It Urgent? Is It Important?
+
 Eisenhower's Urgent/Important principle encourages us to distinguish between useful activities and mere distractions.
 
 My favourite way of doing this is to divide a piece of paper into four quarters, marking the two columns "Important" and "Not Important", and the two rows "Urgent" and "Not Urgent".
@@ -66,6 +69,7 @@ In practice, you might not feel you need to write it all out every time. I think
 **Bad if**: You're looking for a more strongly defined framework for organising individual tasks into a schedule
 
 ### 3. Kanban
+
 Kanban is all about getting to 'done' in a customer-centric way. It's a bit more than a scheduling technique - it's usually associated with software development, as a vehicle for implementing agile methodologies.
 
 I use a digital Kanban board for [Northcoders](https://northcoders.com)' internal software engineering tasks, but also to help the Northcoders Growth Team organise our workflow, as well as the videography and design "sub-teams". The principles carry over nicely to other disciplines.
@@ -87,6 +91,7 @@ Kanban implemented properly should mean that you're always focussing on getting 
 **Bad if**: You want less oversimplified guidance on prioritisation (customer-centric prioritisation doesn't work for every department..!), work on more complex projects, need to schedule indefinite or repeating tasks (such as monitoring social media or checking incoming orders), or you aren't likely to keep it up to date, which is a common pitfall.
 
 ### 4. The END: Remembering We're Human
+
 None of the methods above acknowledge one of the most important aspects of being human: we get _tired_.
 
 That's what the _E.N.D._ approach to scheduling is for.
@@ -106,6 +111,7 @@ Everyone has times of the day at which they are "at their best" - do your favour
 **Bad if**: Helping yourself stay energised isn't a priority for you.
 
 ### 5. Live Your Priorities
+
 What _really_ matters?
 
 My job is one of the most important aspects of my life, but for me, it's my family that matter most. I wouldn't work for a company that wouldn't make space for me to put them first, so long as I pull my weight.
@@ -125,6 +131,7 @@ Although I can't say I always manage this, this is surely something to strive fo
 **Bad if**: ...Well, what could be bad about putting Number One first?
 
 ## It's Whatever Works For You
+
 Scheduling algorithmically can help us get the right tasks done more quickly, and when done right, they should help us enjoy our work more and get more out of it.
 
 That said, there are always going to be times and situations for which the rules are there to be broken. That is life. I don't find it helpful to get too religious about a scheduling habit, because occasionally they will hinder you. But so long as this is exceptional and not the rule, that's fine.
@@ -132,3 +139,4 @@ That said, there are always going to be times and situations for which the rules
 Personally, I take a combination of these approaches above and use a bit of common sense to decide what's best for any given set of tasks. For example, at the highest level, I schedule my family life first and then assess what time remains. I use an Urgency/Importance grid at the highest level of my working life, and use a Kanban board for my development work and for tracking my team's design and videography tasks. When I'm not feeling at my best and am getting tired (or feel I might become tired), I bring in ideas from E.N.D.
 
 What are your favourite ways of deciding how to organise your time? [Let me know on Twitter @RuthYMNg !](https://twitter.com/ruthymng)!
+

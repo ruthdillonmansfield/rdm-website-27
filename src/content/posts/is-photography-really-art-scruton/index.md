@@ -25,6 +25,7 @@ Roger Scruton did not believe that photographs are works of art. His view is exp
 My aim is to explain his argument in a lightweight manner and to have a little delve into whether it stands up.
 
 ## Scruton's View
+
 Scruton didn't believe that it is possible for a photograph to be representational art, because photography is not capable of _representing_. In order for something to be considered a work of art, it would need to sustain an aesthetic interest **in and of itself**. Let's see why Scruton felt this did not apply for photographs.
 
 Scruton invited us to compare photography with paintings. It seemed to Scruton that painters could inflect additional meaning into their paintings, like Picasso making a powerful political statement during the time of the Spanish Civil War through his famous work _Guernica_.
@@ -40,9 +41,11 @@ For this reason, Scruton says, photography can be called _transparent_. If you l
 And so what we're assessing aesthetically are not _representational_ features, but instead features of the thing which has been photographed.
 
 ## Is he right?
+
 Since _Photography and Representation_ was published, numerous philosophers have responded by questioning various premises of his argument or by elaborating upon the process. I want to look a little bit more closely at some of the most interesting of those arguments: the role of causation, the role of decision and the concept of transparency; which have all been discussed over the last few decades.
 
 ### The Role of Decision-Making
+
 Scruton thought that in order for something to be a work of art, a photograph would need to sustain aesthetic interest in and of itself. In turn, this can only happen if photographs are _representational_ – but Scruton argued that's not the case.
 
 Dawn Phillips [doesn't agree](http://wrap.warwick.ac.uk/3013/1/WRAP_Phillips_110410-07_photography_and_causation.pdf). She believes that Scruton's mistake was to misconstrue the role of causation.
@@ -62,6 +65,7 @@ What we can see from this is that while a photograph might entail the existence 
 Even if this is the case though, I'm not entirely convinced that whether photography is art or not rests upon this debate about whether they're causal or not, or how many degrees of decision-making we must go through in order to call something 'art'. It seems to me that we could argue that paintings (for example) are causal, too, after all.
 
 ### Transparency
+
 Benovsky's examples are interesting. They do more than call into question whether taking a photograph is purely causal. They also call into question Scruton's claim that photographs are transparent - and I think there is an important bit of refinement we should do here.
 
 As Kendall Walton notes in _Marvellous Images_, photographs can be opaque! By manipulating exposure or contrast for example, we can get a huge amount of control over what is seen.
@@ -77,6 +81,7 @@ We said that Scruton felt that a photographs cannot sustain aesthetic interest i
 I think this is pretty pivotal. Yes, a photograph of X implies the existence of X. But it doesn't mean that the properties of X shown in the photograph are true-to-life. A number of artistic decisions may be taken to create a photograph. Decisions about aperture, focal length, context inclusion or exclusion, framing, drawing attention to features of reality. Photographers can define a mode of presentation for reality through a string of decisions. The extent to which these factors are considered, for me, weigh on our assessment of whether it is really art.
 
 ### So what's the verdict?
+
 I don't accept Scruton's binary of a picture being representational or non-representational, nor that of being transparent or non-transparent.
 
 If we grant that we can (theoretically) meaningfully define what is art and what is not, for me, photography is usually _more_ transparent (than say for example, a painting) and usually _less_ representational – but there are degrees of both. We might then allow that it may fall under the category of "art", for there certainly seem convincing reasons to think that there was an intention to create art, and that photographs can succeed in representing.
@@ -96,3 +101,4 @@ Or we could just throw all of this in the air and refuse to talk about the topic
 [Jiri Benovsky (2011) Three Kinds of Realism About Photographs](https://www.jstor.org/stable/10.5325/jspecphil.25.4.0375?seq=1)
 
 [David Davies (2009) Scruton on the Inscrutability of Photographs](https://watermark.silverchair.com/ayp042.pdf?token=AQECAHi208BE49Ooan9kkhW_Ercy7Dm3ZL_9Cf3qfKAc485ysgAAAmgwggJkBgkqhkiG9w0BBwagggJVMIICUQIBADCCAkoGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMhis00qFnOK4c1KNnAgEQgIICG8YWEM8qiKSkPYSA9aB4zsTZwVwtzInjVJro2Y5TkUx5oWMJiGV38RSHM31cUbfXhqb4omGo6KulbzBcSP19NlzYpFlVh6AFUFH821ZNFNhGwDAFW8GOhBI6jfM_zCCZtbc9CGeuF9hR0ISi_JK8yUpgM4G934CkNEVPGaOelr0cJXZ9VRrZ5TgAQGzxFqe4MThas4qI2Pmz7A2LIVCKARHBbIm4t7spRWmrL7qQjEMGSOSykq9ydRYpvlwrOTT8-gcjJ3-Uj1_G3Cv0iWstIMqhzsPM8QgiAsmWNaP_0inx7eQD39uP5w79TGNDwkuAXIJNye-KcSL1vXfZToigT1ajXDcT_P6C92mLFtNxxfUl0kRK0gDrTd58VDgI_vNZnV9azRSFbQj8Pq4IsLMaQUCwbemG797qEXkvGWzbuVya-f_VztWfBlYCYkrdT5fYWFPtESmLpJ-oYGTJLke65EtKHWJNDdpgKpvVKuiet-zFgr4d5-hP4F9LWFdJM7c4w29lqDXQdmdlRGKbSHtA1sDeCj2SbtOnkYhhHsFdcdz9F65AH6L2-h9AmcZqhwD3UYq4_WlW1GWul7zKj77hWUTI1pKR-ZBisB6OU2OPNI9DRULacHJhVAv2Y7jzceP-a9OJpAGqrq7YW1NPHK-zUiRF0_FXzgK1YFkkGhA2BiiI8FXpAZmfkZIymJY0NoNC5xij9ipZO27JKTXD)
+

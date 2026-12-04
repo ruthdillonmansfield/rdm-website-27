@@ -28,6 +28,7 @@ This tickled my fascination, as well as my natural scepticism. We talked a lot a
 [I wrote a related blog entitled _What is Consciousness?_ here. Glance over it, if you're interested.](/posts/what-is-consciousness/)
 
 ## Let's start by thinking about what sentience really is
+
 This isn't really a topic for a short blog section – it literally strikes at the heart of our existence and is an extremely contentious open question in modern philosophy, cognition and neuroscience.
 
 But it's crucial preamble, so we'll touch on it.
@@ -45,6 +46,7 @@ But when we're precise about our definitions, the nuances and interpretations wi
 Of course, answering this question might not be the end goal. Rather, we might feel that the question we really want to answer is something like "under what circumstances might we ascribe rights to any AI systems?"
 
 ## How might we know if an AI system was sentient?
+
 Let's say we become satisfied with our definition of "sentience" or "consciousness". A tall order already. We now have the challenge of identifying sentience in an AI system.
 
 That's fraught with issues.
@@ -57,18 +59,19 @@ One of the most fundamental aspects of consciousness is self-awareness, and it's
 
 Spotting brain-like activity in an AI system might be a good indicator, as it's believed that consciousness arises from patterns seen in neural activity. We now face the monumental barrier of the sheer complexity of neuroscience and our profound limitations in understanding it.
 
-**To say identifying sentience in AI systems is difficult doesn't cover it.**
+:hl[To say identifying sentience in AI systems is difficult doesn't cover it.]
 
 The threshold for sentience is controversial, with some even [arguing that human children don't reach it](https://www.discovermagazine.com/technology/how-will-we-know-when-artificial-intelligence-is-sentient). Our understanding of the neuroscience is lacking.
 
 ## AI and the philosophy of consciousness
+
 What exactly does it mean to be conscious? And could artificial intelligence ever be sentient like humans?
 
 A definition of sentience is likely going to need to be agreed by consensus. And if we humans have proved anything, it's that agreeing on things is not our forte.
 
 The answer to these questions depends largely on which theory of consciousness seems correct.
 
-**There are various theories and perspectives on what consciousness is and how it arises. Each have different implications for the possibility of creating sentient AI.**
+:hl[There are various theories and perspectives on what consciousness is and how it arises. Each have different implications for the possibility of creating sentient AI.]
 
 I'll give a couple of broad strokes examples, though if you want to delve deeper, [I wrote a blog](<(https://ruth-dm.co.uk/what-is-consciousness)>) about consciousness, too.
 
@@ -81,6 +84,7 @@ For me, the dualist view is untenable, though I don't wish to enter this debate 
 To summarise my concern, I think – firstly – that dualism lacks a clear explanation for how the non-physical mind and the physical body can interact. In the next section I'm going to look at some neuroscientific theories. They all posit that mental processes arise from physical neural processes, undermining dualism's credibility. Finally, it defies the idea that physical events have physical causes (this is causal closure).
 
 ## AI and neuroscience
+
 Neuroscience has made great strides in understanding the mechanisms that give rise to consciousness, but there's no consensus.
 
 My rookie opinion here is that science may be capable of explaining consciousness. As we become more successful at mapping brain activity to conscious experiences, consciousness will become profoundly less mysterious – like so many other fields of scientific inquiry.
@@ -100,6 +104,7 @@ Our understanding of consciousness is still evolving (and has a long way to go).
 That said, it will probably come too late to do anything about it.
 
 ## And what if they _do_ become conscious?
+
 If we come to believe that AI systems are conscious beings with subjective experience and the ability to feel pain and pleasure, that will come loaded with a whole host of knotty, incendiary issues.
 
 Just my opinion, but I believe some of these are not the kind of questions we want to be hastily forced to answer. In reality, it's likely far too late for AI ethics to catch up. It doesn't seem to be in human nature to think about moral consequences in anything more than a cursory and superficial way before barrelling into action. It's generous to think it's a consideration at all.
@@ -119,6 +124,7 @@ Yet [some argue](https://www.independent.co.uk/news/science/ai-robots-human-righ
 The truth is, those at the top of the system that has driven for AI-adoption are unlikely to care what we're getting ourselves into. As AI adopters, we probably have another set of moral obligations we should take the time to define. I sort of [touched on it in the general context of engineering](/posts/rethinking-ethical-obligations-as-developers/), but I'll probably write about this more specifically at some point.
 
 ## My two cents
+
 I've tried to present the debate in a reasonably unbiased light. For what it's worth, I'm a reductionist about the question of AI sentience. I suggest that where we draw the line for the threshold of consciousness is arbitrary, and that humans have a habit of thinking there's something "special" about it because we're bowled over by the richness of our perceptual experience. I reject that.
 
 If we draw the threshold low, I believe we could create AI meeting our definition (somewhat trivially, metaphysically).
@@ -128,11 +134,13 @@ Despite endorsing IIT, I don't find the idea that the complexity of human consci
 For me (for once), the metaphysical questions aren't as interesting or as pressing as the ethical ones. Just my view though, and I subscribe to some pretty left-field, ultra-reductionist metaphysical ideas (by most standards). [I explain them here.](http://localhost:8000/an-existence-monist-replies-to-incredulous%20stare)
 
 ## Rounding up
+
 There are so many unknowns in AI, and it doesn't seem there's much appetite to know them before we hurtle into it. Shade to humanity, rather than individual humans..! In many respects, it feels too late to backfit ethics into AI adoption. That shouldn't deter those who build, share and use AI from thinking and talking about it.
 
 As the technology advances, we'll no doubt continue to grapple with big questions in this area, and no doubt we will make [more] mistakes. For now, it's up to us to approach these questions with thoughtfulness and care.
 
 ### _Further Reading_
+
 [I wrote this blog for a bit more of a complete introduction to consciousness.](/posts/what-is-consciousness/) I also share some further resources on consciousness and the philosophy of mind here.
 
 **[_AI Ethics_](https://blackwells.co.uk/bookshop/product/9780262538190?gC=5a105e8b&gclid=Cj0KCQjwlPWgBhDHARIsAH2xdNcTft-PJp5KPHo0qnNkgVB5D_XkSY3-bWTu5GrLdLO5mZXzm_M913EaAiBqEALw_wcB) – Mark Coeckelbergh.** A lot of this book is about the ethics of _using_ AI (interesting in its own right), but there's a really interesting section specifically about the moral status of AI.
@@ -140,3 +148,4 @@ As the technology advances, we'll no doubt continue to grapple with big question
 **[_An Introduction to the Philosophy of Mind_](https://wordery.com/an-introduction-to-the-philosophy-of-mind-e-j-lowe-9780521654289/GB?currency=GBP&gtrck=true&srsltid=AfAwrE6wAcG_O8N5AukqPAJRyfJtyJMBmbTwzzq3JoH3HzBlofm24y8lS8Q) – E. J. Lowe.** A book universities make freshers read, and for a good reason – it's a highly readable intro. Section 8 is about AI.
 
 **_[How Will We Know When Artificial Intelligence Is Sentient?](https://www.discovermagazine.com/technology/how-will-we-know-when-artificial-intelligence-is-sentient)_ –  Jason P. Dinh.** Short article examining how we'd even test for sentience in the first place.
+

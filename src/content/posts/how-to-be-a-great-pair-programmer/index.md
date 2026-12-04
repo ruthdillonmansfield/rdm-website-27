@@ -10,6 +10,10 @@ date: '2019-08-19'
 cover: ./pairing-groups.png
 coverAlt: ''
 canonical: https://blog.northcoders.com/how-to-be-a-great-pair-programmer
+rabbitHole:
+  similar: pair-programming-what-is-it
+  vaguelySimilar: six-things-i-wish-i-knew-as-a-new-manager
+  different: the-special-composition-question
 ---
 
 Pair programming is an extraordinary way to learn, work with others and contribute. From increasing code quality to building bonds there's so many benefits to it. In fact, there's so many benefits we wrote a whole separate blog about that which you can read here!

@@ -12,6 +12,10 @@ date: '2025-09-23'
 cover: ./chatgpt.png
 coverAlt: ''
 coverCredit: OpenAI
+rabbitHole:
+  similar: aeo-and-geo
+  vaguelySimilar: seo-for-web-developers
+  different: is-photography-really-art-scruton
 ---
 
 Mainstream marketing hyperbole can make us feel like we need to choose between "old-school" SEO and all the new search surfaces and tools.

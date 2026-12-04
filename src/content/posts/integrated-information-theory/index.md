@@ -10,6 +10,10 @@ tags:
 date: '2018-11-10'
 cover: ./neural-network.jpg
 coverAlt: ''
+rabbitHole:
+  similar: what-is-consciousness
+  vaguelySimilar: could-ai-ever-be-sentient
+  different: how-to-ask-about-gender-in-forms-respectfully
 ---
 
 How and why can we have such rich, vivid perceptual experiences?

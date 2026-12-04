@@ -11,6 +11,10 @@ tags:
 date: '2023-01-27'
 cover: ./monism-chicken.jpeg
 coverAlt: ''
+rabbitHole:
+  similar: meaning-and-truthmakers-in-existence-monism
+  vaguelySimilar: the-special-composition-question
+  different: six-things-i-wish-i-knew-as-a-new-manager
 ---
 
 _This post assumes some basic prior knowledge of philosophical vocabulary and concepts._

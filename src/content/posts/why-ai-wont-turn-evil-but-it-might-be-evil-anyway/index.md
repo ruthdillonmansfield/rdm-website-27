@@ -12,6 +12,10 @@ tags:
 date: '2021-06-28'
 cover: ./evil-ai.jpg
 coverAlt: ''
+rabbitHole:
+  similar: could-ai-ever-be-sentient
+  vaguelySimilar: rethinking-ethical-obligations-as-developers
+  different: aeo-and-geo
 ---
 
 Might AI "turn evil"?

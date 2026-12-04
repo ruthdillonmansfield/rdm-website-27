@@ -9,6 +9,10 @@ tags:
 date: '2020-03-25'
 cover: ./remote-working.jpg
 coverAlt: ''
+rabbitHole:
+  similar: writing-company-mission-and-vision-statements
+  vaguelySimilar: six-things-i-wish-i-knew-as-a-new-manager
+  different: book-review-immune-philipp-dettmer
 ---
 
 Managing isn't easy. And during a time of crisis, it's much harder.

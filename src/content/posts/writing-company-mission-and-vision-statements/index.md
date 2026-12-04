@@ -8,6 +8,10 @@ tags:
 date: '2019-05-05'
 cover: ./mission-vision.jpg
 coverAlt: ''
+rabbitHole:
+  similar: managing-a-newly-remote-team-during-coronavirus
+  vaguelySimilar: six-things-i-wish-i-knew-as-a-new-manager
+  different: what-is-the-buddhist-concept-of-emptiness
 ---
 
 I was inspired to write this after having spent a good month thinking hard about my company's brand summary. By some happy coincidence, I also found myself studying a module - as part of a CMI qualification I am working towards - with a section all about mission and vision statements. I wanted to put together a short summary of what I've learned in the last few months.

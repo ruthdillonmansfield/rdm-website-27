@@ -9,6 +9,10 @@ tags:
 date: '2017-12-13'
 cover: ./spread-operator.jpeg
 coverAlt: ''
+rabbitHole:
+  similar: making-friends-with-errors
+  vaguelySimilar: why-you-must-learn-vuejs-in-2018
+  different: what-is-paraconsistent-logic
 ---
 
 The spread operator is awesome. It can do SO much — it’s efficient, readable, and can save a whole load of mess. I don’t know how you can not love it!

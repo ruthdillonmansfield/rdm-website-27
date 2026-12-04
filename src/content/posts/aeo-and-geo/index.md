@@ -12,6 +12,10 @@ date: '2026-05-28'
 cover: ./frase5.png
 coverAlt: ''
 coverCredit: Frase AI visibility metrics
+rabbitHole:
+  similar: why-eeat-matters
+  vaguelySimilar: seo-for-web-developers
+  different: the-ship-of-theseus
 ---
 
 There is, frankly, way too much noise on AEO/GEO for start-ups.

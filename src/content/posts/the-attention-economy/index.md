@@ -9,6 +9,10 @@ tags:
 date: '2019-04-04'
 cover: ./attention-economy.jpg
 coverAlt: ''
+rabbitHole:
+  similar: what-growth-marketing-is-not
+  vaguelySimilar: rethinking-ethical-obligations-as-developers
+  different: what-is-art
 ---
 
 ---

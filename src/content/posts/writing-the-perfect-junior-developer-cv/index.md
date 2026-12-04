@@ -10,6 +10,10 @@ date: '2017-09-26'
 cover: ./junior-developer-cv.jpeg
 coverAlt: ''
 canonical: https://blog.northcoders.com/writing-the-perfect-junior-developer-cv
+rabbitHole:
+  similar: what-growth-marketing-is-not
+  vaguelySimilar: questions-to-ask-coding-bootcamps
+  different: the-optimal-stopping-problem
 ---
 
 Poor CV? No interview! Fabulous CV? Fast lane to interview. Your CV is your first chance to market yourself, and in many cases, your only chance to make a first impression. Make it count.

@@ -10,6 +10,10 @@ tags:
 date: '2018-09-18'
 cover: ./hourglass.jpg
 coverAlt: ''
+rabbitHole:
+  similar: six-things-i-wish-i-knew-as-a-new-manager
+  vaguelySimilar: the-optimal-stopping-problem
+  different: what-is-antimatter
 ---
 
 There are an almost indefinite number of ideas out there when it comes to how best to schedule your time.

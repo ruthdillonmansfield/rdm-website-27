@@ -12,6 +12,10 @@ tags:
 date: '2020-08-04'
 cover: ./black-and-british.jpeg
 coverAlt: ''
+rabbitHole:
+  similar: seven-ways-that-you-are-biased
+  vaguelySimilar: 6-fantastic-non-fiction-books-for-curious-people
+  different: what-will-happen-when-betelgeuse-goes-supernova
 ---
 
 Black and British: A Forgotten History by David Olusoga was the first book I was ever going to read about the rich tapestry of black British history – so deeply intertwined with the history we are all taught that it isn't just black history. It's our history. And understanding black history is crucial for people in a modern society who are fighting for justice, or even who simply want to understand the truth.

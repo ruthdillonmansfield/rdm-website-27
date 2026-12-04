@@ -11,6 +11,10 @@ tags:
 date: '2023-01-28'
 cover: ./puzzle.webp
 coverAlt: ''
+rabbitHole:
+  similar: an-existence-monist-replies-to-incredulous-stare
+  vaguelySimilar: quine-on-de-re-modality
+  different: how-to-be-a-great-pair-programmer
 ---
 
 _This post assumes prior knowledge of philosophical vocabulary and concepts._

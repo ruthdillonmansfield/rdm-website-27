@@ -10,6 +10,10 @@ tags:
 date: '2017-12-22'
 cover: ./david-lewis.jpeg
 coverAlt: ''
+rabbitHole:
+  similar: quine-on-de-re-modality
+  vaguelySimilar: welcome-to-the-multiverse
+  different: what-growth-marketing-is-not
 ---
 
 David Lewis is my hero. I also disagree emphatically with almost everything he says, and think his philosophy is ludicrous.

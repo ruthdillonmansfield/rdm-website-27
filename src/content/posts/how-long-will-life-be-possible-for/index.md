@@ -12,6 +12,10 @@ tags:
 date: '2018-12-03'
 cover: ./space.jpg
 coverAlt: ''
+rabbitHole:
+  similar: what-will-happen-when-betelgeuse-goes-supernova
+  vaguelySimilar: welcome-to-the-multiverse
+  different: why-you-should-read-black-and-british-by-david-olusoga
 ---
 
 Today, I just want to take a moment to appreciate something really quite extraordinary!

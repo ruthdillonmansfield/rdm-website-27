@@ -11,6 +11,10 @@ tags:
 date: '2020-05-30'
 cover: ./spacetime.jpg
 coverAlt: ''
+rabbitHole:
+  similar: what-is-an-object
+  vaguelySimilar: welcome-to-the-multiverse
+  different: seo-for-web-developers
 ---
 
 _This post assumes prior knowledge of philosophical vocabulary and concepts._

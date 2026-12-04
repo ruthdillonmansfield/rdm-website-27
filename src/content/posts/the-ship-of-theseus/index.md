@@ -13,6 +13,10 @@ tags:
 date: '2024-03-08'
 cover: ./ship-art.jpg
 coverAlt: ''
+rabbitHole:
+  similar: the-special-composition-question
+  vaguelySimilar: what-is-the-buddhist-concept-of-emptiness
+  different: a-short-guide-to-technical-debt
 ---
 
 ## The Paradox of the Ship of Theseus

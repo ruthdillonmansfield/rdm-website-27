@@ -11,6 +11,10 @@ tags:
 date: '2018-10-04'
 cover: ./ai-woman.jpg
 coverAlt: ''
+rabbitHole:
+  similar: how-to-ask-about-gender-in-forms-respectfully
+  vaguelySimilar: why-ai-wont-turn-evil-but-it-might-be-evil-anyway
+  different: what-will-happen-when-betelgeuse-goes-supernova
 ---
 
 Last month, I attended a talk as part of the excellent [Federation Presents](http://www.thefederation.coop/events.html) series. This one invited Sara Wachter-Boettcher, author of _Technically Wrong_, as a keynote speaker for a talk entitled "Toxic Tech".

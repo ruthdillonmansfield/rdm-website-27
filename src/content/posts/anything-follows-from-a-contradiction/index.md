@@ -12,6 +12,10 @@ updated: '2025-06-15'
 cover: ./wallace-gromit.png
 coverAlt: ''
 coverCredit: 'Wallace & Gromit: A Grand Day Out (1989) Directed by Nick Park. Aardman Animations.'
+rabbitHole:
+  similar: what-is-paraconsistent-logic
+  vaguelySimilar: virtues-and-vices-of-ockhams-razor-philosophy
+  different: making-friends-with-errors
 ---
 
 _Originally published on 16th September 2017, and updated on 15th June 2025_

@@ -22,6 +22,8 @@ const posts = defineCollection({
     coverCredit: z.string().optional(),
     canonical: z.string().url().optional(),
     draft: z.boolean().default(false),
+    // The three posts under "Fall down another rabbit hole", by slug. Optional: missing ones are picked automatically.
+    rabbitHole: z.object({ similar: z.string().optional(), vaguelySimilar: z.string().optional(), different: z.string().optional() }).optional(),
   }),
 });
 

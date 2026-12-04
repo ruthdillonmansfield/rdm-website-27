@@ -12,6 +12,10 @@ tags:
 date: '2022-04-01'
 cover: ./heaven-broken.webp
 coverAlt: ''
+rabbitHole:
+  similar: seven-ways-that-you-are-biased
+  vaguelySimilar: six-things-i-wish-i-knew-as-a-new-manager
+  different: welcome-to-the-multiverse
 ---
 
 The trend of toxic positivity has been around for ages, and it just won't seem to go away. Issue is, it doesn't just damage us, it damages others too. And it disproportionally affects those facing hardship or discrimination of some kind.

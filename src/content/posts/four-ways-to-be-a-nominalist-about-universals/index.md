@@ -10,6 +10,10 @@ tags:
 date: '2020-04-26'
 cover: ./color-wheel.jpg
 coverAlt: ''
+rabbitHole:
+  similar: how-to-argue-numbers-dont-exist
+  vaguelySimilar: what-is-the-buddhist-concept-of-emptiness
+  different: writing-company-mission-and-vision-statements
 ---
 
 _This post assumes prior knowledge of philosophical vocabulary and concepts._

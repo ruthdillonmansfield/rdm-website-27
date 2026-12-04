@@ -9,6 +9,10 @@ tags:
 date: '2019-08-15'
 cover: ./doors.jpg
 coverAlt: ''
+rabbitHole:
+  similar: celebrating-david-lewis-modal-realism
+  vaguelySimilar: meaning-and-truthmakers-in-existence-monism
+  different: how-to-ask-about-gender-in-forms-respectfully
 ---
 
 _This post assumes prior knowledge of philosophical vocabulary, concepts and quantified modal logic._

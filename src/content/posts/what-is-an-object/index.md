@@ -11,6 +11,10 @@ date: '2018-01-23'
 updated: '2023-05-07'
 cover: ./dramatic-bubbles.png
 coverAlt: ''
+rabbitHole:
+  similar: the-special-composition-question
+  vaguelySimilar: the-ship-of-theseus
+  different: how-i-built-battleships-in-react
 ---
 
 _Originally published on 23/01/2018, and updated 07/05/2023_

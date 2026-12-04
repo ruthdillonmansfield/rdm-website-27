@@ -12,6 +12,10 @@ tags:
 date: '2023-07-09'
 cover: ./fountain.jpeg
 coverAlt: ''
+rabbitHole:
+  similar: is-photography-really-art-scruton
+  vaguelySimilar: the-ship-of-theseus
+  different: why-eeat-matters
 ---
 
 I've lost track of the number of times I've people have shared their gripes about modern art with me. You know the drill – they moan about how art has gone downhill and question why anyone would pay for a canvas covered in what looks like a toddler's finger-painting session.

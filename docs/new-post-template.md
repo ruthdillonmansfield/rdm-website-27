@@ -14,6 +14,11 @@ coverAlt: Describe the cover image for people who can't see it
 # coverCredit: Credit: Photographer name
 # canonical: https://example.com/original  # only if it was first published somewhere else
 # draft: true                   # hides the post from the site
+# The three posts at the bottom. Leave any out and it's picked for you. Use post slugs.
+# rabbitHole:
+#   similar: the-special-composition-question      # a close match from the same category
+#   vaguelySimilar: integrated-information-theory  # shares a theme or tag, any category
+#   different: a-short-guide-to-technical-debt     # something else entirely
 ---
 
 The first paragraph is shown larger, as the lead.

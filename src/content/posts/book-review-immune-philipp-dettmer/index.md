@@ -10,6 +10,10 @@ tags:
 date: '2022-02-01'
 cover: ./immune.jpeg
 coverAlt: ''
+rabbitHole:
+  similar: how-long-will-life-be-possible-for
+  vaguelySimilar: 6-fantastic-non-fiction-books-for-curious-people
+  different: managing-a-newly-remote-team-during-coronavirus
 ---
 
 The immune system is wild and confusing, so it's not a surprise they don't really teach it in school. But it's also _very, very cool_.

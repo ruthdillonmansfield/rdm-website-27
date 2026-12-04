@@ -11,6 +11,10 @@ tags:
 date: '2021-11-06'
 cover: ./gap.jpeg
 coverAlt: ''
+rabbitHole:
+  similar: anything-follows-from-a-contradiction
+  vaguelySimilar: what-is-the-buddhist-concept-of-emptiness
+  different: why-you-should-read-black-and-british-by-david-olusoga
 ---
 
 ![Aliquet vel mollis nec](./gap.jpeg)

@@ -11,6 +11,10 @@ tags:
 date: '2021-05-03'
 cover: ./crypto.jpeg
 coverAlt: ''
+rabbitHole:
+  similar: a-short-guide-to-technical-debt
+  vaguelySimilar: the-optimal-stopping-problem
+  different: virtues-and-vices-of-ockhams-razor-philosophy
 ---
 
 Blockchain technology has amazing applications, from tracking the supply chain of medicines to guarantee authenticity to delivering a digital universal basic income, from the decentralised, unregulated and uncensored internet to blockchain-based trust for leasing your car. Its ability – or, usually, potential – to solve real-world problems gives it perceived value, which translates to real value for any corresponding cryptocurrency when people invest in it or mine it.

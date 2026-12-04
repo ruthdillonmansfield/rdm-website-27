@@ -11,6 +11,10 @@ date: '2018-03-18'
 cover: ./vue.jpeg
 coverAlt: ''
 canonical: https://blog.northcoders.com/whats-all-the-fuss-vuejs
+rabbitHole:
+  similar: how-i-built-battleships-in-react
+  vaguelySimilar: javascript-the-spread-operator
+  different: what-is-antimatter
 ---
 
 Heard of Angular? React? Then very, very soon (if not already) you will start hearing about Vue.js everywhere.

@@ -13,6 +13,10 @@ date: '2023-05-06'
 cover: ./multiverse3.png
 coverAlt: ''
 coverCredit: Victor de Schwanberg Getty Images
+rabbitHole:
+  similar: what-will-happen-when-betelgeuse-goes-supernova
+  vaguelySimilar: celebrating-david-lewis-modal-realism
+  different: how-i-built-battleships-in-react
 ---
 
 My parents bought me a copy of Max Tegmark's book, "Our Mathematical Universe", nearly a decade ago. It explores the story modern physics tells us about the possibility of a multiverse.

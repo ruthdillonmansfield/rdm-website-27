@@ -13,6 +13,10 @@ tags:
 date: '2019-10-26'
 cover: ./scales.jpg
 coverAlt: ''
+rabbitHole:
+  similar: what-is-toxic-positivity
+  vaguelySimilar: how-to-ask-about-gender-in-forms-respectfully
+  different: anything-follows-from-a-contradiction
 ---
 
 Over the summer, my colleague and I went to the InnovateHer Summit, a meeting of the InnovateHer network to discuss diversity and inclusion in tech. [InnovateHer](https://www.innovateher.co.uk) provide educational programmes for girls aged 12-16 to give them the confidence and skills they need to pursue a career in tech.

@@ -11,6 +11,10 @@ tags:
 date: '2020-07-06'
 cover: ./social-meta.jpeg
 coverAlt: ''
+rabbitHole:
+  similar: seo-for-web-developers
+  vaguelySimilar: the-attention-economy
+  different: is-photography-really-art-scruton
 ---
 
 If you've created a website, the chances are you want it to be shared. Perhaps it's your portfolio website, or perhaps it's a project you've been working on. Whatever it is, you want to make sure that when it's shared on social media, it's displayed correctly.

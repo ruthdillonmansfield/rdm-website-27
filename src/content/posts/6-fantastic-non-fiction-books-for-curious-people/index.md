@@ -11,6 +11,10 @@ tags:
 date: '2019-07-09'
 cover: ./books.jpg
 coverAlt: ''
+rabbitHole:
+  similar: book-review-immune-philipp-dettmer
+  vaguelySimilar: why-you-should-read-black-and-british-by-david-olusoga
+  different: how-to-argue-numbers-dont-exist
 ---
 
 The endeavour of discovery is a pure joy. Here are six books that have captured my imagination the most. Without further ado…

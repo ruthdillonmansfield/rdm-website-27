@@ -11,6 +11,10 @@ tags:
 date: '2023-10-16'
 cover: ./cover4.png
 coverAlt: ''
+rabbitHole:
+  similar: a-short-guide-to-technical-debt
+  vaguelySimilar: 5-scheduling-algorithms
+  different: what-is-an-object
 ---
 
 Logic puzzles are my favourite.

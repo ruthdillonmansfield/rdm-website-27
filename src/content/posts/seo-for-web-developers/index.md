@@ -12,6 +12,10 @@ date: '2024-02-03'
 cover: ./search3.png
 coverAlt: ''
 coverCredit: Ethan Sees
+rabbitHole:
+  similar: prepare-website-for-social-media-with-meta-tags
+  vaguelySimilar: aeo-and-geo
+  different: welcome-to-the-multiverse
 ---
 
 A little SEO knowledge goes a long way for a web developer.

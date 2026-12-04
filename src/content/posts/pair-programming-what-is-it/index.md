@@ -9,6 +9,10 @@ tags:
 date: '2019-04-18'
 cover: ./nc-pair-programming.jpg
 coverAlt: ''
+rabbitHole:
+  similar: how-to-be-a-great-pair-programmer
+  vaguelySimilar: questions-to-ask-coding-bootcamps
+  different: what-is-art
 ---
 
 New to the world of programming? You might not be familiar with the term pair programming – yet. But one thing's for sure, you will be by the end of this post!

@@ -12,6 +12,10 @@ date: '2018-09-28'
 cover: ./error-image.jpg
 coverAlt: ''
 canonical: https://blog.northcoders.com/making-friends-with-errors-in-your-code
+rabbitHole:
+  similar: javascript-the-spread-operator
+  vaguelySimilar: how-to-be-a-great-pair-programmer
+  different: anything-follows-from-a-contradiction
 ---
 
 You're trying to solve a coding problem. After writing a few lines, you decide to run it. The terminal explodes with red, unfathomable monospaced text. 'Help! That's it. I've broken everything. Time to delete the lot, and start again.'

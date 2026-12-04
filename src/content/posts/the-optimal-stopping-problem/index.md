@@ -14,6 +14,10 @@ updated: '2023-09-09'
 cover: ./stop.webp
 coverAlt: ''
 coverCredit: Jackwin Safety
+rabbitHole:
+  similar: why-the-world-is-better-than-you-think
+  vaguelySimilar: 5-scheduling-algorithms
+  different: writing-the-perfect-junior-developer-cv
 ---
 
 _Originally published on **17/03/2018**, and updated 09/09/2023_

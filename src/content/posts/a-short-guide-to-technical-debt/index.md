@@ -11,6 +11,10 @@ tags:
 date: '2022-10-24'
 cover: ./techdebt.jpeg
 coverAlt: ''
+rabbitHole:
+  similar: how-to-be-a-great-pair-programmer
+  vaguelySimilar: how-i-built-battleships-in-react
+  different: the-ship-of-theseus
 ---
 
 Every organisation I have worked at has struggled with technical debt. But the truth is that technical debt can be an inevitable part of the software development process.

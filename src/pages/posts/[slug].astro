@@ -6,7 +6,7 @@ import RidgeHero from '../../components/RidgeHero.astro';
 import PostCard from '../../components/PostCard.astro';
 import AdSlot from '../../components/AdSlot.astro';
 import avatar from '../../assets/avatar.png';
-import { getPosts, related, wildcard, titleTag, metaDescription } from '../../lib/posts';
+import { getPosts, rabbitHole, titleTag, metaDescription } from '../../lib/posts';
 import { TOPICS, SITE, type Topic } from '../../data/site';
 import { formatDate, isoDate } from '../../lib/dates';
 import '../../styles/prose.css';
@@ -20,11 +20,7 @@ const d = post.data;
 const { Content, headings } = await render(post);
 const toc = headings.filter((h) => h.depth === 2);
 const t = TOPICS[d.topic as Topic];
-// Two closely related posts, then one favourite from somewhere else. Topped up with the newest if short.
-const near = related(post, all, 2);
-const fave = wildcard(post, all, near);
-const more = [...near, ...(fave ? [fave] : [])];
-for (const p of all) { if (more.length >= 3) break; if (p.id !== post.id && !more.includes(p)) more.push(p); }
+const more = rabbitHole(post, all);
 const shown = d.updated ?? d.date;
 const path = `/posts/${d.slug}/`;
 const coverUrl = d.cover ? (await getImage({ src: d.cover, width: 1200, format: 'jpg' })).src : undefined;
@@ -115,7 +111,7 @@ const jsonLd = [
 <div class="rail">
 <h2 style="margin: 0 0 32px; font-size: 40px">Fall down another rabbit hole</h2>
 <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 32px">
-{more.map((p) => <PostCard post={p} badge={p === fave ? 'One of my favourites' : undefined} />)}
+{more.map((m) => <div style="display: flex; flex-direction: column; gap: 14px"><p style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-style: italic; font-size: 19px; color: #5E6E74">{m.label}</p><PostCard post={m.post} /></div>)}
 </div>
 </div>
 </section>

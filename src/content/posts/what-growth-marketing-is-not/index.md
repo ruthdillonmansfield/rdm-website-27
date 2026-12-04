@@ -11,6 +11,10 @@ date: '2023-12-01'
 cover: ./scientist2.png
 coverAlt: ''
 coverCredit: Christopher Lloyd as Doc Brown in Back to the Future (1985)
+rabbitHole:
+  similar: why-eeat-matters
+  vaguelySimilar: how-start-ups-should-use-cac-ltv-metrics
+  different: virtues-and-vices-of-ockhams-razor-philosophy
 ---
 
 "Growth marketing" is a term that gets used – and misused – all the time.

@@ -11,6 +11,10 @@ tags:
 date: '2020-03-15'
 cover: ./leaf-growing.jpg
 coverAlt: ''
+rabbitHole:
+  similar: 5-scheduling-algorithms
+  vaguelySimilar: managing-a-newly-remote-team-during-coronavirus
+  different: what-is-consciousness
 ---
 
 Being a first-time manager is hard. And no matter how much preparation you've done, it's always going to feel like the deep end. I became a manager for the first time in the middle of 2017. As time ticked by, there were so many times I thought _I wish someone had told me this_.

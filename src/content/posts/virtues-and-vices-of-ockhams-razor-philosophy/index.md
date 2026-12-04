@@ -8,6 +8,10 @@ tags:
 date: '2020-11-01'
 cover: ./chessboard.jpg
 coverAlt: ''
+rabbitHole:
+  similar: meaning-and-truthmakers-in-existence-monism
+  vaguelySimilar: welcome-to-the-multiverse
+  different: the-attention-economy
 ---
 
 Most people have heard of Ockham's Razor. Many accept this principle without ever interrogating it.

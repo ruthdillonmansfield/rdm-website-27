@@ -11,6 +11,10 @@ updated: '2024-12-04'
 cover: ./antimatter2.webp
 coverAlt: ''
 coverCredit: NASAs Goddard Space Flight Center
+rabbitHole:
+  similar: welcome-to-the-multiverse
+  vaguelySimilar: do-objects-exist-independently-of-spacetime-supersubstantivalism
+  different: a-short-guide-to-technical-debt
 ---
 
 _Originally published on 16th March 2019_

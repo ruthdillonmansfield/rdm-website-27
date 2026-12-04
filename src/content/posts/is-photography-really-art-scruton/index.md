@@ -10,6 +10,10 @@ tags:
 date: '2020-01-21'
 cover: ./photography.jpg
 coverAlt: ''
+rabbitHole:
+  similar: what-is-art
+  vaguelySimilar: what-is-an-object
+  different: prepare-website-for-social-media-with-meta-tags
 ---
 
 _Professor Sir Roger Scruton sadly died on 12th January 2020. At the time, I was just finishing this post. He left behind a rich intellectual legacy, most notably in aesthetics and conservative political philosophy. Perhaps, then, this is the perfect moment to revisit his work._

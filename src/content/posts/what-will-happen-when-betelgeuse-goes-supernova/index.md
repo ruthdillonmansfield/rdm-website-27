@@ -12,6 +12,10 @@ tags:
 date: '2020-09-11'
 cover: ./supernova.jpg
 coverAlt: ''
+rabbitHole:
+  similar: what-is-antimatter
+  vaguelySimilar: how-long-will-life-be-possible-for
+  different: what-growth-marketing-is-not
 ---
 
 Orion the Hunter is probably the most famous constellation in our skies. Easily identifiable by searching for the three bright stars forming his belt, one star in particular has drawn the attention of those who watch the night skies. The spectacular star sitting at Orion's right shoulder is called _Betelgeuse_.

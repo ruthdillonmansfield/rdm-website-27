@@ -15,6 +15,10 @@ date: '2019-02-09'
 updated: '2025-03-10'
 cover: ./buddhas.jpg
 coverAlt: ''
+rabbitHole:
+  similar: the-ship-of-theseus
+  vaguelySimilar: what-is-paraconsistent-logic
+  different: what-is-toxic-positivity
 ---
 
 _Originally published on 9th Feb 2019_

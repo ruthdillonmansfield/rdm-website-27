@@ -12,6 +12,10 @@ date: '2024-10-01'
 cover: ./index2.webp
 coverAlt: ''
 coverCredit: Mark Garlick/Science Photo Library/Getty Images
+rabbitHole:
+  similar: do-numbers-exist
+  vaguelySimilar: four-ways-to-be-a-nominalist-about-universals
+  different: 5-scheduling-algorithms
 ---
 
 _This post assumes prior knowledge of philosophical vocabulary and concepts._

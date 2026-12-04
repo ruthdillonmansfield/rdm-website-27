@@ -11,6 +11,10 @@ tags:
 date: '2024-06-08'
 cover: ./gold-graph.png
 coverAlt: ''
+rabbitHole:
+  similar: what-growth-marketing-is-not
+  vaguelySimilar: the-optimal-stopping-problem
+  different: do-numbers-exist
 ---
 
 I've spend the last seven years of my career in start-ups, from early-stage to emerging scale-up. Two were VC-funded. And it's been obvious that the typical cookie-cutter advice and benchmarks around the internet don't quite apply in the same way.

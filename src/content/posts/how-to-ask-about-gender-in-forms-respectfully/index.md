@@ -15,6 +15,10 @@ date: '2020-06-01'
 updated: '2023-09-21'
 cover: ./angry-at-computer.jpg
 coverAlt: ''
+rabbitHole:
+  similar: rethinking-ethical-obligations-as-developers
+  vaguelySimilar: seven-ways-that-you-are-biased
+  different: the-special-composition-question
 ---
 
 _Originally published on 06/01/2020, and updated 30/06/2026_

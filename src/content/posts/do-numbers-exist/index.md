@@ -11,6 +11,10 @@ tags:
 date: '2018-11-03'
 cover: ./abacus.jpg
 coverAlt: ''
+rabbitHole:
+  similar: how-to-argue-numbers-dont-exist
+  vaguelySimilar: the-optimal-stopping-problem
+  different: how-start-ups-should-use-cac-ltv-metrics
 ---
 
 In 1960, Eugene Wigner began the closing paragraph of his paper _[The Unreasonable Effectiveness of Mathematics in the Natural Sciences](https://www.maths.ed.ac.uk/~v1ranick/papers/wigner.pdf)_ with a beautiful summary of the problem philosophers face when it comes to the existence of numbers. He said:

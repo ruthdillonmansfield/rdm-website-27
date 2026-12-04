@@ -10,6 +10,10 @@ tags:
 date: '2018-06-11'
 cover: ./people-by-income-1977.png
 coverAlt: ''
+rabbitHole:
+  similar: the-optimal-stopping-problem
+  vaguelySimilar: what-is-toxic-positivity
+  different: how-start-ups-should-use-cac-ltv-metrics
 ---
 
 100 years ago, there were only 4 countries in the world where you could expect to live past 50. Today, you can expect to live past 50 in every country in the world.

@@ -12,6 +12,10 @@ tags:
 date: '2022-09-09'
 cover: ./codingbootcamp.jpeg
 coverAlt: ''
+rabbitHole:
+  similar: pair-programming-what-is-it
+  vaguelySimilar: writing-the-perfect-junior-developer-cv
+  different: the-optimal-stopping-problem
 ---
 
 Choosing a coding bootcamp is tough. More now than ever. Before COVID, you just chose one in your local area. Today, they're all online – so you can go pretty much anywhere.

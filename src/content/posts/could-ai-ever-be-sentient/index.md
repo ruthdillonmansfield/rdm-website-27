@@ -15,6 +15,10 @@ date: '2023-03-26'
 cover: ./robot2.jpg
 coverAlt: ''
 coverCredit: 'Mechagodzilla: Godzilla Series'
+rabbitHole:
+  similar: why-ai-wont-turn-evil-but-it-might-be-evil-anyway
+  vaguelySimilar: integrated-information-theory
+  different: rethinking-ethical-obligations-as-developers
 ---
 
 My colleagues talk a lot about AI. Most of us are big GPT adopters. It fascinates some of us, and scares others.

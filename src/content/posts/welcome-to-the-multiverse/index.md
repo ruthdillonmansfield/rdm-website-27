@@ -171,7 +171,7 @@ Interestingly, the vast majority of writers on the multiverse, which include Max
 
 In philosophy, we call this _modus ponens_: if X implies Y, and X is true, then Y must also be true. For us, "X" is the theory which predicts the multiverse, such as inflation or the Mathematical Universe Hypothesis.
 
-That means there are only two ways to argue against them**\***:
+That means there are only two ways to argue against them\*:
 
 1. Argue that X does not imply Y
 2. X is not true
@@ -183,7 +183,7 @@ As an example, to avoid the conclusion that the Level I multiverse exists, we ha
 
 It turns out to be difficult, though not impossible, to do either without rejecting standard assumptions in physics. Arguing this way, though, helps us avoid facile appeals to the multiverse seeming "nonsense" or "absurd".
 
-**\***_Or, you could argue either against the method of scientific enquiry, or if you really wanted to, you could argue against classical logic, which is left-field but really interesting – [I wrote a blog](/posts/what-is-paraconsistent-logic/) about that!)_
+\*_Or, you could argue either against the method of scientific enquiry, or if you really wanted to, you could argue against classical logic, which is left-field but really interesting – [I wrote a blog](/posts/what-is-paraconsistent-logic/) about that!)_
 
 ## FWIW...
 

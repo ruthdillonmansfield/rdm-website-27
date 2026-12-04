@@ -73,7 +73,7 @@ const jsonLd = [
 <a href={`/categories/${t.slug}/`} class="tag" style="margin: 0; text-decoration: none; background: rgba(255,255,255,0.55); color: #2B1630"><span class="dot" style={`background: ${t.color}`}></span>{d.topic}</a>
 </nav>
 <h1 style="margin: 0; color: #2B1630; font-size: clamp(40px, 5cqi, 60px); line-height: 1.04; letter-spacing: -0.035em">{d.title}</h1>
-<div style="display: flex; align-items: center; gap: 12px; font-size: 15px; font-weight: 500; color: #2B1630"><Image src={avatar} alt="" width={40} height={40} loading="eager" style="width: 40px; height: 40px; border-radius: 50%; box-shadow: 0 0 0 3px rgba(255,255,255,0.6)" /><span><strong>Ruth Dillon-Mansfield</strong> · <time datetime={isoDate(shown)}>{formatDate(shown)}</time>{d.updated && <span style="opacity: 0.8"> · Originally published <time datetime={isoDate(d.date)}>{formatDate(d.date)}</time></span>}</span></div>
+<div style="display: flex; align-items: center; gap: 12px; font-size: 15px; font-weight: 500; color: #2B1630"><Image src={avatar} alt="" width={40} height={40} densities={[1, 2, 3]} loading="eager" style="width: 40px; height: 40px; border-radius: 50%; box-shadow: 0 0 0 3px rgba(255,255,255,0.6)" /><span><strong>Ruth Dillon-Mansfield</strong> · <time datetime={isoDate(shown)}>{formatDate(shown)}</time>{d.updated && <span style="opacity: 0.8"> · Originally published <time datetime={isoDate(d.date)}>{formatDate(d.date)}</time></span>}</span></div>
 </div>
 </RidgeHero>
 <article>
@@ -102,7 +102,7 @@ const jsonLd = [
 </div>
 <div class="rail grid" style="margin-top: 64px">
 <div class="t-read" style="grid-column: 1 / span 8; display: flex; gap: 20px; align-items: flex-start; border-top: 1.5px solid #e1e8e5; border-bottom: 1.5px solid #e1e8e5; padding: 28px 0">
-<Image src={avatar} alt="" width={72} height={72} style="width: 72px; height: 72px; border-radius: 50%; flex: none" />
+<Image src={avatar} alt="" width={72} height={72} densities={[1, 2]} style="width: 72px; height: 72px; border-radius: 50%; flex: none" />
 <div><div style="font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 22px">Written by Ruth</div><p style="margin: 6px 0 0; font-size: 17px; line-height: 1.6; color: #3d474b">I help tech start-ups and scale-ups grow, and write about whatever I can't stop thinking about. First Class Philosophy graduate. Yes, I am a nerd. <a href="/about/">More about me</a></p></div>
 </div>
 </div>

@@ -48,6 +48,7 @@ const jsonLd = [{
 {tags.map((g) => <button type="button" class="chip narrow" data-tag={g} aria-pressed="false" style="font-size: 15px; padding: 8px 14px; min-height: 40px">{g}</button>)}
 </div>
 )}
+<h2 class="vh">{name} posts</h2>
 <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 48px 32px">
 {posts.map((p, i) => <div data-tags={JSON.stringify(p.data.tags)} style="display: contents"><PostCard post={p} eager={i < 3} /></div>)}
 </div>

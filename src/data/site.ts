@@ -16,7 +16,7 @@ export const SITE = {
 export const TOPICS = {
   Philosophy: { slug: 'philosophy', color: '#BA2B4A', tint: '#FBE9EC' },
   Science: { slug: 'science', color: '#A8366A', tint: '#F8E6EF' },
-  Business: { slug: 'business', color: '#A85A26', tint: '#FBEDE3' },
+  Business: { slug: 'business', color: '#96501F', tint: '#FBEDE3' },
   Tech: { slug: 'tech', color: '#4A585D', tint: '#E9EEEF' },
   Equality: { slug: 'equality', color: '#1E6B5C', tint: '#E2F2EC' },
   Careers: { slug: 'careers', color: '#5B3F72', tint: '#EEE8F3' },

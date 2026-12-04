@@ -79,6 +79,7 @@ const colours = Object.fromEntries(Object.entries(TOPICS).map(([k, v]) => [k, [v
 </div>
 <div data-results hidden data-colours={JSON.stringify(colours)} aria-live="polite"></div>
 <div data-list>
+<h2 class="vh">{first ? 'More posts' : `Posts, page ${current}`}</h2>
 <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 48px 32px">
 {first && <PostCard post={latest} class="feat-m" />}
 {items.map((p, i) => <PostCard post={p} eager={!first && i < 3} />)}

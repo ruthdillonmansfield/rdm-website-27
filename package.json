@@ -6,7 +6,7 @@
   "description": "ruth-dm.co.uk: Ruth Dillon-Mansfield's personal site",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "rm -rf node_modules/.astro/data-store.json .astro/data-store.json && astro build",
     "preview": "astro preview",
     "check": "astro check",
     "seo": "node scripts/seo-report.mjs"

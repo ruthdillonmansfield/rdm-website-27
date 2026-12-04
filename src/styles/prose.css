@@ -44,6 +44,14 @@
 .post-body .define-eq{color:#A08AAD;font:400 18px 'STIX Two Math','Cambria Math',serif;margin-left:2px}
 .post-body .define-note{margin-top:8px;font-size:16px;line-height:1.55;color:#4A4F57}
 .post-body .define-formula{margin-top:14px;font:400 25px/1.4 'STIX Two Math','Cambria Math','Latin Modern Math',serif;color:#2B1630;text-wrap:balance}
+/* example sentences (:::eg) */
+.post-body .eg{margin:24px 0;padding:4px 0 4px 20px;border-left:3px solid #E6DFEA}
+.post-body .eg-line{display:grid;grid-template-columns:3.2em minmax(0,1fr);column-gap:8px;margin:0 0 10px;line-height:1.5}
+.post-body .eg-line:last-child{margin:0}
+.post-body .eg-plain{display:block}
+.post-body .eg-label{font-weight:700;color:#6E4F7E;font-style:normal;white-space:nowrap}
+.post-body .eg-formal{font-family:'STIX Two Math','Cambria Math',serif;font-size:1.15em}
+.post-body .eg-formal .eg-label{font-family:'Instrument Sans',sans-serif;font-size:.87em;line-height:1.75}
 /* code */
 .post-body code{font:0.88em/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:#F3F7F0;border-radius:5px;padding:2px 6px}
 .post-body pre{font-size:15px;line-height:1.6;border-radius:12px;padding:20px 22px;overflow-x:auto;border:1.5px solid #e1e8e5;background:#FBFCFA!important}

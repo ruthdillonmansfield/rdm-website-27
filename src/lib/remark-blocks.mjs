@@ -4,6 +4,7 @@
 //   :::quote{cite="Who said it"} a big pull quote
 //   :::figure                   an image, with everything after it as the caption
 //   :::caption                  a caption on its own
+//   :::eg                       numbered/labelled example sentences, one per paragraph ("A: ...", "P1 ...")
 //   :::define[Term]             a formal definition: optional explanation, then the formula as the last line
 //   :hl[text]                   highlighted text inside a paragraph
 //   :credit[text]               a small credit line, used inside captions
@@ -54,6 +55,28 @@ export function remarkBlocks() {
             if (rest.length) {
               node.children = [first, { type: 'paragraph', data: { hName: 'figcaption' }, children: rest.flatMap((p) => (p.children ? p.children : [p])) }];
             }
+            return;
+          }
+          case 'eg': {
+            // each paragraph is one example; a leading label like "A:", "B*:", "C′:" or "P1" is pulled out
+            h(node, 'div', { className: ['eg'] });
+            node.children.forEach((para) => {
+              if (para.type !== 'paragraph') return;
+              const formal = /[∀∃□◇→↔∧∨¬⊢]|^[A-Z][a-z]$/.test(toString(para));
+              h(para, 'p', { className: formal ? ['eg-line', 'eg-formal'] : ['eg-line'] });
+              const first = para.children[0];
+              const m = first?.type === 'text' && first.value.match(/^([A-Z]\d?[*′!]*):?\s+/);
+              if (m) {
+                first.value = first.value.slice(m[0].length);
+                // label in one column, the whole sentence (with any italics) in the other
+                para.children = [
+                  { type: 'emphasis', data: { hName: 'span', hProperties: { className: ['eg-label'] } }, children: [{ type: 'text', value: m[1] }] },
+                  { type: 'emphasis', data: { hName: 'span', hProperties: { className: ['eg-text'] } }, children: para.children },
+                ];
+              } else {
+                para.data.hProperties.className.push('eg-plain');
+              }
+            });
             return;
           }
           case 'define': {

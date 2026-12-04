@@ -32,7 +32,7 @@ a{color:#1E6B5C}a:hover{color:#BA2B4A}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;font-weight:700;text-decoration:none}
 @keyframes rip{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.95)}}
 .rip{transform-box:view-box;transform-origin:720px 820px;animation:rip 7s ease-in-out infinite}.rip2{transform-box:view-box;transform-origin:720px 220px;animation:rip 8s ease-in-out infinite}
-@container page (max-width:767px){.grid>*{grid-column:1/-1!important}}
+@container page (max-width:767px){.grid{column-gap:0!important}.grid>*{grid-column:1/-1!important}}
 @media (prefers-reduced-motion:reduce){.rip,.rip2{animation:none}}
 .tl-date-m{display:none}
 .m-only{display:none}

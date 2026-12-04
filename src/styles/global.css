@@ -44,9 +44,9 @@ a{color:#1E6B5C}a:hover{color:#BA2B4A}
 .nav{gap:16px!important;font-size:15px!important}
 .sec{padding-top:64px!important;padding-bottom:64px!important}
 h2{font-size:32px!important;line-height:1.12!important}
-.hero-home{height:1180px!important}
-.hero-home .rail{padding-top:116px!important}
-.hero-home h1{font-size:42px!important}
+.hero-home{height:880px!important}
+.hero-home .rail{padding-top:112px!important}
+.hero-home h1{font-size:clamp(30px,calc((100cqi - 40px) * 0.112),46px)!important;white-space:nowrap}
 .tl{grid-template-columns:24px minmax(0,1fr)!important;column-gap:16px!important}
 .tl-date{display:none!important}
 .tl-date-m{display:block!important}
@@ -148,7 +148,8 @@ footer a:hover{color:#F4B6C2}
 .feat-m{display:none!important}
 @container page (max-width:767px){
 .feat-sec{display:none!important}.feat-m{display:flex!important}
-.ridge-sec{height:680px!important}
-.ridge-sec.post-hero{height:780px!important}
+/* phone heroes: the hero grows with its text, so the mountains always sit the same distance below it */
+.ridge-sec{height:auto!important}
+.ridge-sec>.rail{padding-top:112px!important;padding-bottom:300px!important}
 .ridge{top:auto!important;bottom:0!important;height:380px!important;left:auto!important;right:0!important;width:200%!important}
 }

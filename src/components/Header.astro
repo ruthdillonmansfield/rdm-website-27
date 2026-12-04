@@ -12,10 +12,9 @@ const ink = onDark ? '#fff' : '#1d2326';
 ---
 <header class:list={['site-hdr', { 'hdr-dark': onDark }]}>
 <div class="rail" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding-top: 20px; padding-bottom: 20px">
-<a href="/" style={`display: flex; align-items: center; gap: 12px; text-decoration: none; color: ${ink}`}>
+<a href="/" aria-label="Ruth Dillon-Mansfield, home" style={`display: flex; align-items: center; gap: 12px; text-decoration: none; color: ${ink}`}>
 <Image src={avatar} alt="" width={44} height={44} densities={[1, 2, 3]} loading="eager" style="width: 44px; height: 44px; border-radius: 50%; display: block; box-shadow: 0 0 0 3px rgba(255,255,255,0.7)" />
-<span class="wm" style="font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 19px; letter-spacing: -0.01em">Ruth Dillon-Mansfield</span>
-<span class="wm-s">Ruth</span>
+<span class="wm" aria-hidden="true" style="font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 19px; letter-spacing: -0.01em">Ruth Dillon-Mansfield</span>
 </a>
 <nav aria-label="Main" class="nav" style="display: flex; gap: 28px; flex-wrap: wrap; font-weight: 600; font-size: 16px">
 {nav.map((n) => n.key === current
@@ -28,4 +27,47 @@ const ink = onDark ? '#fff' : '#1d2326';
 <style is:global>
 .site-hdr{position:absolute;top:0;left:0;right:0;z-index:5}
 .site-hdr.hdr-on{position:fixed;z-index:50}
+/* Smart sticky header: once you've scrolled past the hero, scrolling up brings back a compact translucent bar; scrolling down tucks it away */
+.site-hdr.pinned{position:fixed;z-index:40;transform:translateY(-110%);background:rgba(255,255,255,.82);-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px);box-shadow:0 1px 0 rgba(29,35,38,.08),0 10px 28px -18px rgba(29,35,38,.35);transition:transform .34s cubic-bezier(.2,.8,.2,1),background-color .25s,box-shadow .25s,padding .25s}
+.site-hdr.pinned.shown{transform:none}
+.site-hdr.pinned>.rail{padding-top:10px!important;padding-bottom:10px!important}
+.site-hdr.pinned:not(.at-top) a{color:#1d2326!important}
+.site-hdr.pinned:not(.at-top) .mbtn{background:rgba(43,22,48,.07)}
+.site-hdr.pinned.at-top{background:transparent;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+.site-hdr.pinned.at-top>.rail{padding-top:20px!important;padding-bottom:20px!important}
+.site-hdr.pinned.hdr-on{transform:none;background:transparent;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+.site-hdr.pinned.hdr-on a{color:#fff!important}
+.site-hdr.pinned.hdr-on .mbtn{background:rgba(255,255,255,.12)}
+@media (prefers-reduced-motion:reduce){.site-hdr.pinned{transition:none}}
+.post-body :is(h2,h3,h4),[id]{scroll-margin-top:96px}
 </style>
+<script>
+  const hdr = document.querySelector<HTMLElement>('.site-hdr');
+  if (hdr) {
+    const hero = () => (document.querySelector('main')?.firstElementChild as HTMLElement | null);
+    let last = window.scrollY, travel = 0, ticking = false;
+    const TOL = 10; // ignore small, accidental scrolls
+    const busy = () => hdr.classList.contains('hdr-on') || hdr.contains(document.activeElement);
+    const update = () => {
+      ticking = false;
+      const max = document.documentElement.scrollHeight - innerHeight;
+      const y = Math.max(0, Math.min(window.scrollY, max)); // ignore iOS rubber-banding
+      const d = y - last; last = y;
+      travel = Math.sign(d) === Math.sign(travel) ? travel + d : d;
+      const h = hero(); const past = y > (h ? h.offsetTop + h.offsetHeight - hdr.offsetHeight : 400);
+      const pinned = hdr.classList.contains('pinned'), shown = hdr.classList.contains('shown');
+      hdr.classList.toggle('at-top', y < 60); // close to the top, the bar melts back into the hero
+      if (y <= 2) { hdr.classList.remove('pinned', 'shown', 'at-top'); return; } // back at the top: the normal header takes over
+      if (!shown && y <= hdr.offsetHeight * 1.5) { hdr.classList.remove('pinned'); } // near the top, let the normal header scroll back into view
+      if (busy()) return;
+      if (travel <= -TOL && (past || shown)) {
+        if (!pinned) { hdr.classList.add('pinned'); void hdr.offsetWidth; } // start tucked away, then slide in
+        hdr.classList.add('shown');
+      } else if (travel >= TOL) {
+        hdr.classList.remove('shown');
+        if (y > hdr.offsetHeight && !pinned) hdr.classList.add('pinned');
+      }
+    };
+    addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+  }
+</script>

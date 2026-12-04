@@ -103,12 +103,11 @@ h2{font-size:38px!important;line-height:1.1!important}
 .nl:hover .nt{color:#FFD48A}
 .nt{font-family:'Fraunces',Georgia,serif;font-weight:500;font-size:38px;line-height:1.05;letter-spacing:-.03em;transition:color .2s}
 .nd{font-size:14px;color:#FFD48A;text-align:right}
-.wm-s{display:none;font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:20px;letter-spacing:-.02em}
 .hdr-on a{color:#fff!important}
 @keyframes twinkle{0%,100%{opacity:.25}50%{opacity:1}}
 .tw{animation:twinkle 3.2s ease-in-out infinite}.tw2{animation-delay:-1.1s}.tw3{animation-delay:-2.2s}
 @media (prefers-reduced-motion:reduce){.sheet,.sheet.on,.sheet .rise,.ico i,.mbtn{transition:none!important}.tw{animation:none}}
-@container page (max-width:767px){.nav{display:none!important}.mbtn{display:inline-flex!important}.sheet{display:block!important}.wm-s{display:inline!important}}
+@container page (max-width:767px){.nav{display:none!important}.mbtn{display:inline-flex!important}.sheet{display:block!important}}
 a{text-underline-offset:3px}a:hover{color:#BA2B4A;text-decoration-thickness:2px}
 a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:none;box-shadow:0 0 0 2px #fff,0 0 0 5px #2B1630;border-radius:6px}
 footer a:focus-visible,footer button:focus-visible,.sheet a:focus-visible{box-shadow:0 0 0 2px #141B33,0 0 0 5px #FFD48A}

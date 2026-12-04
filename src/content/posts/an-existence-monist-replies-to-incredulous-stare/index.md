@@ -133,12 +133,12 @@ Where “C” denotes being a concretum.
 :::define[Existence Pluralism]
 Where “C” denotes being a concretum.
 
-∃x∃y(Cx ∧ Cx ∧ ¬x=y)
+∃x∃y(Cx ∧ Cy ∧ ¬x=y)
 :::
 
 :::define[Proper Parthood]
-For our purposes, x is a proper part of O iff it is part of O but not identical with O. Where “R” is a relation denoting being–a–proper–part–of.
+For our purposes, x is a proper part of O iff it is part of O but not identical with O. Where “P” is a relation denoting being–a–part–of and “R” is a relation denoting being–a–proper–part–of.
 
-∃x∃y(Rxy → ¬x=y)
+Rxy ≜ Pxy ∧ ¬x=y
 :::
 

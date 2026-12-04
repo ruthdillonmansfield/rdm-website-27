@@ -64,7 +64,8 @@ export function remarkBlocks() {
             if (formula) h(formula, 'p', { className: ['define-formula'] });
             kids.forEach((k) => k.type === 'paragraph' && h(k, 'p', { className: ['define-note'] }));
             const head = [];
-            if (label) head.push({ type: 'paragraph', data: { hName: 'p', hProperties: { className: ['define-term'] } }, children: [...label.children, { type: 'text', value: ' ' }, { type: 'emphasis', data: { hName: 'span', hProperties: { className: ['define-eq'], ariaHidden: 'true' } }, children: [{ type: 'text', value: '≜' }] }] });
+            if (label && formula && toString(formula).includes('≜')) head.push({ type: 'paragraph', data: { hName: 'p', hProperties: { className: ['define-term'] } }, children: label.children });
+            else if (label) head.push({ type: 'paragraph', data: { hName: 'p', hProperties: { className: ['define-term'] } }, children: [...label.children, { type: 'text', value: ' ' }, { type: 'emphasis', data: { hName: 'span', hProperties: { className: ['define-eq'], ariaHidden: 'true' } }, children: [{ type: 'text', value: '≜' }] }] });
             node.children = [...head, ...kids, ...(formula ? [formula] : [])];
             return;
           }

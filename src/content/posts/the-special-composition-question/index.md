@@ -83,9 +83,9 @@ Let's look at a simple options, to illustrate.
 We might find this vagueness to be troubling. I certainly do. Determining the exact moment a collection of objects morphs into a single composite object like catching smoke. This lack of clear boundaries complicates questions of identity too, as demonstrated by the enduring [Ship of Theseus paradox, which I wrote about here](/posts/the-ship-of-theseus/).
 
 :::define[Proper Parthood]
-x is a proper part of O iff it is part of O but not identical with O. Where “R” is a relation denoting being–a–proper–part–of.
+x is a proper part of O iff it is part of O but not identical with O. Where “P” is a relation denoting being–a–part–of and “R” is a relation denoting being–a–proper–part–of.
 
-∃x∃y(Rxy → ¬x=y)
+Rxy ≜ Pxy ∧ ¬x=y
 :::
 
 ## **Answer 2: _Never_** (Mereological Nihilism)
@@ -109,9 +109,9 @@ The likes of [Trenton Merricks](https://www.informationphilosopher.com/solutions
 There are problems, though. The nihilist needs to do some work to explain [emergent properties](https://clok.uclan.ac.uk/18982/1/18982%20Corrected%20Version.pdf), like waves in water [(I've levelled a response to this criticism here)](/posts/an-existence-monist-replies-to-incredulous-stare/). It seems water can have properties that its constituent parts do not. There are also some inconsistencies with widely accepted theories in physics, such as quantum entanglement and field theory, which I won't get into here.
 
 :::define[Mereological Nihilism]
-For all objects x and y, if x is a proper part of y then x is identical to y. Where “R” is a relation denoting being–a–proper–part–of.
+For all objects x and y, if x is a part of y then x is identical to y. In other words, nothing has proper parts. Where “R” is a relation denoting being–a–proper–part–of.
 
-∃x∃y(Rxy → ¬x=y)
+¬∃x∃y Rxy
 :::
 
 ## **Answer 3: _Always_** (Mereological Universalism)
@@ -143,9 +143,9 @@ Universalism does seem to solve some problems the nihilst had – and we can ma
 There's no denying, though, that the universalist implies the existence of some pretty bizarre composites, and also needs to defend their stance from some worries from physicists, including – again – quantum entanglement. More on that later.
 
 :::define[Mereological Universalism]
-For all objects x and y, if x and y are both parts of z, then there exists a further object w such that both x and y are parts of w. Where “R” is a relation denoting being–a–proper–part–of.
+For all objects x and y, there is an object z that they compose: x and y are both parts of z, and every part of z overlaps x or y. (Strictly, universalism says this of any collection of objects, not just pairs.) Where “P” is a relation denoting being–a–part–of.
 
-∀x∀y∃z(Rxz ∧ Ryz → ∃w(Rxw ∧ Ryw))
+∀x∀y∃z(Pxz ∧ Pyz ∧ ∀w(Pwz → ∃v(Pvw ∧ (Pvx ∨ Pvy))))
 :::
 
 ## Answer 4: Another _sometimes_ view – _organicism_
@@ -169,9 +169,9 @@ It's meant to align with our everyday intuitions that we, and other living thing
 But the precise delineation of 'life' is a minefield of its own. I can't help but feel that organicism feels more like a convenience which reduces the question of composition into a question of what we would most like to find truthmakers for.
 
 :::define[Mereological Organicism]
-If x and y are proper parts of z and z is organically unified, there exists a further object w that is organically unified and of which x and y are proper parts. Where “R” is a relation denoting being–a–proper–part–of and “O” is a relation denoting being–organically–unified.
+Anything that has proper parts is a living organism. So the only composite objects are organisms, and everything else is a simple. Where “R” is a relation denoting being–a–proper–part–of and “L” denotes being–a–living–organism.
 
-∀x∀y∀z∀w((Rxz ∧ Ryz ∧ Oxz ∧ Oyz) → ∃w(Oxw ∧ Oyw ∧ Rwx ∧ Rwy))
+∀z(∃x Rxz → Lz)
 :::
 
 ## Answer 5: There's no fact of the matter. _Brutal composition._

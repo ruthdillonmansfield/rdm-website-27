@@ -36,6 +36,14 @@
 .post-body .credit{display:block;font-size:13px;color:#8a969a;margin-top:2px}
 .post-body .video{position:relative;aspect-ratio:16/9;margin:36px 0}
 .post-body .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px}
+/* formal definitions (:::define) */
+.post-body .define{margin:28px 0;padding:22px 26px 24px;border:1.5px solid #E6DFEA;border-radius:16px;background:#FBF9FC}
+.post-body .define+.define{margin-top:-12px}
+.post-body .define>*{margin:0}
+.post-body .define-term{font:600 19px/1.3 'Fraunces','Fraunces fallback',Georgia,serif;color:#2B1630;letter-spacing:-0.01em}
+.post-body .define-eq{color:#A08AAD;font:400 18px 'STIX Two Math','Cambria Math',serif;margin-left:2px}
+.post-body .define-note{margin-top:8px;font-size:16px;line-height:1.55;color:#4A4F57}
+.post-body .define-formula{margin-top:14px;font:400 25px/1.4 'STIX Two Math','Cambria Math','Latin Modern Math',serif;color:#2B1630;text-wrap:balance}
 /* code */
 .post-body code{font:0.88em/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:#F3F7F0;border-radius:5px;padding:2px 6px}
 .post-body pre{font-size:15px;line-height:1.6;border-radius:12px;padding:20px 22px;overflow-x:auto;border:1.5px solid #e1e8e5;background:#FBFCFA!important}
@@ -55,5 +63,5 @@
 .post-body>p:first-child{font-size:21px}
 .post-body blockquote.pull{font-size:25px}
 .post-body blockquote.pull-long{font-size:20px}
-.post-body .keybox{padding:22px 20px}
+.post-body .keybox{padding:22px 20px}.post-body .define{padding:18px 18px 20px}.post-body .define-formula{font-size:21px}
 }

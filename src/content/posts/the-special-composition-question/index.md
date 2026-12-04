@@ -82,11 +82,11 @@ Let's look at a simple options, to illustrate.
 
 We might find this vagueness to be troubling. I certainly do. Determining the exact moment a collection of objects morphs into a single composite object like catching smoke. This lack of clear boundaries complicates questions of identity too, as demonstrated by the enduring [Ship of Theseus paradox, which I wrote about here](/posts/the-ship-of-theseus/).
 
-```text
-Some technical stuff: x is a proper part of O iff it is part of O but not identical with O. Where ‘R' is a relation denoting being–a–proper–part–of:
+:::define[Proper Parthood]
+x is a proper part of O iff it is part of O but not identical with O. Where “R” is a relation denoting being–a–proper–part–of.
 
-Proper Parthood ≜ ∃x∃y(Rxy → ¬x=y)
-```
+∃x∃y(Rxy → ¬x=y)
+:::
 
 ## **Answer 2: _Never_** (Mereological Nihilism)
 
@@ -108,11 +108,11 @@ The likes of [Trenton Merricks](https://www.informationphilosopher.com/solutions
 
 There are problems, though. The nihilist needs to do some work to explain [emergent properties](https://clok.uclan.ac.uk/18982/1/18982%20Corrected%20Version.pdf), like waves in water [(I've levelled a response to this criticism here)](/posts/an-existence-monist-replies-to-incredulous-stare/). It seems water can have properties that its constituent parts do not. There are also some inconsistencies with widely accepted theories in physics, such as quantum entanglement and field theory, which I won't get into here.
 
-```text
-Some technical stuff: For all objects x and y, if x is a proper part of y then x is identical to y. Where ‘R' is a relation denoting being–a–proper–part–of:
+:::define[Mereological Nihilism]
+For all objects x and y, if x is a proper part of y then x is identical to y. Where “R” is a relation denoting being–a–proper–part–of.
 
-Mereological Nihilism ≜ ∃x∃y(Rxy → ¬x=y)
-```
+∃x∃y(Rxy → ¬x=y)
+:::
 
 ## **Answer 3: _Always_** (Mereological Universalism)
 
@@ -142,11 +142,11 @@ Universalism does seem to solve some problems the nihilst had – and we can ma
 
 There's no denying, though, that the universalist implies the existence of some pretty bizarre composites, and also needs to defend their stance from some worries from physicists, including – again – quantum entanglement. More on that later.
 
-```text
-Some technical stuff: For all objects x and y, if x and y are both parts of z, then there exists a further object w such that both x and y are parts of w. Where ‘R' is a relation denoting being–a–proper–part–of:
+:::define[Mereological Universalism]
+For all objects x and y, if x and y are both parts of z, then there exists a further object w such that both x and y are parts of w. Where “R” is a relation denoting being–a–proper–part–of.
 
-Mereological Universalism ≜ ∀x∀y∃z(Rxz ∧ Ryz → ∃w(Rxw ∧ Ryw))
-```
+∀x∀y∃z(Rxz ∧ Ryz → ∃w(Rxw ∧ Ryw))
+:::
 
 ## Answer 4: Another _sometimes_ view – _organicism_
 
@@ -168,11 +168,11 @@ It's meant to align with our everyday intuitions that we, and other living thing
 
 But the precise delineation of 'life' is a minefield of its own. I can't help but feel that organicism feels more like a convenience which reduces the question of composition into a question of what we would most like to find truthmakers for.
 
-```text
-Some technical stuff: If x and y are proper parts of z and z is organically unified, there exists a further object w that is organically unified and of which x and y are proper parts. Where ‘R' is a relation denoting being–a–proper–part–of and 'O' is a relation denoting being-organicially-unified:
+:::define[Mereological Organicism]
+If x and y are proper parts of z and z is organically unified, there exists a further object w that is organically unified and of which x and y are proper parts. Where “R” is a relation denoting being–a–proper–part–of and “O” is a relation denoting being–organically–unified.
 
-Mereological Organicism ≜ ∀x∀y∀z∀w((Rxz ∧ Ryz ∧ Oxz ∧ Oyz) → ∃w(Oxw ∧ Oyw ∧ Rwx ∧ Rwy))
-```
+∀x∀y∀z∀w((Rxz ∧ Ryz ∧ Oxz ∧ Oyz) → ∃w(Oxw ∧ Oyw ∧ Rwx ∧ Rwy))
+:::
 
 ## Answer 5: There's no fact of the matter. _Brutal composition._
 
@@ -211,11 +211,11 @@ I wrote much more on this subject elsewhere:
 - [A defence of existence monism from its unintuitiveness](/posts/an-existence-monist-replies-to-incredulous-stare/)
 - [How truthmakers can work in existence monism](/posts/meaning-and-truthmakers-in-existence-monism/)
 
-```text
-Some technical stuff: A concretum x exists, and should any concrutum exist, it must be identical to x. Where "C' denotes being a concretum:
+:::define[Existence Monism]
+A concretum x exists, and should any concretum exist, it must be identical to x. Where “C” denotes being a concretum.
 
-Existence Monism ≜ ∃x(Cx ∧ ∀y(Cy → x=y))
-```
+∃x(Cx ∧ ∀y(Cy → x=y))
+:::
 
 ### Further reading/watching
 

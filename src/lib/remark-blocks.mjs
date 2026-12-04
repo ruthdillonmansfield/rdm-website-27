@@ -4,6 +4,7 @@
 //   :::quote{cite="Who said it"} a big pull quote
 //   :::figure                   an image, with everything after it as the caption
 //   :::caption                  a caption on its own
+//   :::define[Term]             a formal definition: optional explanation, then the formula as the last line
 //   :hl[text]                   highlighted text inside a paragraph
 //   :credit[text]               a small credit line, used inside captions
 //   ::youtube{id="VIDEO_ID"}    an embedded YouTube video
@@ -53,6 +54,18 @@ export function remarkBlocks() {
             if (rest.length) {
               node.children = [first, { type: 'paragraph', data: { hName: 'figcaption' }, children: rest.flatMap((p) => (p.children ? p.children : [p])) }];
             }
+            return;
+          }
+          case 'define': {
+            // the last paragraph is the formula; anything before it is the plain-English explanation
+            h(node, 'div', { className: ['define'] });
+            const kids = node.children;
+            const formula = kids.pop();
+            if (formula) h(formula, 'p', { className: ['define-formula'] });
+            kids.forEach((k) => k.type === 'paragraph' && h(k, 'p', { className: ['define-note'] }));
+            const head = [];
+            if (label) head.push({ type: 'paragraph', data: { hName: 'p', hProperties: { className: ['define-term'] } }, children: [...label.children, { type: 'text', value: ' ' }, { type: 'emphasis', data: { hName: 'span', hProperties: { className: ['define-eq'], ariaHidden: 'true' } }, children: [{ type: 'text', value: '≜' }] }] });
+            node.children = [...head, ...kids, ...(formula ? [formula] : [])];
             return;
           }
           case 'caption': {

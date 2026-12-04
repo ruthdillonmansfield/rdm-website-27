@@ -37,6 +37,12 @@ A box for the key idea or takeaway. The label in brackets is optional.
 A big pull quote, in Fraunces. The cite is optional.
 :::
 
+:::define[Existence Monism]
+A formal definition. Write the plain-English version first (optional), then the formula as the last line.
+
+∃x(Cx ∧ ∀y(Cy → x=y))
+:::
+
 :::figure
 ![Alt text describing the image](./diagram.png)
 

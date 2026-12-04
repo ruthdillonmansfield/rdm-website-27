@@ -109,13 +109,21 @@ _Some nerdy technical definitions_
 
 If you're into your quantified logic, I've added the QL definitions that I am using for some terms here.
 
-Where "C' denotes being a concretum:
+:::define[Existence Monism]
+Where “C” denotes being a concretum.
 
-**Existence Monism** ≜ ∃x(Cx ∧ ∀y(Cy → x=y))
+∃x(Cx ∧ ∀y(Cy → x=y))
+:::
 
-**Existence Pluralism** ≜ ∃x∃y(Cx ∧ Cx ∧ ¬x=y)
+:::define[Existence Pluralism]
+Where “C” denotes being a concretum.
 
-Proper Parthood: For our purposes, x is a proper part of O iff it is part of O but not identical with O. Where ‘R' is a relation denoting being–a–proper–part–of:
+∃x∃y(Cx ∧ Cx ∧ ¬x=y)
+:::
 
-**Proper Parthood** ≜ ∃x∃y(Rxy → ¬x=y)
+:::define[Proper Parthood]
+For our purposes, x is a proper part of O iff it is part of O but not identical with O. Where “R” is a relation denoting being–a–proper–part–of.
+
+∃x∃y(Rxy → ¬x=y)
+:::
 

@@ -1,6 +1,7 @@
 ---
 title: Odds Calculators
 description: A range of odds calculators and convertors.
+kind: Tools
 date: '2025-03-10'
 tags:
 - JavaScript

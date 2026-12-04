@@ -3,14 +3,14 @@
 import golden from './scenes/ridge-golden.svg?raw';
 import morning from './scenes/ridge-morning.svg?raw';
 import day from './scenes/ridge-day.svg?raw';
-interface Props { sky?: 'golden' | 'morning' | 'day'; post?: boolean }
-const { sky = 'golden', post = false } = Astro.props;
+interface Props { sky?: 'golden' | 'morning' | 'day'; post?: boolean; pad?: number }
+const { sky = 'golden', post = false, pad = 120 } = Astro.props;
 const scene = { golden, morning, day }[sky];
 const top = { golden: '#F2546A', morning: '#F48FA0', day: '#7FCBE3' }[sky];
 ---
 <section class:list={['ridge-sec', { 'post-hero': post }]} style={`position: relative; height: ${post ? 700 : 660}px; overflow: hidden; background: ${top}`}>
 <Fragment set:html={scene} />
-<div class="rail" style="position: relative; padding-top: 120px">
+<div class="rail" style={`position: relative; padding-top: ${pad}px`}>
 <slot />
 </div>
 </section>

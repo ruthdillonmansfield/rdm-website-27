@@ -1,0 +1,60 @@
+---
+import Base from '../layouts/Base.astro';
+import meta from '../data/pages.yml';
+---
+<Base title={meta.notFound.title} description={meta.notFound.description} noindex footer={false} headerDark>
+<section style="position: relative; min-height: 900px; background: #141B33; color: #fff; overflow: hidden; display: flex; flex-direction: column">
+<svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block">
+<defs><linearGradient id="dsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141B33"/><stop offset="0.7" stop-color="#3B2F5E"/><stop offset="1" stop-color="#6A4378"/></linearGradient>
+<linearGradient id="dlake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1D3550"/><stop offset="1" stop-color="#0B1426"/></linearGradient><clipPath id="rc7f568c"><rect x="-5000" y="680" width="20000" height="5000"/></clipPath></defs>
+<rect width="1440" height="680" fill="url(#dsky)"/>
+<circle cx="1130" cy="200" r="30" fill="#F4EBD0"/><circle cx="1130" cy="200" r="70" fill="#F4EBD0" opacity="0.08"/>
+<circle cx="240" cy="90" r="1.6" fill="#fff"/><circle cx="520" cy="160" r="1.2" fill="#fff"/><circle cx="820" cy="70" r="1.5" fill="#fff"/><circle cx="1300" cy="300" r="1.2" fill="#fff"/><circle cx="120" cy="260" r="1.3" fill="#fff"/><circle cx="680" cy="250" r="1" fill="#fff"/><circle cx="980" cy="120" r="1.1" fill="#fff"/><circle cx="1380" cy="60" r="1.4" fill="#fff"/>
+<polygon points="380,680 600,420 600,680" fill="#2A4562"/><polygon points="600,420 820,680 600,680" fill="#3A5A78"/>
+<polygon points="760,680 960,470 960,680" fill="#2E4C68"/><polygon points="960,470 1160,680 960,680" fill="#41637F"/>
+<polygon points="-200,680 220,450 220,680" fill="#1A3448"/><polygon points="220,450 720,680 220,680" fill="#22405A"/>
+<polygon points="720,680 1250,430 1250,680" fill="#1E3A4C"/><polygon points="1250,430 1700,680 1250,680" fill="#163042"/>
+<rect y="680" width="1440" height="220" fill="url(#dlake)"/>
+<g opacity="0.3"><g class="rip2" style="transform-origin: 720px 680px"><g clip-path="url(#rc7f568c)"><g transform="translate(0,1360) scale(1,-1)">
+<circle cx="1130" cy="200" r="30" fill="#F4EBD0"/>
+<circle cx="1130" cy="200" r="70" fill="#F4EBD0" opacity="0.08"/>
+<polygon points="380,680 600,420 600,680" fill="#2A4562"/>
+<polygon points="600,420 820,680 600,680" fill="#3A5A78"/>
+<polygon points="760,680 960,470 960,680" fill="#2E4C68"/>
+<polygon points="960,470 1160,680 960,680" fill="#41637F"/>
+<polygon points="-200,680 220,450 220,680" fill="#1A3448"/>
+<polygon points="220,450 720,680 220,680" fill="#22405A"/>
+<polygon points="720,680 1250,430 1250,680" fill="#1E3A4C"/>
+<polygon points="1250,430 1700,680 1250,680" fill="#163042"/>
+</g></g></g></g>
+</svg>
+<svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block">
+<defs><linearGradient id="fog" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DCE3F0" stop-opacity="0"/><stop offset="0.5" stop-color="#DCE3F0" stop-opacity="0.32"/><stop offset="1" stop-color="#DCE3F0" stop-opacity="0"/></linearGradient></defs>
+<rect y="520" width="1440" height="260" fill="url(#fog)"/><rect y="600" width="1440" height="120" fill="url(#fog)"/>
+</svg>
+<div class="rail" style="position: relative; flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; text-align: center; padding-top: 170px; padding-bottom: 220px">
+<span class="tag" style="background: rgba(255,255,255,0.12); color: #fff"><span class="dot" style="background: #F4B6C2"></span>404</span>
+<h1 style="margin: 0 0 16px; font-size: clamp(44px, 6cqi, 76px); line-height: 1.02; letter-spacing: -0.035em; max-width: 760px">You've wandered off the path</h1>
+<p style="margin: 0 0 32px; font-size: 19px; line-height: 1.55; color: #E3E6F0; max-width: 520px">This page doesn't exist, or it's moved. It happens to the best hikers.</p>
+<div style="display: flex; gap: 12px; flex-wrap: wrap; justify-content: center">
+<a href="/" class="btn" style="background: #fff; color: #141B33">Back home</a>
+<a href="/posts/" class="btn" style="border: 2px solid #fff; color: #fff">My corner of curiosity</a>
+</div>
+<a href="/posts/" data-random style="margin-top: 28px; color: #fff; font-weight: 600; display: inline-flex; align-items: center; gap: 8px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 3h5v5"/><path d="M4 20 21 3"/><path d="M21 16v5h-5"/><path d="m15 15 6 6"/><path d="M4 4l5 5"/></svg>Or fall down a random rabbit hole</a>
+</div>
+<div class="rail" style="position: relative; padding-bottom: 28px; display: flex; flex-wrap: wrap; gap: 20px; font-size: 15px; color: #C9D0E0">
+<span>© Ruth Dillon-Mansfield</span><a href="/privacy/" style="color: #fff">Privacy</a><a href="/terms/" style="color: #fff">Terms</a>
+</div>
+</section>
+
+</Base>
+<script>
+// "Fall down a random rabbit hole": pick any post from the search index
+document.querySelector<HTMLAnchorElement>('[data-random]')?.addEventListener('click', async (e) => {
+  e.preventDefault();
+  try {
+    const items: { s: string }[] = await (await fetch('/search.json')).json();
+    location.href = `/posts/${items[Math.floor(Math.random() * items.length)].s}/`;
+  } catch { location.href = '/posts/'; }
+});
+</script>

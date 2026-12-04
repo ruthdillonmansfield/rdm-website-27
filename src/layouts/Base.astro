@@ -28,6 +28,9 @@ const {
   type = 'website', published, modified, section, tags = [], jsonLd = [], noindex = false,
   current, footer = true, headerDark = false,
 } = Astro.props;
+// Only the real site gets indexed and tracked. Staging and deploy previews are noindexed and untracked.
+const isLive = process.env.CONTEXT === 'production' && (process.env.URL || '').includes('ruth-dm.co.uk');
+const robots = noindex || !isLive;
 const canonicalUrl = canonical ?? new URL(path, SITE.url).href;
 const imageUrl = new URL(image, SITE.url).href;
 const consentRegions = ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'];
@@ -44,11 +47,12 @@ gtag('js',new Date());gtag('config','${SITE.ga4}',{anonymize_ip:true});`;
 <title>{title}</title>
 <meta name="description" content={description} />
 <link rel="canonical" href={canonicalUrl} />
-{noindex && <meta name="robots" content="noindex" />}
+{robots && <meta name="robots" content="noindex" />}
 <link rel="preload" href="/fonts/fraunces-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="preload" href="/fonts/instrument-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="icon" href="/favicon.ico" sizes="32x32" />
-<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192" />
+<link rel="manifest" href="/site.webmanifest" />
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 <link rel="alternate" type="application/rss+xml" title="Ruth Dillon-Mansfield" href="/rss.xml" />
 <meta name="theme-color" content="#F2546A" />
@@ -72,9 +76,9 @@ gtag('js',new Date());gtag('config','${SITE.ga4}',{anonymize_ip:true});`;
 <meta name="twitter:image" content={imageUrl} />
 <meta name="google-adsense-account" content={SITE.adsenseClient} />
 {jsonLd.map((d) => <script type="application/ld+json" set:html={JSON.stringify(d)} />)}
-<script is:inline set:html={consent} />
-<script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${SITE.ga4}`}></script>
-<script is:inline async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${SITE.adsenseClient}`} crossorigin="anonymous"></script>
+{isLive && <script is:inline set:html={consent} />}
+{isLive && <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${SITE.ga4}`}></script>}
+{isLive && <script is:inline async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${SITE.adsenseClient}`} crossorigin="anonymous"></script>}
 </head>
 <body>
 <div class="page">
@@ -115,6 +119,13 @@ gtag('js',new Date());gtag('config','${SITE.ga4}',{anonymize_ip:true});`;
     });
     matchMedia('(min-width: 768px)').addEventListener('change', (e) => { if (e.matches) set(false); });
   }
+  // Reopen Google's consent message ("Cookie settings" links)
+  document.querySelectorAll('[data-cookie-settings]').forEach((b) => b.addEventListener('click', () => {
+    const w = window as any;
+    w.googlefc = w.googlefc || {};
+    w.googlefc.callbackQueue = w.googlefc.callbackQueue || [];
+    w.googlefc.callbackQueue.push(() => w.googlefc.showRevocationMessage?.());
+  }));
 </script>
 </body>
 </html>

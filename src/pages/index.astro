@@ -1,0 +1,210 @@
+---
+import Base from '../layouts/Base.astro';
+import PostCard from '../components/PostCard.astro';
+import { getPosts } from '../lib/posts';
+import { SITE, WONDERING, POPULAR, TOPIC_NAMES } from '../data/site';
+import meta from '../data/pages.yml';
+
+const posts = await getPosts();
+// latest four overall, then the latest four in each topic for the rabbit-hole chips
+const chipNames = ['All', ...TOPIC_NAMES.filter((t) => posts.some((p) => p.data.topic === t))];
+const groups = chipNames.map((name) => ({ name, posts: (name === 'All' ? posts : posts.filter((p) => p.data.topic === name)).slice(0, 4) }));
+const allLinks = posts.map((p) => `/posts/${p.data.slug}/`);
+const qs = WONDERING.map((q) => ({ text: q.text, href: `/posts/${q.slug}/`, label: q.label }));
+const bySlug = new Map(posts.map((p) => [p.data.slug, p]));
+const popular = POPULAR.map((s) => bySlug.get(s)).filter((p): p is NonNullable<typeof p> => Boolean(p));
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Person',
+    '@id': `${SITE.url}/#ruth`,
+    name: SITE.name,
+    url: `${SITE.url}/`,
+    jobTitle: 'Growth partner',
+    description: SITE.tagline,
+    sameAs: [SITE.linkedin],
+    alumniOf: 'University of Nottingham',
+  },
+  { '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: `${SITE.url}/` },
+];
+---
+<Base title={meta.home.title} description={meta.home.description} path="/" jsonLd={jsonLd}>
+
+
+<section id="top" class="hero-home" data-parallax style="position: relative; height: 1500px; overflow: hidden; background: #fff">
+<svg viewBox="0 0 1440 1500" preserveAspectRatio="xMidYMax slice" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2546A"></stop><stop offset="0.6" stop-color="#FF8E72"></stop><stop offset="1" stop-color="#FFD48A"></stop></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#FFF6C8" stop-opacity="0.95"></stop><stop offset="1" stop-color="#FFE3A0" stop-opacity="0"></stop></radialGradient>
+<linearGradient id="lake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A9D8F"></stop><stop offset="1" stop-color="#1B6E66"></stop></linearGradient>
+<linearGradient id="melt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"></stop><stop offset="0.2" stop-color="#fff" stop-opacity="0.12"></stop><stop offset="0.42" stop-color="#fff" stop-opacity="0.4"></stop><stop offset="0.64" stop-color="#fff" stop-opacity="0.74"></stop><stop offset="0.84" stop-color="#fff" stop-opacity="0.95"></stop><stop offset="1" stop-color="#fff"></stop></linearGradient>
+<clipPath id="above"><rect width="1440" height="820"></rect></clipPath>
+<clipPath id="below"><rect y="820" width="1440" height="680"></rect></clipPath>
+</defs>
+<g clip-path="url(#above)">
+<rect width="1440" height="820" fill="url(#sky)"></rect>
+<g style="transform-box: view-box; transform-origin: 720px 820px; transform: scale(calc(1 + 0.04 * var(--e, 0)))"><circle cx="720" cy="610" r="320" fill="url(#glow)"></circle><circle cx="720" cy="610" r="66" fill="#FFF6C8"></circle></g>
+<g style="transform-box: view-box; transform-origin: 720px 820px; transform: scale(calc(1 + 0.12 * var(--e, 0)))">
+<polygon points="40,820 220,620 220,820" fill="#AEDBD3"></polygon><polygon points="220,620 400,820 220,820" fill="#D3EEE8"></polygon>
+<polygon points="300,820 470,600 470,820" fill="#A6D6CE"></polygon><polygon points="470,600 640,820 470,820" fill="#CBEAE3"></polygon>
+<polygon points="880,820 1040,610 1040,820" fill="#CBEAE3"></polygon><polygon points="1040,610 1190,820 1040,820" fill="#A6D6CE"></polygon>
+<polygon points="1110,820 1290,590 1290,820" fill="#D3EEE8"></polygon><polygon points="1290,590 1470,820 1290,820" fill="#AEDBD3"></polygon>
+</g>
+<g style="transform-box: view-box; transform-origin: 720px 820px; transform: scale(calc(1 + 0.28 * var(--e, 0)))">
+<polygon points="330,820 560,430 560,820" fill="#62B5AE"></polygon><polygon points="560,430 800,820 560,820" fill="#9BD8CF"></polygon>
+<polygon points="690,820 900,480 900,820" fill="#A9DED6"></polygon><polygon points="900,480 1110,820 900,820" fill="#74C2BA"></polygon>
+</g>
+<g style="transform-box: view-box; transform-origin: 720px 820px; transform: scale(calc(1 + 0.6 * var(--e, 0)))">
+<polygon points="-260,820 220,470 220,820" fill="#25BE95"></polygon><polygon points="220,470 720,820 220,820" fill="#4BDB8C"></polygon>
+<polygon points="720,820 1240,440 1240,820" fill="#33CCAA"></polygon><polygon points="1240,440 1760,820 1240,820" fill="#1C9F90"></polygon>
+</g>
+</g>
+<g clip-path="url(#below)">
+<rect y="820" width="1440" height="680" fill="url(#lake)"></rect>
+<g opacity="0.4"><g class="rip"><g transform="translate(0,1640) scale(1,-1)">
+<g style="transform-box: view-box; transform-origin: 720px 820px; transform: scale(calc(1 + 0.04 * var(--e, 0)))"><circle cx="720" cy="610" r="320" fill="url(#glow)"></circle><circle cx="720" cy="610" r="66" fill="#FFF6C8"></circle></g>
+<g style="transform-box: view-box; transform-origin: 720px 820px; transform: scale(calc(1 + 0.12 * var(--e, 0)))">
+<polygon points="40,820 220,620 220,820" fill="#AEDBD3"></polygon><polygon points="220,620 400,820 220,820" fill="#D3EEE8"></polygon>
+<polygon points="300,820 470,600 470,820" fill="#A6D6CE"></polygon><polygon points="470,600 640,820 470,820" fill="#CBEAE3"></polygon>
+<polygon points="880,820 1040,610 1040,820" fill="#CBEAE3"></polygon><polygon points="1040,610 1190,820 1040,820" fill="#A6D6CE"></polygon>
+<polygon points="1110,820 1290,590 1290,820" fill="#D3EEE8"></polygon><polygon points="1290,590 1470,820 1290,820" fill="#AEDBD3"></polygon>
+</g>
+<g style="transform-box: view-box; transform-origin: 720px 820px; transform: scale(calc(1 + 0.28 * var(--e, 0)))">
+<polygon points="330,820 560,430 560,820" fill="#62B5AE"></polygon><polygon points="560,430 800,820 560,820" fill="#9BD8CF"></polygon>
+<polygon points="690,820 900,480 900,820" fill="#A9DED6"></polygon><polygon points="900,480 1110,820 900,820" fill="#74C2BA"></polygon>
+</g>
+<g style="transform-box: view-box; transform-origin: 720px 820px; transform: scale(calc(1 + 0.6 * var(--e, 0)))">
+<polygon points="-260,820 220,470 220,820" fill="#25BE95"></polygon><polygon points="220,470 720,820 220,820" fill="#4BDB8C"></polygon>
+<polygon points="720,820 1240,440 1240,820" fill="#33CCAA"></polygon><polygon points="1240,440 1760,820 1240,820" fill="#1C9F90"></polygon>
+</g>
+</g></g></g>
+<rect y="1020" width="1440" height="480" fill="url(#melt)"></rect>
+</g>
+</svg>
+<div class="rail" style="position: relative; display: flex; flex-direction: column; align-items: center; padding-top: 168px; text-align: center">
+<div class="hero-name" style="transform: translateY(calc(var(--y, 0) * -0.25px)); opacity: max(0, calc(1 - var(--y, 0) / 480))">
+<h1 style="margin: 0; color: #2B1630; font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-variation-settings: 'opsz' 144; font-size: clamp(52px, 7.2cqi, 104px); line-height: 0.98; letter-spacing: -0.035em; max-width: 1000px">Ruth Dillon-Mansfield</h1>
+<p style="margin: 18px 0 0; font-family: 'Instrument Sans', sans-serif; font-weight: 500; color: #2B1630; font-size: 19px; letter-spacing: 0.005em">Growth partner to tech start-ups and scale-ups. Philosopher on the side.</p>
+</div>
+</div>
+</section>
+
+<section id="about" class="sec" style="padding: 112px 0 96px">
+<div class="rail grid">
+<div class="t-main" style="grid-column: 1 / span 7">
+<h2 style="margin: 0 0 24px; font-size: 46px; line-height: 1.08">I'm Ruth. I help tech start-ups and scale-ups grow.</h2>
+<p style="margin: 0 0 16px; font-size: 18px; line-height: 1.65">If you need a muck-in-and-do-it person, that's me. I've led growth from scratch right through to exit and IPO. I started out as an engineer and have worked in and around tech ever since, so I speak your company's language, and your customers', too.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.65">I also write about whatever I can't stop thinking about: consciousness, logic, the multiverse, what makes something art.</p>
+</div>
+<div class="wib d-only" style="grid-column: 9 / span 4; padding-top: 6px">
+<span class="tag" style="background: #E9EEEF; color: #4A585D"><span class="dot" style="background: #5E6E74"></span>Where I've been</span>
+<div class="wib-list" style="display: flex; flex-direction: column">
+<div style="border-top: 1.5px solid #dbe3df; padding: 16px 0"><div style="font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 20px; letter-spacing: -0.01em">Northcoders PLC</div><div style="font-size: 16px; line-height: 1.45; color: #3d474b; margin-top: 4px">Led growth over five years, from six people to a listed PLC.</div></div>
+<div style="border-top: 1.5px solid #dbe3df; padding: 16px 0"><div style="font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 20px; letter-spacing: -0.01em">Stepsize AI</div><div style="font-size: 16px; line-height: 1.45; color: #3d474b; margin-top: 4px">Took a new AI product to market, through to its exit to ClickUp.</div></div>
+<div style="border-top: 1.5px solid #dbe3df; border-bottom: 1.5px solid #dbe3df; padding: 16px 0"><div style="font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 20px; letter-spacing: -0.01em">Knoma</div><div style="font-size: 16px; line-height: 1.45; color: #3d474b; margin-top: 4px">Leading growth at a VC-backed ethical FinTech start-up.</div></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="sec" style="padding: 0 0 112px">
+<div class="rail">
+<span class="tag" style="background: #F8E6EF; color: #A8366A"><span class="dot" style="background: #A8366A"></span>What I do</span>
+<div class="grid" style="row-gap: 36px">
+<div class="wid" style="grid-column: span 4; border-top: 3px solid #BA2B4A; padding-top: 14px"><h3 style="margin: 0 0 6px; font-size: 21px">Growth marketing</h3><p style="margin: 0; font-size: 16px; line-height: 1.5; color: #3d474b">Strategy meets execution. I design focussed growth experiments and roll up my sleeves to bring them to life.</p></div>
+<div id="code" class="wid" style="grid-column: span 4; border-top: 3px solid #A8366A; padding-top: 14px"><h3 style="margin: 0 0 6px; font-size: 21px">AI native</h3><p style="margin: 0; font-size: 16px; line-height: 1.5; color: #3d474b">Years of building and maintaining websites taught me how they really work. Now I build with AI every day.</p></div>
+<div class="wid" style="grid-column: span 4; border-top: 3px solid #A8366A; padding-top: 14px"><h3 style="margin: 0 0 6px; font-size: 21px">SEO and GEO</h3><p style="margin: 0; font-size: 16px; line-height: 1.5; color: #3d474b">I craft content that gets found, in Google and in AI answers, and builds authority, demand and long-term growth.</p></div>
+<div class="wid" style="grid-column: span 4; border-top: 3px solid #5E6E74; padding-top: 14px"><h3 style="margin: 0 0 6px; font-size: 21px">Leadership</h3><p style="margin: 0; font-size: 16px; line-height: 1.5; color: #3d474b">CMI qualified. I grow and lead high-performing teams with humanity and compassion.</p></div>
+<div class="wid" style="grid-column: span 4; border-top: 3px solid #5E6E74; padding-top: 14px"><h3 style="margin: 0 0 6px; font-size: 21px">Performance marketing</h3><p style="margin: 0; font-size: 16px; line-height: 1.5; color: #3d474b">I blend data with creativity to spark long-lasting relationships that start with a click.</p></div>
+<div class="wid" style="grid-column: span 4; border-top: 3px solid #5E6E74; padding-top: 14px"><h3 style="margin: 0 0 6px; font-size: 21px">Design</h3><p style="margin: 0; font-size: 16px; line-height: 1.5; color: #3d474b">Not a pro, but a strong eye for design and practical skills make me a useful person to have around.</p></div>
+</div>
+<div class="m-only" style="padding-top: 48px">
+<span class="tag" style="background: #E9EEEF; color: #4A585D"><span class="dot" style="background: #5E6E74"></span>Where I've been</span>
+<div style="display: flex; flex-direction: column">
+<div style="border-top: 1.5px solid #dbe3df; padding: 16px 0"><div style="font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 20px; letter-spacing: -0.01em">Northcoders PLC</div><div style="font-size: 16px; line-height: 1.45; color: #3d474b; margin-top: 4px">Led growth over five years, from six people to a listed PLC.</div></div>
+<div style="border-top: 1.5px solid #dbe3df; padding: 16px 0"><div style="font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 20px; letter-spacing: -0.01em">Stepsize AI</div><div style="font-size: 16px; line-height: 1.45; color: #3d474b; margin-top: 4px">Took a new AI product to market, through to its exit to ClickUp.</div></div>
+<div style="border-top: 1.5px solid #dbe3df; border-bottom: 1.5px solid #dbe3df; padding: 16px 0"><div style="font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 20px; letter-spacing: -0.01em">Knoma</div><div style="font-size: 16px; line-height: 1.45; color: #3d474b; margin-top: 4px">Leading growth at a VC-backed ethical FinTech start-up.</div></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="writing" class="sec" style="background: #F3F7F0; padding: 104px 0">
+<div class="rail grid">
+<div class="t-read" style="grid-column: 1 / span 8">
+<div style="margin-bottom: 32px">
+<span class="tag" style="background: #FBEDE3; color: #A85A26"><span class="dot" style="background: #A85A26"></span>My little curiosity blog</span>
+<h2 style="margin: 0 0 14px; font-size: 46px; line-height: 1.08">My corner of curiosity</h2>
+<p style="margin: 0 0 26px; font-size: 18px; line-height: 1.65; color: #3d474b; max-width: 620px">I often find myself drawn to write about a rather mixed range of topics. This leads to a somewhat eclectic blog! Pick a rabbit hole.</p>
+<div role="group" aria-label="Pick a rabbit hole" style="display: flex; gap: 8px; flex-wrap: wrap; align-items: center">
+{chipNames.map((c, i) => <button type="button" class:list={['chip', { 'chip-on': i === 0 }]} data-pick={c} aria-pressed={i === 0 ? 'true' : 'false'}>{c}</button>)}
+<button type="button" data-surprise={JSON.stringify(allLinks)} class="chip" style="display: inline-flex; align-items: center; gap: 8px; border-style: dashed; color: #1E6B5C; border-color: #1E6B5C"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 3h5v5"></path><path d="M4 20 21 3"></path><path d="M21 16v5h-5"></path><path d="m15 15 6 6"></path><path d="M4 4l5 5"></path></svg>Surprise me</button>
+</div>
+</div>
+{groups.map((g, i) => (
+<div data-group={g.name} hidden={i !== 0} style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 44px 32px">
+{g.posts.map((p) => <PostCard post={p} sizes="(min-width: 1100px) 340px, (min-width: 768px) 45vw, 100vw" />)}
+</div>
+))}
+</div>
+<aside aria-labelledby="most-read" class="t-aside" style="grid-column: 10 / span 3; padding-top: 6px; display: flex; flex-direction: column; gap: 40px">
+<div class="d-only" data-wondering data-qs={JSON.stringify(qs)} style="position: relative; overflow: hidden; background: #1E6B5C; color: #fff; border-radius: 14px; padding: 26px 24px 22px">
+<span aria-hidden="true" style="position: absolute; right: -6px; top: -22px; font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 170px; line-height: 1; color: rgba(255,255,255,0.08)">?</span>
+<span class="tag" style="position: relative; background: rgba(255,255,255,0.14); color: #fff"><span class="dot" style="background: #FFD48A"></span>Currently wondering</span>
+<p aria-live="polite" data-q-text style="position: relative; margin: 0 0 20px; font-family: 'Fraunces', Georgia, serif; font-size: 26px; line-height: 1.22; font-weight: 500; letter-spacing: -0.015em">{qs[0].text}</p>
+<div style="position: relative; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between">
+<a href={qs[0].href} data-q-link="label" style="color: #fff; font-weight: 700">Read: {qs[0].label}</a>
+<button type="button" data-q-next style="font: 600 15px 'Instrument Sans', sans-serif; min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1.5px solid rgba(255,255,255,0.6); background: transparent; color: #fff; cursor: pointer">Another one</button>
+</div>
+</div>
+<div>
+<span class="tag" id="most-read" style="background: #E9EEEF; color: #4A585D"><span class="dot" style="background: #5E6E74"></span>Popular</span>
+<ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column">
+{popular.map((p, i) => <li style={`border-top: 1.5px solid #d3ddd8; padding: 14px 0${i === popular.length - 1 ? '; border-bottom: 1.5px solid #d3ddd8' : ''}`}><a href={`/posts/${p.data.slug}/`} style="font-weight: 600; font-size: 17px; line-height: 1.35; text-decoration: none">{p.data.title}</a></li>)}
+</ol>
+<a href="/posts/" style="display: inline-block; margin-top: 18px; font-weight: 700">All posts →</a>
+</div>
+</aside>
+</div>
+</section>
+
+<section class="sec" style="padding: 104px 0 112px">
+<div class="rail grid">
+<div class="t-main" style="grid-column: 1 / span 7">
+<span class="tag" style="background: #E2F2EC; color: #1E6B5C"><span class="dot" style="background: #1E6B5C"></span>Off duty</span>
+<h2 style="margin: 0 0 18px; font-size: 40px; line-height: 1.1">When I'm not working</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.65">I love climbing (all gradients welcome). I'm a regular at the Mancunian bouldering gyms, and can often be found hiking around the North Walian mountains where I grew up, or my second home, Dartmoor. Otherwise, you might find me reading non-fiction, playing the harp (well, mostly tuning it, really), making macramé for my tiny shop, The Knot Hive, or watching the F1. Now and then I still build things for fun, and some of my <a href="/code/">older code projects</a> are still up, if you're curious.</p>
+</div>
+</div>
+</section>
+
+
+
+</Base>
+<script>
+import '../scripts/wondering';
+// Parallax: the mountains move at different speeds as you scroll, which reads as zooming in.
+const hero = document.querySelector<HTMLElement>('[data-parallax]');
+if (hero && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  let raf = 0;
+  const update = () => {
+    raf = 0;
+    const y = Math.max(0, Math.min(window.scrollY, 1000));
+    hero.style.setProperty('--e', (y / 1000).toFixed(4));
+    hero.style.setProperty('--y', y.toFixed(1));
+  };
+  addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(update); }, { passive: true });
+  update();
+}
+// Rabbit-hole chips swap which group of posts shows. "Surprise me" opens a random post.
+const chips = document.querySelectorAll<HTMLButtonElement>('[data-pick]');
+const groups = document.querySelectorAll<HTMLElement>('[data-group]');
+chips.forEach((c) => c.addEventListener('click', () => {
+  chips.forEach((x) => { const on = x === c; x.classList.toggle('chip-on', on); x.setAttribute('aria-pressed', String(on)); });
+  groups.forEach((g) => { g.hidden = g.dataset.group !== c.dataset.pick; });
+}));
+document.querySelector<HTMLButtonElement>('[data-surprise]')?.addEventListener('click', (e) => {
+  const links: string[] = JSON.parse((e.currentTarget as HTMLElement).dataset.surprise || '[]');
+  if (links.length) location.href = links[Math.floor(Math.random() * links.length)];
+});
+</script>

@@ -1,6 +1,7 @@
 ---
 title: Lowbar.js
 description: A pure JavaScript helper library based on Underscore.js.
+kind: Tools
 date: '2017-04-02'
 tags:
 - JavaScript

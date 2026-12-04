@@ -1,0 +1,28 @@
+---
+interface Props { current: number; last: number; base: string; total: number }
+const { current, last, base, total } = Astro.props;
+const href = (n: number) => (n === 1 ? base : `${base}${n}/`);
+// 1 … around current … last
+const nums: (number | '…')[] = [];
+for (let n = 1; n <= last; n++) {
+  if (n === 1 || n === last || Math.abs(n - current) <= 1) nums.push(n);
+  else if (nums[nums.length - 1] !== '…') nums.push('…');
+}
+const dark = 'display: inline-flex; align-items: center; gap: 8px; text-decoration: none; background: #1d2326; color: #fff; border-color: #1d2326';
+const light = 'display: inline-flex; align-items: center; gap: 8px; text-decoration: none';
+const off = 'display: inline-flex; align-items: center; gap: 8px; opacity: 0.4; cursor: default';
+---
+{last > 1 && (
+<nav aria-label="Pagination" class="pager" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-top: 64px; padding-top: 28px; border-top: 1.5px solid #e1e8e5">
+{current > 1 ? <a href={href(current - 1)} rel="prev" class="chip" style={light}>← Newer</a> : <span class="chip" aria-disabled="true" style={off}>← Newer</span>}
+<div class="pager-nums" style="display: flex; gap: 4px; align-items: center">
+{nums.map((n) => n === '…'
+  ? <span class="num" aria-hidden="true" style="color: #8a969a">…</span>
+  : n === current
+    ? <span class="num" aria-current="page" style="background: #1d2326; color: #fff">{n}</span>
+    : <a class="num" href={href(n)} aria-label={`Page ${n}`}>{n}</a>)}
+</div>
+{current < last ? <a href={href(current + 1)} rel="next" class="chip" style={dark}>Older →</a> : <span class="chip" aria-disabled="true" style={off}>Older →</span>}
+</nav>
+<p style="text-align: center; color: #5E6E74; font-size: 14px; margin: 16px 0 0">Page {current} of {last} · {total} posts</p>
+)}

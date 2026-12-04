@@ -13,6 +13,7 @@ img,svg{max-width:100%}
 .page{width:100%;overflow-x:clip;position:relative;container-type:inline-size;container-name:page}
 .skip{position:absolute;left:12px;top:-60px;z-index:20;background:#1d2326;color:#fff;padding:10px 16px;border-radius:999px;font-weight:700}
 .skip:focus{top:12px;color:#fff}
+[hidden]{display:none!important}
 .vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
 body{margin:0;font-family:'Instrument Sans','Instrument Sans fallback',system-ui,sans-serif;color:#1d2326;background:#fff}

@@ -1,0 +1,94 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../../layouts/Base.astro';
+import RidgeHero from '../../components/RidgeHero.astro';
+import PostCard from '../../components/PostCard.astro';
+import Pager from '../../components/Pager.astro';
+import TopicChips from '../../components/TopicChips.astro';
+import { getPosts } from '../../lib/posts';
+import { SITE, TOPICS, WONDERING, type Topic } from '../../data/site';
+import { formatDate } from '../../lib/dates';
+import meta from '../../data/pages.yml';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  const [latest, ...rest] = posts;
+  const per = SITE.postsPerPage;
+  const last = Math.ceil(rest.length / per);
+  return Array.from({ length: last }, (_, i) => ({
+    params: { page: i === 0 ? undefined : String(i + 1) },
+    props: { latest, items: rest.slice(i * per, (i + 1) * per), current: i + 1, last, total: posts.length },
+  }));
+}
+const { latest, items, current, last, total } = Astro.props;
+const first = current === 1;
+const L = latest.data;
+const lt = TOPICS[L.topic as Topic];
+const qs = WONDERING.map((q) => ({ text: q.text, href: `/posts/${q.slug}/`, label: q.label }));
+const title = first ? meta.writing.title : `${meta.writing.title.split(' | ')[0]}, page ${current} | Ruth Dillon-Mansfield`;
+const colours = Object.fromEntries(Object.entries(TOPICS).map(([k, v]) => [k, [v.color, v.tint]]));
+---
+<Base title={title} description={meta.writing.description} path={first ? '/posts/' : `/posts/${current}/`} current="writing">
+<RidgeHero>
+<div style="max-width: 600px">
+<h1 style="margin: 0 0 14px; color: #2B1630; font-size: clamp(44px, 5.6cqi, 72px); line-height: 1; letter-spacing: -0.035em">My corner of curiosity</h1>
+<p style="margin: 0; color: #2B1630; font-size: 18px; line-height: 1.55; font-weight: 500">I often find myself drawn to write about a rather mixed range of topics. This leads to a somewhat eclectic blog! Pick a rabbit hole, or let me pick one for you.</p>
+</div>
+</RidgeHero>
+{first && (
+<section class="sec feat-sec" style="padding: 48px 0 40px" data-hide-on-search>
+<div class="rail" style="display: flex; flex-direction: column; gap: 24px">
+<a href={`/posts/${L.slug}/`} class="post feat" style={`display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 0; background: ${lt.tint}; border-radius: 22px; overflow: hidden; min-height: 420px`}>
+<div class="feat-img" style="grid-column: span 7; position: relative; min-height: 300px; overflow: hidden">
+{L.cover && <Image src={L.cover} alt="" widths={[640, 900, 1200]} sizes="(min-width: 1100px) 640px, 60vw" loading="eager" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block" />}
+</div>
+<div class="feat-txt" style="grid-column: span 5; display: flex; flex-direction: column; justify-content: center; gap: 16px; padding: 48px 48px 48px 44px">
+<div style="display: flex; gap: 8px; flex-wrap: wrap">
+<span class="tag" style="margin: 0; font-size: 13px; padding: 4px 12px 4px 9px; background: #1d2326; color: #fff"><span class="dot" style="background: #FFD48A"></span>Latest</span>
+<span class="tag" style={`margin: 0; font-size: 13px; padding: 4px 12px 4px 9px; background: #fff; color: ${lt.color}`}><span class="dot" style={`background: ${lt.color}`}></span>{L.topic}</span>
+</div>
+<h2 style="margin: 0; font-size: 40px; line-height: 1.06; letter-spacing: -0.03em; color: #2B1630">{L.title}</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #4a3a3f">{L.description}</p>
+<div style={`display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: 8px; padding-top: 18px; border-top: 1.5px solid ${lt.color}33`}>
+<span style="font-size: 15px; color: #6b5a5e">{formatDate(L.updated ?? L.date)}</span>
+<span style={`font-weight: 700; color: ${lt.color}`}>Read the post →</span>
+</div>
+</div>
+</a>
+<div data-wondering data-qs={JSON.stringify(qs)} style="position: relative; overflow: hidden; background: #1E6B5C; color: #fff; border-radius: 22px; padding: 28px 36px; display: flex; align-items: center; gap: 28px; flex-wrap: wrap">
+<span aria-hidden="true" style="position: absolute; right: 24px; top: -40px; font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 200px; line-height: 1; color: rgba(255,255,255,0.07)">?</span>
+<span class="tag" style="position: relative; margin: 0; background: rgba(255,255,255,0.14); color: #fff; flex: none"><span class="dot" style="background: #FFD48A"></span>Currently wondering</span>
+<p aria-live="polite" data-q-text style="position: relative; margin: 0; flex: 1 1 380px; font-family: 'Fraunces', Georgia, serif; font-size: 26px; line-height: 1.22; font-weight: 500; letter-spacing: -0.015em">{qs[0].text}</p>
+<div style="position: relative; flex: none; display: flex; gap: 8px; align-items: center">
+<a href={qs[0].href} data-q-link style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px; background: #fff; color: #1E6B5C; font-weight: 700; font-size: 15px; text-decoration: none">Read it</a>
+<button type="button" data-q-next aria-label="Show another question" title="Another question" style="width: 44px; height: 44px; border-radius: 50%; border: 1.5px solid rgba(255,255,255,0.6); background: transparent; color: #fff; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; padding: 0"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 4v5h-5"/></svg></button>
+</div>
+</div>
+</div>
+</section>
+)}
+<section class="sec" style={`padding: ${first ? 32 : 48}px 0 104px`}>
+<div class="rail">
+<div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between; padding: 18px 0; border-top: 1.5px solid #e1e8e5; border-bottom: 1.5px solid #e1e8e5; margin-bottom: 40px">
+<TopicChips current="All" />
+<label style="display: flex; align-items: center; gap: 10px; border: 1.5px solid #cfd8d4; border-radius: 999px; padding: 0 16px; min-height: 44px; min-width: 260px">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5E6E74" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+<span class="vh">Search posts</span>
+<input type="search" data-search placeholder={`Search ${total} posts`} autocomplete="off" style="border: 0; outline: none; font: 400 16px 'Instrument Sans', sans-serif; flex: 1; background: transparent; min-width: 0">
+</label>
+</div>
+<div data-results hidden data-colours={JSON.stringify(colours)} aria-live="polite"></div>
+<div data-list>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 48px 32px">
+{first && <PostCard post={latest} class="feat-m" />}
+{items.map((p, i) => <PostCard post={p} eager={!first && i < 3} />)}
+</div>
+<Pager current={current} last={last} base="/posts/" total={total} />
+</div>
+</div>
+</section>
+</Base>
+<script>
+import '../../scripts/wondering';
+import '../../scripts/search';
+</script>

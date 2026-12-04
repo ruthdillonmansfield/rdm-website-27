@@ -30,6 +30,7 @@ const projects = defineCollection({
   schema: ({ image }) => z.object({
     title: z.string(),
     description: z.string(),
+    kind: z.enum(['Games', 'Tools', 'Websites']),
     date: z.coerce.date(),
     tags: z.array(z.string()).default([]),
     cover: image().optional(),

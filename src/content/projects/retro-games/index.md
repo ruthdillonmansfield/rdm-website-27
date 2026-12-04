@@ -1,6 +1,7 @@
 ---
 title: Retro Games
 description: Retro interpretation of the classic games Noughts & Crosses, Hangman and Connect Four.
+kind: Games
 date: '2017-05-01'
 tags:
 - JavaScript

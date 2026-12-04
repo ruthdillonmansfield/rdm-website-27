@@ -1,0 +1,129 @@
+---
+import Base from '../layouts/Base.astro';
+import meta from '../data/pages.yml';
+---
+<Base title={meta.contact.title} description={meta.contact.description} current="contact" footer={false} headerDark>
+<section style="position: relative; min-height: 900px; background: #141B33; color: #fff; overflow: hidden">
+<svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block">
+<defs><linearGradient id="dsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141B33"/><stop offset="0.7" stop-color="#3B2F5E"/><stop offset="1" stop-color="#6A4378"/></linearGradient>
+<linearGradient id="dlake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1D3550"/><stop offset="1" stop-color="#0B1426"/></linearGradient><clipPath id="contactclip"><rect x="-5000" y="680" width="20000" height="5000"/></clipPath></defs>
+<rect width="1440" height="680" fill="url(#dsky)"/>
+<circle cx="1130" cy="200" r="30" fill="#F4EBD0"/><circle cx="1130" cy="200" r="70" fill="#F4EBD0" opacity="0.08"/>
+<circle cx="240" cy="90" r="1.6" fill="#fff"/><circle cx="520" cy="160" r="1.2" fill="#fff"/><circle cx="820" cy="70" r="1.5" fill="#fff"/><circle cx="1300" cy="300" r="1.2" fill="#fff"/><circle cx="120" cy="260" r="1.3" fill="#fff"/><circle cx="680" cy="250" r="1" fill="#fff"/><circle cx="980" cy="120" r="1.1" fill="#fff"/><circle cx="1380" cy="60" r="1.4" fill="#fff"/>
+<polygon points="380,680 600,420 600,680" fill="#2A4562"/><polygon points="600,420 820,680 600,680" fill="#3A5A78"/>
+<polygon points="760,680 960,470 960,680" fill="#2E4C68"/><polygon points="960,470 1160,680 960,680" fill="#41637F"/>
+<polygon points="-200,680 220,450 220,680" fill="#1A3448"/><polygon points="220,450 720,680 220,680" fill="#22405A"/>
+<polygon points="720,680 1250,430 1250,680" fill="#1E3A4C"/><polygon points="1250,430 1700,680 1250,680" fill="#163042"/>
+<rect y="680" width="1440" height="220" fill="url(#dlake)"/>
+<g opacity="0.3"><g class="rip2" style="transform-origin: 720px 680px"><g clip-path="url(#contactclip)"><g transform="translate(0,1360) scale(1,-1)">
+<circle cx="1130" cy="200" r="30" fill="#F4EBD0"/>
+<circle cx="1130" cy="200" r="70" fill="#F4EBD0" opacity="0.08"/>
+<polygon points="380,680 600,420 600,680" fill="#2A4562"/>
+<polygon points="600,420 820,680 600,680" fill="#3A5A78"/>
+<polygon points="760,680 960,470 960,680" fill="#2E4C68"/>
+<polygon points="960,470 1160,680 960,680" fill="#41637F"/>
+<polygon points="-200,680 220,450 220,680" fill="#1A3448"/>
+<polygon points="220,450 720,680 220,680" fill="#22405A"/>
+<polygon points="720,680 1250,430 1250,680" fill="#1E3A4C"/>
+<polygon points="1250,430 1700,680 1250,680" fill="#163042"/>
+</g></g></g></g>
+</svg>
+<div class="rail grid contact-main" style="position: relative; padding-top: 150px; padding-bottom: 260px; align-items: start">
+<div class="t-full" style="grid-column: 1 / span 5">
+<span class="tag" style="background: rgba(255,255,255,0.12); color: #fff"><span class="dot" style="background: #F4B6C2"></span>Contact</span>
+<h1 style="margin: 0 0 16px; font-size: clamp(48px, 6cqi, 80px); line-height: 1; letter-spacing: -0.035em">Say hello</h1>
+<p style="margin: 0 0 28px; font-size: 19px; line-height: 1.55; color: #E3E6F0">Whether it's about growth, or you think I've got the Ship of Theseus all wrong, I'd love to hear from you.</p>
+<div style="display: flex; flex-direction: column; gap: 14px; font-size: 17px">
+<a href="https://www.linkedin.com/in/ruthdillonmansfield/" style="color: #fff; font-weight: 600">Find me on LinkedIn</a>
+<span style="color: #C9D0E0">Ruth Dillon-Mansfield (née Ng) · she/her</span>
+<span style="color: #C9D0E0">Based near Manchester, UK</span>
+</div>
+</div>
+<form name="contact" method="POST" action="/contact/thanks/" data-netlify="true" netlify-honeypot="bot-field" novalidate class="t-form contact-form" style="grid-column: 7 / span 6; background: #fff; color: #1d2326; border-radius: 18px; padding: 32px; display: flex; flex-direction: column; gap: 20px; box-shadow: 0 30px 60px rgba(8,12,30,0.35)">
+<input type="hidden" name="form-name" value="contact">
+<input type="hidden" name="topic" value="Working together" data-topic-input>
+<p hidden><label>Leave this empty <input name="bot-field"></label></p>
+<div style="font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 26px">What's on your mind?</div>
+<div role="group" aria-label="Topic" style="display: flex; gap: 8px; flex-wrap: wrap">
+{['Working together', 'Something I wrote', 'Just saying hi'].map((t, i) => <button type="button" class:list={['chip', { 'chip-on': i === 0 }]} data-topic={t} aria-pressed={i === 0 ? 'true' : 'false'}>{t}</button>)}
+</div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px" class="two">
+<label class="field">Your name<input type="text" name="name" autocomplete="name" required aria-describedby="err-name"><span class="err-msg" id="err-name" hidden>I'll need your name.</span></label>
+<label class="field">Email<input type="email" name="email" autocomplete="email" required aria-describedby="err-email"><span class="err-msg" id="err-email" hidden></span></label>
+</div>
+<label class="field">Message<textarea name="message" rows="5" required aria-describedby="err-message"></textarea><span class="err-msg" id="err-message" hidden>Don't forget to say what's on your mind.</span></label>
+<div class="err-summary" role="alert" hidden data-summary></div>
+<button type="submit" class="btn" style="align-self: flex-start; border: 0; background: #1d2326; color: #fff; font: 700 16px 'Instrument Sans', sans-serif; cursor: pointer; gap: 10px"><span class="spin" hidden data-spin></span><span data-send-label>Send message</span></button>
+</form>
+<div class="form-sent t-form" hidden data-sent style="grid-column: 7 / span 6; color: #1d2326">
+<span class="tag" style="margin: 0; align-self: flex-start; background: #E2F2EC; color: #1E6B5C"><span class="dot" style="background: #1E6B5C"></span>Sent</span>
+<h2 style="margin: 0; font-size: 30px; line-height: 1.15" tabindex="-1">Thank you, that's sent</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3d474b">It's landed safely in my inbox. I'll reply as soon as I can.</p>
+<a href="/posts/" style="font-weight: 700">While you wait, fall down a rabbit hole →</a>
+</div>
+</div>
+<div class="rail" style="position: relative; padding-bottom: 28px; display: flex; flex-wrap: wrap; gap: 20px; font-size: 15px; color: #C9D0E0">
+<span>© {new Date().getFullYear()} Ruth Dillon-Mansfield</span><a href="/privacy/" style="color: #fff">Privacy</a><a href="/terms/" style="color: #fff">Terms</a><button type="button" data-cookie-settings style="font: inherit; color: #fff; background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer">Cookie settings</button>
+</div>
+</section>
+
+</Base>
+<script>
+const form = document.querySelector<HTMLFormElement>('.contact-form');
+if (form) {
+  const topicInput = form.querySelector<HTMLInputElement>('[data-topic-input]')!;
+  const chips = form.querySelectorAll<HTMLButtonElement>('[data-topic]');
+  chips.forEach((c) => c.addEventListener('click', () => {
+    chips.forEach((x) => { const on = x === c; x.classList.toggle('chip-on', on); x.setAttribute('aria-pressed', String(on)); });
+    topicInput.value = c.dataset.topic!;
+  }));
+  const fields = { name: form.elements.namedItem('name') as HTMLInputElement, email: form.elements.namedItem('email') as HTMLInputElement, message: form.elements.namedItem('message') as HTMLTextAreaElement };
+  const check = (k: keyof typeof fields): string => {
+    const v = fields[k].value.trim();
+    if (k === 'name') return v ? '' : "I'll need your name.";
+    if (k === 'email') return !v ? "I'll need an email to reply to you." : /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) ? '' : "That email doesn't look quite right. Mind checking it?";
+    return v ? '' : "Don't forget to say what's on your mind.";
+  };
+  const show = (k: keyof typeof fields, msg: string) => {
+    const el = fields[k]; const err = document.getElementById(`err-${k}`)!;
+    el.setAttribute('aria-invalid', msg ? 'true' : 'false');
+    err.textContent = msg; err.hidden = !msg;
+  };
+  (Object.keys(fields) as (keyof typeof fields)[]).forEach((k) => {
+    fields[k].addEventListener('blur', () => { if (fields[k].value) show(k, check(k)); });
+    fields[k].addEventListener('input', () => { if (fields[k].getAttribute('aria-invalid') === 'true') show(k, check(k)); });
+  });
+  const summary = form.querySelector<HTMLElement>('[data-summary]')!;
+  const words = ['', 'One thing', 'Two things', 'Three things'];
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const errs = (Object.keys(fields) as (keyof typeof fields)[]).map((k) => { const m = check(k); show(k, m); return m; }).filter(Boolean);
+    if (errs.length) {
+      summary.innerHTML = errs.length === 1 ? `Nearly there. ${errs[0]}` : `Nearly there. ${words[errs.length]} to fix:<ul style="margin: 6px 0 0; padding-left: 20px">${errs.map((m) => `<li>${m}</li>`).join('')}</ul>`;
+      summary.hidden = false;
+      (form.querySelector('[aria-invalid="true"]') as HTMLElement)?.focus();
+      return;
+    }
+    summary.hidden = true;
+    const btn = form.querySelector<HTMLButtonElement>('button[type=submit]')!;
+    btn.disabled = true;
+    form.querySelector<HTMLElement>('[data-spin]')!.hidden = false;
+    form.querySelector('[data-send-label]')!.textContent = 'Sending…';
+    try {
+      const body = new URLSearchParams(new FormData(form) as any).toString();
+      const res = await fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body });
+      if (!res.ok) throw new Error(String(res.status));
+      form.hidden = true;
+      const sent = document.querySelector<HTMLElement>('[data-sent]')!;
+      sent.hidden = false;
+      sent.querySelector<HTMLElement>('h2')?.focus();
+    } catch {
+      summary.innerHTML = "Sorry, that didn't send. Please try again, or message me on <a href=\"https://www.linkedin.com/in/ruthdillonmansfield/\">LinkedIn</a>.";
+      summary.hidden = false;
+      btn.disabled = false;
+      form.querySelector<HTMLElement>('[data-spin]')!.hidden = true;
+      form.querySelector('[data-send-label]')!.textContent = 'Send message';
+    }
+  });
+}
+</script>

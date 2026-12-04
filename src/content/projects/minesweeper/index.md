@@ -1,6 +1,7 @@
 ---
 title: Minesweeper
 description: A modernised version of the classic game of Minesweeper.
+kind: Games
 date: '2018-07-01'
 tags:
 - JavaScript

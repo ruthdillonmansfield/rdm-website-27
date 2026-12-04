@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+<defs>
+<linearGradient id="hsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2546A"/><stop offset="0.62" stop-color="#FF8E72"/><stop offset="1" stop-color="#FFD48A"/></linearGradient>
+<radialGradient id="hglow"><stop offset="0" stop-color="#FFF6C8" stop-opacity="0.95"/><stop offset="1" stop-color="#FFE3A0" stop-opacity="0"/></radialGradient>
+<linearGradient id="hlake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A9D8F"/><stop offset="1" stop-color="#155B55"/></linearGradient>
+<clipPath id="habove"><rect width="1200" height="500"/></clipPath>
+<clipPath id="hbelow"><rect y="500" width="1200" height="130"/></clipPath>
+</defs>
+<g clip-path="url(#habove)">
+<rect width="1200" height="500" fill="url(#hsky)"/>
+<circle cx="600" cy="470" r="220" fill="url(#hglow)"/><circle cx="600" cy="470" r="52" fill="#FFF6C8"/>
+<polygon points="40,500 200,400 200,500" fill="#AEDBD3"/><polygon points="200,400 360,500 200,500" fill="#D3EEE8"/>
+<polygon points="840,500 1000,395 1000,500" fill="#D3EEE8"/><polygon points="1000,395 1160,500 1000,500" fill="#AEDBD3"/>
+<polygon points="300,500 450,410 450,500" fill="#62B5AE"/><polygon points="450,410 600,500 450,500" fill="#9BD8CF"/>
+<polygon points="600,500 760,420 760,500" fill="#A9DED6"/><polygon points="760,420 920,500 760,500" fill="#74C2BA"/>
+<polygon points="-300,500 120,350 120,500" fill="#25BE95"/><polygon points="120,350 560,500 120,500" fill="#4BDB8C"/>
+<polygon points="640,500 1080,340 1080,500" fill="#33CCAA"/><polygon points="1080,340 1500,500 1080,500" fill="#1C9F90"/>
+</g>
+<g clip-path="url(#hbelow)">
+<rect y="500" width="1200" height="130" fill="url(#hlake)"/>
+<g opacity="0.4" transform="translate(0,1000) scale(1,-1)">
+<circle cx="600" cy="470" r="220" fill="url(#hglow)"/>
+<circle cx="600" cy="470" r="52" fill="#FFF6C8"/>
+<polygon points="40,500 200,400 200,500" fill="#AEDBD3"/>
+<polygon points="200,400 360,500 200,500" fill="#D3EEE8"/>
+<polygon points="840,500 1000,395 1000,500" fill="#D3EEE8"/>
+<polygon points="1000,395 1160,500 1000,500" fill="#AEDBD3"/>
+<polygon points="300,500 450,410 450,500" fill="#62B5AE"/>
+<polygon points="450,410 600,500 450,500" fill="#9BD8CF"/>
+<polygon points="600,500 760,420 760,500" fill="#A9DED6"/>
+<polygon points="760,420 920,500 760,500" fill="#74C2BA"/>
+<polygon points="-300,500 120,350 120,500" fill="#25BE95"/>
+<polygon points="120,350 560,500 120,500" fill="#4BDB8C"/>
+<polygon points="640,500 1080,340 1080,500" fill="#33CCAA"/>
+<polygon points="1080,340 1500,500 1080,500" fill="#1C9F90"/>
+</g>
+</g>
+</svg>

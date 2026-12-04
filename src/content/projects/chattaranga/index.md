@@ -1,6 +1,7 @@
 ---
 title: Chattaranga
 description: Chat Roulette meets Duolingo! A three-week team project.
+kind: Websites
 date: '2017-05-01'
 tags:
 - JavaScript
@@ -16,7 +17,6 @@ tags:
 - Heroku
 cover: ./chattaranga.jpg
 coverAlt: Chattaranga screenshot
-url: http://chattaranga.herokuapp.com
 ---
 
 Chat Roulette meets Duolingo!

@@ -1,6 +1,7 @@
 ---
 title: Battleships
 description: One of my favourite childhood games, brought to life. Can you beat the computer?
+kind: Games
 date: '2022-11-09'
 tags:
 - JavaScript

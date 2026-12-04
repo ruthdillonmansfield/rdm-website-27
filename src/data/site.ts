@@ -23,6 +23,17 @@ export const TOPICS = {
   General: { slug: 'general', color: '#5E6E74', tint: '#F0F3F2' },
 } as const;
 export type Topic = keyof typeof TOPICS;
+
+// The line under each category page title. {n} becomes the number of posts.
+export const TOPIC_INTROS: Record<string, string> = {
+  Philosophy: '{n} posts on metaphysics, mind, logic and the odd paradox. The rabbit hole I fall down most often.',
+  Science: '{n} posts on the universe, the very small and the very big, and everything in between that I find hard to stop reading about.',
+  Business: '{n} posts on growth, start-ups, SEO and the metrics that actually matter.',
+  Tech: '{n} posts on code, the web and building things, mostly from my engineering days.',
+  Equality: '{n} posts on inclusion, representation and doing better by each other.',
+  Careers: '{n} posts on managing, being managed and finding your way in tech.',
+  General: '{n} posts that refused to fit anywhere else.',
+};
 export const TOPIC_NAMES = Object.keys(TOPICS) as Topic[];
 
 // "Currently wondering" questions. Each points at a post by its slug.

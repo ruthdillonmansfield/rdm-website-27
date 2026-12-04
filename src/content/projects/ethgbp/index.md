@@ -1,6 +1,7 @@
 ---
 title: ETH / GBP
 description: This Twitter bot Tweets the price of Ethereum in GBP every three hours.
+kind: Tools
 date: '2017-05-01'
 tags:
 - JavaScript

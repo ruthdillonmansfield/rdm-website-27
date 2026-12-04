@@ -1,6 +1,7 @@
 ---
 title: Artifex Website
 description: A commercial, full-stack website for Welsh art imaging and printing business Artifex.
+kind: Websites
 date: '2019-11-13'
 tags:
 - JavaScript

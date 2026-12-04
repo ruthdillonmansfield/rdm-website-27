@@ -9,8 +9,9 @@ tags:
 - Marketing
 - Metrics
 date: '2024-06-08'
-cover: ./gold-graph.png
-coverAlt: ''
+cover: ./calculator.jpg
+coverCredit: 'Photo: Behnam Norouzi on Unsplash'
+coverAlt: 'A calculator on a yellow background'
 rabbitHole:
   similar: what-growth-marketing-is-not
   vaguelySimilar: the-optimal-stopping-problem

@@ -9,9 +9,9 @@ tags:
 - Ontology
 - Metaphysics
 date: '2024-10-01'
-cover: ./index2.webp
-coverAlt: ''
-coverCredit: Mark Garlick/Science Photo Library/Getty Images
+cover: ./numerals.jpg
+coverAlt: 'Wooden tiles printed with the numerals 0 to 9'
+coverCredit: 'Photo: Annie Spratt on Unsplash'
 rabbitHole:
   similar: do-numbers-exist
   vaguelySimilar: four-ways-to-be-a-nominalist-about-universals

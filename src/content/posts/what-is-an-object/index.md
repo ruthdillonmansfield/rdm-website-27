@@ -9,8 +9,9 @@ tags:
 - Metaphysics
 date: '2018-01-23'
 updated: '2023-05-07'
-cover: ./dramatic-bubbles.png
-coverAlt: ''
+cover: ./brick-tower.jpg
+coverCredit: 'Photo: Abolfazl Ranjbar on Unsplash'
+coverAlt: 'A small tower of stacked toy bricks'
 rabbitHole:
   similar: the-special-composition-question
   vaguelySimilar: the-ship-of-theseus

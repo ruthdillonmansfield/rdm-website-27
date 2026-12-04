@@ -10,8 +10,9 @@ tags:
 - Gender
 - Human Rights
 date: '2022-04-01'
-cover: ./heaven-broken.webp
-coverAlt: ''
+cover: ./good-vibes-only.jpg
+coverCredit: 'Photo: Victor on Unsplash'
+coverAlt: 'A neon sign reading good vibes only'
 rabbitHole:
   similar: seven-ways-that-you-are-biased
   vaguelySimilar: six-things-i-wish-i-knew-as-a-new-manager

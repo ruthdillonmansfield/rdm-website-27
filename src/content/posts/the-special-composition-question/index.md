@@ -131,9 +131,9 @@ Historically, this view has been defended by philosophers such as [David Lewis](
 By endorsing a limitless proliferation of composite objects, of course, we commit ourselves to a parade of bizarre composite objects. There's an object composed of the Moon and a sixpence [(an example I borrow from James van Cleve)](https://philpapers.org/rec/VANTMA). There's an object composed of your left slipper, the Eiffel Tower, and a solitary grain of sand on Mars.
 
 :::figure
-![The Moon at the Sixpence](./coin.png)
+![The Moon beside a 1962 sixpence](./moon-and-sixpence.jpg)
 
-A composite object?
+A composite object? :credit[Moon: NASA/LRO. Sixpence: public domain]
 :::
 
 But if _everything and anything_ forms a composite object, it begins to feel that the term 'composite object' loses its discerning power. In other words, it no longer distinguishes between meaningful aggregations and arbitrary groups of matter.

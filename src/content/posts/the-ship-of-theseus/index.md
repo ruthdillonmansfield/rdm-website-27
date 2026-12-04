@@ -147,9 +147,9 @@ But there are problems with structuralism. Let's look at two big ones. We'll sta
 When does a heap of sand cease to be a _heap_, if we remove grains one by one?
 
 :::figure
-![Heap of sand](./heap.png)
+![A heap of sand](./heap-of-sand.jpg)
 
-The Sorites Paradox
+The Sorites Paradox :credit[Photo: Erwan Hesry on Unsplash]
 :::
 
 This is the [_Sorites Paradox_](https://plato.stanford.edu/entries/sorites-paradox/), or the "paradox of the heap". The paradox exposes the vagueness of our language and concepts when dealing with identity.
@@ -163,9 +163,9 @@ Lumpl is a lump of clay, while Goliath is a statue made from that same lump of c
 Are they the same object or two distinct objects?
 
 :::figure
-![Lumpl and Goliath](./lumpl.png)
+![Hands shaping a lump of clay](./lump-of-clay.jpg)
 
-When is the lump of clay no longer a lump of clay?
+When is the lump of clay no longer a lump of clay? :credit[Photo: Alex Jones on Unsplash]
 :::
 
 If they are identical, then any property that Lumpl has, Goliath must also have, and vice versa. But there seem to be differences between the two, such as Goliath having aesthetic properties that Lumpl lacks.

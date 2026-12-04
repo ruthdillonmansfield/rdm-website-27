@@ -39,6 +39,34 @@ export const TOPIC_NAMES = Object.keys(TOPICS) as Topic[];
 // The categories offered as chips on the home page, the writing page and category pages.
 export const LISTED_TOPICS = TOPIC_NAMES.filter((t) => (TOPICS[t] as { listed?: boolean }).listed !== false);
 
+// "Surprise me" picks one of these at random. Post slugs; the build fails if one doesn't exist.
+export const SURPRISE = [
+  'why-you-should-read-black-and-british-by-david-olusoga',
+  'the-ship-of-theseus',
+  'how-to-argue-numbers-dont-exist',
+  'the-special-composition-question',
+  'meaning-and-truthmakers-in-existence-monism',
+  'what-is-consciousness',
+  'what-is-art',
+  'what-is-paraconsistent-logic',
+  'virtues-and-vices-of-ockhams-razor-philosophy',
+  'is-photography-really-art-scruton',
+  'do-objects-exist-independently-of-spacetime-supersubstantivalism',
+  'what-is-the-buddhist-concept-of-emptiness',
+  'quine-on-de-re-modality',
+  'do-numbers-exist',
+  'what-is-an-object',
+  'celebrating-david-lewis-modal-realism',
+  'anything-follows-from-a-contradiction',
+  'welcome-to-the-multiverse',
+  'book-review-immune-philipp-dettmer',
+  'what-will-happen-when-betelgeuse-goes-supernova',
+  'what-is-antimatter',
+  'integrated-information-theory',
+  'how-long-will-life-be-possible-for',
+  'the-optimal-stopping-problem',
+];
+
 // "Currently wondering" questions. Each points at a post by its slug.
 export const WONDERING = [
   { text: 'Is a ship with every plank replaced still the same ship?', slug: 'the-ship-of-theseus', label: 'The Ship of Theseus' },

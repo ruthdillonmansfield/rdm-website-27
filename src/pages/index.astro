@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import PostCard from '../components/PostCard.astro';
 import { getPosts } from '../lib/posts';
-import { SITE, WONDERING, POPULAR, TOPICS, LISTED_TOPICS, type Topic } from '../data/site';
+import { SITE, WONDERING, POPULAR, SURPRISE, TOPICS, LISTED_TOPICS, type Topic } from '../data/site';
 import meta from '../data/pages.yml';
 
 const posts = await getPosts();
@@ -14,7 +14,9 @@ const groups = chipNames.map((name) => {
   const more = name !== 'All' && all.length > 4;
   return { name, posts: all.slice(0, 4), more, count: all.length, href: more ? `/categories/${TOPICS[name as Topic].slug}/` : '/posts/' };
 });
-const allLinks = posts.map((p) => `/posts/${p.data.slug}/`);
+const missing = SURPRISE.filter((s) => !posts.some((p) => p.data.slug === s));
+if (missing.length) throw new Error(`SURPRISE in src/data/site.ts lists posts that don't exist: ${missing.join(', ')}`);
+const surpriseLinks = SURPRISE.map((s) => `/posts/${s}/`);
 const qs = WONDERING.map((q) => ({ text: q.text, href: `/posts/${q.slug}/`, label: q.label }));
 const bySlug = new Map(posts.map((p) => [p.data.slug, p]));
 const popular = POPULAR.map((s) => bySlug.get(s)).filter((p): p is NonNullable<typeof p> => Boolean(p));
@@ -143,7 +145,7 @@ const jsonLd = [
 <p style="margin: 0 0 26px; font-size: 18px; line-height: 1.65; color: #3d474b; max-width: 620px">I often find myself drawn to write about a rather mixed range of topics. This leads to a somewhat eclectic blog! Pick a rabbit hole.</p>
 <div role="group" aria-label="Pick a rabbit hole" style="display: flex; gap: 8px; flex-wrap: wrap; align-items: center">
 {chipNames.map((c, i) => <button type="button" class:list={['chip', { 'chip-on': i === 0 }]} data-pick={c} aria-pressed={i === 0 ? 'true' : 'false'}>{c}</button>)}
-<button type="button" data-surprise={JSON.stringify(allLinks)} class="chip" style="display: inline-flex; align-items: center; gap: 8px; border-style: dashed; color: #1E6B5C; border-color: #1E6B5C"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 3h5v5"></path><path d="M4 20 21 3"></path><path d="M21 16v5h-5"></path><path d="m15 15 6 6"></path><path d="M4 4l5 5"></path></svg>Surprise me</button>
+<button type="button" data-surprise={JSON.stringify(surpriseLinks)} class="chip" style="display: inline-flex; align-items: center; gap: 8px; border-style: dashed; color: #1E6B5C; border-color: #1E6B5C"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 3h5v5"></path><path d="M4 20 21 3"></path><path d="M21 16v5h-5"></path><path d="m15 15 6 6"></path><path d="M4 4l5 5"></path></svg>Surprise me</button>
 </div>
 </div>
 {groups.map((g, i) => (

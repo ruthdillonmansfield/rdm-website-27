@@ -4,10 +4,12 @@ import type { CollectionEntry } from 'astro:content';
 import Tag from './Tag.astro';
 import { TOPICS, type Topic } from '../data/site';
 import { formatDate } from '../lib/dates';
+import { cardDate } from '../lib/posts';
 interface Props { post: CollectionEntry<'posts'>; showTitle?: boolean; eager?: boolean; class?: string; sizes?: string }
 const { post, showTitle = true, eager = false, class: cls, sizes = '(min-width: 1100px) 340px, (min-width: 768px) 45vw, 100vw' } = Astro.props;
 const d = post.data;
 const t = TOPICS[d.topic as Topic];
+const cd = cardDate(post);
 ---
 <a href={`/posts/${d.slug}/`} class:list={['post', cls]} data-topic={d.topic}>
 {d.cover
@@ -16,5 +18,5 @@ const t = TOPICS[d.topic as Topic];
 <Tag topic={d.topic} small />
 {showTitle && <h3 style="margin: 0; font-size: 23px; line-height: 1.22">{d.title}</h3>}
 <p style="margin: 0; font-size: 16px; line-height: 1.5; color: #3d474b">{d.description}</p>
-<span style="font-size: 14px; color: #5E6E74">{formatDate(d.date)}</span>
+<span style="font-size: 14px; color: #5E6E74">{cd.updated ? `Updated ${formatDate(cd.date)}` : formatDate(cd.date)}</span>
 </a>

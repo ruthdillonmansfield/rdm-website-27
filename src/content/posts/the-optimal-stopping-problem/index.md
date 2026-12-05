@@ -11,6 +11,7 @@ tags:
 - Maths
 date: '2018-03-17'
 updated: '2023-09-09'
+listDate: '2023-09-09'
 cover: ./stop.webp
 coverAlt: ''
 coverCredit: Jackwin Safety

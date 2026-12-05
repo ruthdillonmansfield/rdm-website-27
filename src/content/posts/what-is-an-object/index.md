@@ -9,6 +9,7 @@ tags:
 - Metaphysics
 date: '2018-01-23'
 updated: '2023-05-07'
+listDate: '2023-05-07'
 cover: ./brick-tower.jpg
 coverCredit: 'Photo: Abolfazl Ranjbar on Unsplash'
 coverAlt: 'A small tower of stacked toy bricks'

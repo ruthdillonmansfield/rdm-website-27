@@ -8,8 +8,10 @@ description: One or two sentences for the cards, the standfirst under the title,
 topic: Philosophy               # Philosophy, Science, Business, Tech, Equality, Careers or General
 tags: [Metaphysics, Identity]
 date: 2026-12-04                # first published
-# updated: 2026-12-20           # add when you revise it. Posts are always listed and dated by their first-published date;
-#                                 the byline adds "Updated <date>" and search engines get the new date.
+# updated: 2026-12-20           # the latest real revision: the byline says "Updated 20 Dec 2026" and Google gets it as the modified date.
+#                                 On its own it does NOT move the post in lists (fix a typo without bumping it).
+# listDate: 2026-12-20          # your call: where the post sits in lists. Set it to bring a revised post back to the top;
+#                                 its card then says "Updated <date>". Leave it out to list by first-published date.
 cover: ./cover.jpg
 coverAlt: Describe the cover image for people who can't see it
 # coverCredit: Credit: Photographer name

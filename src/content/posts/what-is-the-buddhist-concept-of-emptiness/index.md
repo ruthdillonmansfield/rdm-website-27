@@ -13,6 +13,7 @@ tags:
 - Ontology
 date: '2019-02-09'
 updated: '2025-03-10'
+listDate: '2025-03-10'
 cover: ./buddhas.jpg
 coverAlt: ''
 rabbitHole:

@@ -9,6 +9,7 @@ tags:
 - Logic
 date: '2017-09-16'
 updated: '2025-06-15'
+listDate: '2025-06-15'
 cover: ./wallace-gromit.png
 coverAlt: ''
 coverCredit: 'Wallace & Gromit: A Grand Day Out (1989) Directed by Nick Park. Aardman Animations.'

@@ -2,10 +2,17 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import { SURPRISE } from '../data/site';
 type Post = CollectionEntry<'posts'>;
 
-// Published posts, newest first by first-published date. `updated` never changes the order or the date shown on cards.
+// Where a post sits in lists: its listDate if you've set one, otherwise when it was first published.
+// `updated` (the byline and Google's modified date) never moves a post on its own.
+export const listedOn = (p: Post): Date => p.data.listDate ?? p.data.date;
+// Whether a card should say "Updated …": only when you've moved the post up with listDate.
+export const cardDate = (p: Post): { date: Date; updated: boolean } =>
+  p.data.listDate ? { date: p.data.updated ?? p.data.listDate, updated: true } : { date: p.data.date, updated: false };
+
+// Published posts, newest first by listedOn.
 export async function getPosts(): Promise<Post[]> {
   const all = await getCollection('posts', ({ data }) => !data.draft);
-  return all.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+  return all.sort((a, b) => listedOn(b).valueOf() - listedOn(a).valueOf());
 }
 
 // Posts that share the most tags, then the same topic, then the newest. Only posts with something in common.
@@ -18,7 +25,7 @@ export function related(post: Post, all: Post[], n = 2): Post[] {
       score: p.data.tags.filter((t) => tags.has(t)).length * 2 + (p.data.topic === post.data.topic ? 3 : 0),
     }))
     .filter((x) => x.score > 0)
-    .sort((a, b) => b.score - a.score || b.p.data.date.valueOf() - a.p.data.date.valueOf())
+    .sort((a, b) => b.score - a.score || listedOn(b.p).valueOf() - listedOn(a.p).valueOf())
     .slice(0, n)
     .map((x) => x.p);
 }
@@ -29,8 +36,8 @@ export function related(post: Post, all: Post[], n = 2): Post[] {
 // different = from another category. Philosophy and Science readers get a good post from outside those two
 // (where most favourites live); everyone else gets one of the Surprise me favourites.
 const FAVE_HEAVY = ['Philosophy', 'Science'];
-// Only suggest posts from 2020 onwards, unless they're one of the Surprise me favourites.
-export const suggestable = (p: Post) => p.data.date.getFullYear() >= 2020 || SURPRISE.includes(p.data.slug);
+// Only suggest posts listed from 2020 onwards (a listDate counts), unless they're one of the Surprise me favourites.
+export const suggestable = (p: Post) => listedOn(p).getFullYear() >= 2020 || SURPRISE.includes(p.data.slug);
 
 export function rabbitHole(post: Post, everything: Post[]): { label: string; post: Post }[] {
   const all = everything.filter((p) => p.id === post.id || suggestable(p));

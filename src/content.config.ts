@@ -16,7 +16,11 @@ const posts = defineCollection({
     topic: z.enum(TOPIC_NAMES as [string, ...string[]]),
     tags: z.array(z.string()).default([]),
     date: z.coerce.date(),
+    // The latest real revision: shown in the byline as "Updated …" and given to Google as the modified date.
     updated: z.coerce.date().optional(),
+    // Your call on where the post sits in lists: set it to bring a post back to the top as if it were new.
+    // Leave it out and the post is listed by its first-published date.
+    listDate: z.coerce.date().optional(),
     cover: image().optional(),
     coverAlt: z.string().default(''),
     coverCredit: z.string().optional(),

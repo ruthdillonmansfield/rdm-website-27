@@ -5,7 +5,7 @@ import RidgeHero from '../../components/RidgeHero.astro';
 import PostCard from '../../components/PostCard.astro';
 import Pager from '../../components/Pager.astro';
 import TopicChips from '../../components/TopicChips.astro';
-import { getPosts } from '../../lib/posts';
+import { getPosts, cardDate } from '../../lib/posts';
 import { SITE, TOPICS, WONDERING, type Topic } from '../../data/site';
 import { formatDate } from '../../lib/dates';
 import meta from '../../data/pages.yml';
@@ -50,7 +50,7 @@ const colours = Object.fromEntries(Object.entries(TOPICS).map(([k, v]) => [k, [v
 <h2 style="margin: 0; font-size: 40px; line-height: 1.06; letter-spacing: -0.03em; color: #2B1630">{L.title}</h2>
 <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #4a3a3f">{L.description}</p>
 <div style={`display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: 8px; padding-top: 18px; border-top: 1.5px solid ${lt.color}33`}>
-<span style="font-size: 15px; color: #6b5a5e">{formatDate(L.date)}</span>
+<span style="font-size: 15px; color: #6b5a5e">{cardDate(latest).updated ? `Updated ${formatDate(cardDate(latest).date)}` : formatDate(cardDate(latest).date)}</span>
 <span style={`font-weight: 700; color: ${lt.color}`}>Read the post →</span>
 </div>
 </div>

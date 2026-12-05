@@ -4,7 +4,7 @@
 # Pages that moved
 /blog                                                                  /posts/                                                      301!
 /portfolio                                                             /code/                                                       301!
-/portfolio/*                                                           /code/                                                       301!
+/portfolio/*                                                           /code/:splat                                                 301!
 /manifest.webmanifest                                                  /site.webmanifest                                            301!
 
 # Old short links from the first version of the site

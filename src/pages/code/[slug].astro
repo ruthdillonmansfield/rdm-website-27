@@ -1,0 +1,93 @@
+---
+// One page per project in src/content/projects. The cards on /code/ link here.
+import { getCollection, render } from 'astro:content';
+import { Image } from 'astro:assets';
+import Base from '../../layouts/Base.astro';
+import RidgeHero from '../../components/RidgeHero.astro';
+import { SITE } from '../../data/site';
+import '../../styles/prose.css';
+
+export async function getStaticPaths() {
+  const projects = (await getCollection('projects')).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+  return projects.map((project, i) => ({
+    params: { slug: project.id },
+    props: { project, next: projects[(i + 1) % projects.length] },
+  }));
+}
+const { project, next } = Astro.props;
+const d = project.data;
+const { Content } = await render(project);
+const path = `/code/${project.id}/`;
+const year = d.date.getUTCFullYear();
+const visitLabel = d.kind === 'Games' ? 'Play it' : d.kind === 'Websites' ? 'Visit the site' : 'Try it';
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'CreativeWork',
+    name: d.title,
+    description: d.description,
+    dateCreated: d.date.toISOString().slice(0, 10),
+    keywords: d.tags.join(', '),
+    ...(d.url ? { url: d.url } : {}),
+    author: { '@type': 'Person', name: SITE.name, url: `${SITE.url}/about/` },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE.url}/` },
+      { '@type': 'ListItem', position: 2, name: "Things I've built", item: `${SITE.url}/code/` },
+      { '@type': 'ListItem', position: 3, name: d.title },
+    ],
+  },
+];
+---
+<Base title={`${d.title} | Things I've Built | Ruth Dillon-Mansfield`} description={d.description} path={path} jsonLd={jsonLd} current="code">
+<RidgeHero sky="day">
+<div style="max-width: 680px; display: flex; flex-direction: column; align-items: flex-start; gap: 22px">
+<nav aria-label="Breadcrumb" style="display: flex; gap: 8px; flex-wrap: wrap">
+<a href="/code/" class="tag" style="margin: 0; text-decoration: none; background: rgba(255,255,255,0.55); color: #2B1630"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>Things I've built</a>
+<span class="tag" style="margin: 0; background: rgba(255,255,255,0.55); color: #2B1630"><span class="dot" style="background: #1E6B5C"></span>{d.kind} · {year}</span>
+</nav>
+<h1 style="margin: 0; color: #2B1630; font-size: clamp(44px, 5.6cqi, 72px); line-height: 1; letter-spacing: -0.035em">{d.title}</h1>
+<p style="margin: 0; color: #2B1630; font-size: 19px; line-height: 1.5; font-weight: 500">{d.description}</p>
+{(d.url || d.repo) && (
+<div style="display: flex; gap: 12px; flex-wrap: wrap">
+{d.url && <a href={d.url} target="_blank" rel="noopener" class="btn" style="background: #1d2326; color: #fff">{visitLabel}</a>}
+{d.repo && <a href={d.repo} target="_blank" rel="noopener" class="btn" style="background: rgba(255,255,255,0.7); color: #1d2326">View the code</a>}
+</div>
+)}
+</div>
+</RidgeHero>
+
+<article>
+{d.cover && (
+<div class="rail" style="margin-top: 8px">
+<div style="border-radius: 12px; overflow: hidden; border: 1.5px solid #e1e8e5; background: #F3F7F0">
+<div aria-hidden="true" style="display: flex; gap: 6px; padding: 10px 12px; background: #fff; border-bottom: 1.5px solid #e1e8e5"><span style="width: 9px; height: 9px; border-radius: 50%; background: #F2546A"></span><span style="width: 9px; height: 9px; border-radius: 50%; background: #FFD48A"></span><span style="width: 9px; height: 9px; border-radius: 50%; background: #33CCAA"></span></div>
+<Image src={d.cover} alt={d.coverAlt} widths={[640, 960, 1280, 1680]} sizes="(min-width: 1120px) 1056px, 100vw" loading="eager" style="width: 100%; height: auto; display: block" />
+</div>
+</div>
+)}
+<div class="rail grid" style="margin-top: 48px">
+<div class="t-read post-body" style="grid-column: 1 / span 8">
+<Content />
+</div>
+<aside class="post-aside" style="grid-column: 10 / span 3">
+{d.tags.length > 0 && (
+<div style="position: sticky; top: 32px; display: flex; flex-direction: column; gap: 14px">
+<span class="tag" style="margin: 0; background: #E3F3EE; color: #1E6B5C"><span class="dot" style="background: #1E6B5C"></span>Built with</span>
+<div style="display: flex; gap: 8px; flex-wrap: wrap">{d.tags.map((tag) => <span style="font-size: 13px; font-weight: 600; color: #4A585D; border: 1.5px solid #d3ddd8; border-radius: 999px; padding: 3px 10px">{tag}</span>)}</div>
+</div>
+)}
+</aside>
+</div>
+
+<div class="rail" style="margin-top: 72px; margin-bottom: 112px">
+<a href={`/code/${next.id}/`} style="display: flex; justify-content: space-between; align-items: center; gap: 20px; text-decoration: none; color: #1d2326; border-top: 1.5px solid #e1e8e5; border-bottom: 1.5px solid #e1e8e5; padding: 28px 0">
+<span><span style="display: block; font-size: 15px; color: #5E6E74; margin-bottom: 4px">Next project</span><span style="font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 26px">{next.data.title}</span></span>
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+</a>
+</div>
+</article>
+</Base>

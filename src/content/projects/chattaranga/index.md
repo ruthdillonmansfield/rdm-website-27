@@ -28,5 +28,3 @@ We created Chattaranga because we believe current apps don't place enough emphas
 I was behind the setup of the database and API, much of the front end work on Electron including our React, and was solely responsible for Redux.
 
 As of 2018, a couple of features aren't working as our free trials of some APIs have expired, but still largely in working order!
-
-Published May 2017

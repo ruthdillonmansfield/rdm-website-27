@@ -13,8 +13,6 @@ coverAlt: Odds Calculators screenshot
 url: https://matched-betting-calculators.vercel.app/?utm_source=rdm&utm_medium=affiliate&utm_campaign=rdm
 ---
 
-## Odds Calculators
-
 I found a lot of the calculators available a bit janky, and wanted to create a couple of new ones I hadn't found elsewhere.
 
 Available calculators include:
@@ -31,5 +29,3 @@ Available calculators include:
 - **Partial Lay Calculator** – Work out how much more to lay when liquidity is limited.
 
 - **Enhanced Odds Calculator** – Calculate the original odds.
-
-Published March 2025

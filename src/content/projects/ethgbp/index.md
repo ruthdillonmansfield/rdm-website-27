@@ -18,5 +18,3 @@ I searched for an account that would keep me up to date with the price of Ethere
 Interested? Learn about Ethereum [here](https://blockgeeks.com/guides/ethereum/)
 
 Visit the Ethereum site [here](https://www.ethereum.org)
-
-Published June 2017

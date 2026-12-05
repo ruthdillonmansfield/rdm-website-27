@@ -15,5 +15,3 @@ url: https://retro-games-a1e08.firebaseapp.com
 ---
 
 Retro interpretation of the classic games Noughts & Crosses, Hangman and Connect Four. Built for the web as an SPA with React. Something to entertain on a rainy day!
-
-Published April 2017

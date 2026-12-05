@@ -22,10 +22,8 @@ const projects = (await getCollection('projects')).sort((a, b) => b.data.date.va
 </div>
 <div class="projects" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(440px, 100%), 1fr)); gap: 56px 40px">
 {projects.map((p) => {
-  const href = p.data.url ?? p.data.repo;
-  const Tag = href ? 'a' : 'div';
   return (
-<Tag href={href} target={href ? '_blank' : undefined} rel={href ? 'noopener' : undefined} class="proj" data-k={p.data.kind} style="text-decoration: none; color: #1d2326; display: flex; flex-direction: column; gap: 14px">
+<a href={`/code/${p.id}/`} class="proj" data-k={p.data.kind} style="text-decoration: none; color: #1d2326; display: flex; flex-direction: column; gap: 14px">
 <div style="border-radius: 12px; overflow: hidden; border: 1.5px solid #e1e8e5; background: #F3F7F0">
 <div aria-hidden="true" style="display: flex; gap: 6px; padding: 10px 12px; background: #fff; border-bottom: 1.5px solid #e1e8e5"><span style="width: 9px; height: 9px; border-radius: 50%; background: #F2546A"></span><span style="width: 9px; height: 9px; border-radius: 50%; background: #FFD48A"></span><span style="width: 9px; height: 9px; border-radius: 50%; background: #33CCAA"></span></div>
 {p.data.cover
@@ -37,7 +35,7 @@ const projects = (await getCollection('projects')).sort((a, b) => b.data.date.va
 <span style="font-size: 15px; color: #5E6E74; flex: none">{p.data.kind} · {p.data.date.getUTCFullYear()}</span>
 </div>
 <p style="margin: 0; font-size: 17px; line-height: 1.55; color: #3d474b">{p.data.description}</p>
-</Tag>
+</a>
   );
 })}
 </div>

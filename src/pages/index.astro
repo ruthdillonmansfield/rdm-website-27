@@ -45,12 +45,14 @@ const jsonLd = [
 <radialGradient id="glow"><stop offset="0" stop-color="#FFF6C8" stop-opacity="0.95"></stop><stop offset="1" stop-color="#FFE3A0" stop-opacity="0"></stop></radialGradient>
 <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A9D8F"></stop><stop offset="1" stop-color="#1B6E66"></stop></linearGradient>
 <linearGradient id="melt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"></stop><stop offset="0.2" stop-color="#fff" stop-opacity="0.12"></stop><stop offset="0.42" stop-color="#fff" stop-opacity="0.4"></stop><stop offset="0.6" stop-color="#fff" stop-opacity="0.7"></stop><stop offset="0.76" stop-color="#fff" stop-opacity="0.92"></stop><stop offset="0.88" stop-color="#fff"></stop><stop offset="1" stop-color="#fff"></stop></linearGradient>
+<linearGradient id="day" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8FD3E0"></stop><stop offset="0.55" stop-color="#FFD9A8"></stop><stop offset="1" stop-color="#FFF4D6"></stop></linearGradient>
+<linearGradient id="daylake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5CC4B6"></stop><stop offset="1" stop-color="#2B8A80"></stop></linearGradient>
 <clipPath id="above"><rect width="1440" height="820"></rect></clipPath>
 <clipPath id="below"><rect y="820" width="1440" height="680"></rect></clipPath>
 </defs>
 <g clip-path="url(#above)">
-<rect width="1440" height="820" fill="url(#sky)"></rect>
-<g style="transform-box: view-box; transform-origin: 720px 820px; transform: scale(calc(1 + 0.04 * var(--e, 0)))"><circle cx="720" cy="610" r="320" fill="url(#glow)"></circle><circle cx="720" cy="610" r="66" fill="#FFF6C8"></circle></g>
+<rect width="1440" height="820" fill="url(#sky)"></rect><rect width="1440" height="820" fill="url(#day)" style="opacity: calc(var(--r, 0) * 0.85)"></rect>
+<g style="transform-box: view-box; transform-origin: 720px 820px; transform: scale(calc(1 + 0.04 * var(--e, 0)))"><g class="sun" style="transform: translateY(calc(var(--r, 0) * -190px))"><circle cx="720" cy="610" r="320" style="transform-box: fill-box; transform-origin: center; transform: scale(calc(1 + 0.35 * var(--r, 0)))" fill="url(#glow)"></circle><circle cx="720" cy="610" r="66" fill="#FFF6C8"></circle></g></g>
 <g style="transform-box: view-box; transform-origin: 720px 820px; transform: scale(calc(1 + 0.12 * var(--e, 0)))">
 <polygon points="40,820 220,620 220,820" fill="#AEDBD3"></polygon><polygon points="220,620 400,820 220,820" fill="#D3EEE8"></polygon>
 <polygon points="300,820 470,600 470,820" fill="#A6D6CE"></polygon><polygon points="470,600 640,820 470,820" fill="#CBEAE3"></polygon>
@@ -67,9 +69,9 @@ const jsonLd = [
 </g>
 </g>
 <g clip-path="url(#below)">
-<rect y="820" width="1440" height="680" fill="url(#lake)"></rect>
+<rect y="820" width="1440" height="680" fill="url(#lake)"></rect><rect y="820" width="1440" height="680" fill="url(#daylake)" style="opacity: calc(var(--r, 0) * 0.6)"></rect>
 <g opacity="0.4"><g class="rip"><g transform="translate(0,1640) scale(1,-1)">
-<g style="transform-box: view-box; transform-origin: 720px 820px; transform: scale(calc(1 + 0.04 * var(--e, 0)))"><circle cx="720" cy="610" r="320" fill="url(#glow)"></circle><circle cx="720" cy="610" r="66" fill="#FFF6C8"></circle></g>
+<g style="transform-box: view-box; transform-origin: 720px 820px; transform: scale(calc(1 + 0.04 * var(--e, 0)))"><g class="sun" style="transform: translateY(calc(var(--r, 0) * -190px))"><circle cx="720" cy="610" r="320" style="transform-box: fill-box; transform-origin: center; transform: scale(calc(1 + 0.35 * var(--r, 0)))" fill="url(#glow)"></circle><circle cx="720" cy="610" r="66" fill="#FFF6C8"></circle></g></g>
 <g style="transform-box: view-box; transform-origin: 720px 820px; transform: scale(calc(1 + 0.12 * var(--e, 0)))">
 <polygon points="40,820 220,620 220,820" fill="#AEDBD3"></polygon><polygon points="220,620 400,820 220,820" fill="#D3EEE8"></polygon>
 <polygon points="300,820 470,600 470,820" fill="#A6D6CE"></polygon><polygon points="470,600 640,820 470,820" fill="#CBEAE3"></polygon>
@@ -201,12 +203,16 @@ import '../scripts/wondering';
 // Parallax: the mountains move at different speeds as you scroll, which reads as zooming in.
 const hero = document.querySelector<HTMLElement>('[data-parallax]');
 if (hero && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const desktop = matchMedia('(min-width: 1024px)');
+  desktop.addEventListener('change', () => update());
   let raf = 0;
   const update = () => {
     raf = 0;
     const y = Math.max(0, Math.min(window.scrollY, 1000));
     hero.style.setProperty('--e', (y / 1000).toFixed(4));
     hero.style.setProperty('--y', y.toFixed(1));
+    // Desktop only: the sun rises and the sky brightens as you scroll through the hero.
+    hero.style.setProperty('--r', desktop.matches ? Math.min(1, y / 480).toFixed(4) : '0');
   };
   addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(update); }, { passive: true });
   update();

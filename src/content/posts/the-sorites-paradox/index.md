@@ -79,7 +79,7 @@ Swap "heap" for almost any everyday word and the paradox comes along for the rid
 
 It gets more serious, too. The law has to draw lines all the time – adulthood at 18, the speed limit at 70 – and those lines are, in a sense, arbitrary. Nobody thinks you mature overnight on your eighteenth birthday. We just need a line _somewhere_.
 
-And it gets more metaphysical. If you read my post on [the Ship of Theseus](/posts/the-ship-of-theseus/), you'll recognise the shape: swap out one plank and it's obviously the same ship; swap out all of them and it's... well, that was the whole problem. The same goes for [the Special Composition Question](/posts/the-special-composition-question/) – when does a bunch of particles add up to an _object_? Vagueness gets everywhere.
+And it gets more metaphysical. [The Ship of Theseus](/posts/the-ship-of-theseus/) (which I get into in another post) has the same shape: swap out one plank and it's obviously the same ship; swap out all of them and it's... well, that was the whole problem. The same goes for [the Special Composition Question](/posts/the-special-composition-question/) – when does a bunch of particles add up to an _object_? Vagueness gets everywhere.
 
 So the stakes are higher than they look. If the Sorites works, it threatens the idea that most of our words mean anything definite at all. Naturally, then, we'll want a way out...
 
@@ -121,7 +121,7 @@ The tolerance premise comes out false, because every sharpening has _some_ cut-o
 **Degree theories:** truth comes in degrees between 0 and 1. "10,000 grains is a heap" might be true to degree 0.97. Each step of the argument loses a tiny bit of truth, and over a million steps, it all drains away.
 :::
 
-This is the fuzzy-logic route, and it captures something real: being a heap really does feel like a matter of degree.
+This is the fuzzy-logic route, and it captures this idea that being a heap really does feel like a matter of degree.
 
 The issue is that it just moves the problem. Where does "true to degree 0.5" start? We've swapped one sharp line for an infinite number of sharp lines. Critics call this the problem of artificial precision, and it's a close cousin of **higher-order vagueness**, and it haunts nearly every answer here.
 
@@ -141,7 +141,7 @@ I find this one clever. But it explains why we _believe_ the premise more than i
 **Dialetheism (or subvaluationism):** in borderline cases, "this is a heap" is _both_ true and false. The pile in the middle really is a heap and really isn't.
 :::
 
-If you've read my post on [paraconsistent logic](/posts/what-is-paraconsistent-logic/), you'll know this isn't as mad as it sounds – with the right logic, a contradiction doesn't make everything follow. Dominic Hyde and Graham Priest have both defended versions of it.
+This isn't as mad as it sounds – with the right logic, a contradiction doesn't make everything follow. (I get into this stuff in my post on [paraconsistent logic](/posts/what-is-paraconsistent-logic/).) Dominic Hyde and Graham Priest have both defended versions of it.
 
 I admire the nerve. But I'd want a very good reason to accept true contradictions, and a pile of sand doesn't feel like one. (This is a bit hand-wavey, but if I get into this, we'll be here all day. Maybe another time.)
 

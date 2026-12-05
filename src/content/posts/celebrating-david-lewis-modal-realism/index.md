@@ -54,5 +54,3 @@ And who can possibly not admire a man with a beard like that?!
 
 — — —
 
-Enjoy this? [Follow me on Twitter here](https://twitter.com/ruthymng) to keep up with all my latest posts!
-

@@ -106,5 +106,5 @@ Finally, they must be shared effectively! This is often the part that gets forgo
 
 Defining a vision and a mission is just the beginning. The next thing many executives consider is their businesses' values, target markets or brand identity - but it can and should all be underpinned by your vision and mission.
 
-I'd love to hear your ideas on this too, so let me know what you think [on Twitter](https://twitter.com/RuthYMNg)!
+I'd love to hear your ideas on this too, so [let me know what you think](/contact/)!
 

@@ -145,7 +145,7 @@ So there you go. A whistle-stop tour of when something is an object.
 
 Philosophy is something that is done, rather than read. I’m sure, as you’ve been reading, you’ve had a thought or two on some of the debates I’ve presented. Maybe you disagree with some aspects of the argument. Maybe you think there’s a reason to think an idea is implausible. Or maybe you think that the terms of the debate need a more careful definition. That’s great! You’re already doing philosophy.
 
-I have provided links to some further reading above if you’d like to learn more. What do you think objects are? What do you think constitute objects? [Let me know what you think Twitter!](https://twitter.com/ruthdillonmans)
+I have provided links to some further reading above if you’d like to learn more. What do you think objects are? What do you think constitute objects? [Let me know what you think!](/contact/)
 
 Undergraduate of Philosophy? [I wrote a dissertation in 2014 on Existence Monism](https://res.cloudinary.com/ruth-ng/image/upload/v1541937660/ruth-ng-dissertation-problems-with-priority-and-the-benefits-of-existence-monism.pdf) which is partly motivated by the difficulties surrounding defining objects.
 

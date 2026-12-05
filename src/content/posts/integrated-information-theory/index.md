@@ -62,7 +62,5 @@ And so it is with consciousness. When we go into a deep sleep, we're still made 
 
 5. **Occam rescues us from complicated ontologies.** For the philosophy nerds - those of us who favour a nice parsimonious ontology will be particularly interested in how this account also allows us to explain why we (as conscious beings) have no particular ontological privilege, which is particularly good news for the Existence Monist or the Mereological Nihilist. I use IIT to circumvent possible objections to my thesis in my undergraduate dissertation, <a href="https://res.cloudinary.com/ruth-ng/image/upload/v1541937660/ruth-ng-dissertation-problems-with-priority-and-the-benefits-of-existence-monism.pdf" target="_blank">Problems with Priority and the Benefits of Existence Monism</a>.
 
-I'm really interested in learning about alternative materialist definitions of consciousness, so please do get in touch if you've heard about a theory you find convincing!
-
-Why not let me know your thoughts <a href='https://twitter.com/ruthymng'>on Twitter</a>?
+I'm really interested in learning about alternative materialist definitions of consciousness, so please do [get in touch](/contact/) if you've heard about a theory you find convincing!
 

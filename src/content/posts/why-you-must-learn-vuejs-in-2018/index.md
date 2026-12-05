@@ -113,5 +113,3 @@ Luckily, it is super simple to get started with Vue, so you can see for yourself
 
 Happy Coding!
 
-Enjoy this? Please give me a clap to show your support and [follow me on Twitter](https://twitter.com/ruthymng) at @RuthYMNg to keep up with all my latest content!
-

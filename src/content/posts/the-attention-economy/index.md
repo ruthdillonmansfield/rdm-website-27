@@ -101,5 +101,5 @@ Is your product or solution still conforming to its original purpose? Is it stil
 
 If you're a marketer, it's very probable indeed that you are also a consumer. We know what it feels like to be a consumer, and it is prudent to remain aware of the attention economy and resist the temptation to allow it to damage us. When we step into our marketing shoes, we need to remember that the people receiving our message our just like us - lives which, as Burkeman said, are the sum of what fills their attentional bandwidth.
 
-What else can we do to capture attention in the attention economy ethically? [Let me know on Twitter!](https://twitter.com/ruthymng)
+What else can we do to capture attention in the attention economy ethically? [Let me know!](/contact/)
 

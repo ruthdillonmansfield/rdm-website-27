@@ -101,7 +101,7 @@ It's more important than ever that when we're writing algorithms, teaching a mac
 
 ## Tech For Good
 
-There's always going to be more that we can do to build tech for good. We only looked at four examples here, and I think we've only scraped the surface, so I'd love to hear your ideas. Say hello [@RuthYMNg](https://twitter.com/ruthymng)!
+There's always going to be more that we can do to build tech for good. We only looked at four examples here, and I think we've only scraped the surface, so I'd love to hear your ideas. [Say hello](/contact/)!
 
 I'm excited about this, so check back here for some more blogs on these topics soon!
 

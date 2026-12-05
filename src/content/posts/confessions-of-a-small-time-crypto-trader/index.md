@@ -101,5 +101,5 @@ Don't get caught in hype. The people who got rich in crypto are, often, very luc
 
 None of this is financial advice. I'm an amateur, sharing my experiences. Your capital is at risk and you might get back less – even signficantly less – than you put in.
 
-What lessons have you learned trading crypto? Do you have another viewpoint? [Let me know at @RuthYMNg on Twitter!](https://twitter.com/ruthymng)
+What lessons have you learned trading crypto? Do you have another viewpoint? [Let me know!](/contact/)
 

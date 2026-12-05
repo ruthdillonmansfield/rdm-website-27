@@ -66,5 +66,5 @@ All white and white-passing people should learn black history. In fact, black hi
 
 David Olusoga is the perfect guide through this forgotten history that needs now more than ever to be remembered again.
 
-I would love to hear and share your recommendations. If you have a book, podcast, documentary or something else to suggest, [pop me a message on Twitter](https://twitter.com/RuthYMNg/).
+I would love to hear and share your recommendations. If you have a book, podcast, documentary or something else to suggest, [pop me a message](/contact/).
 

@@ -185,7 +185,5 @@ I’ll do another blog post on Rest Parameters — watch this space!
 
 Is your goal to become a pro developer? Become a Software Developer in as few as 12 weeks at [Northcoders, the Coding Bootcamp for the North!](https://northcoders.com)
 
-Get all my latest content on Twitter at @RuthYMNg!
-
 Keep coding! 🚀
 

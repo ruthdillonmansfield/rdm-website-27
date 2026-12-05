@@ -95,5 +95,5 @@ There were a few pages I had to read twice and occasionally more as it does get 
 
 <img src="https://res.cloudinary.com/ruth-ng/image/upload/f_auto,q_auto,w_1400/v1560680518/20190616_111220-02.jpg" alt="What We Cannot Know" loading="lazy" decoding="async">
 
-I would love to hear your recommendations! What should I read next? [Let me know on Twitter!](https://twitter.com/RuthYMNg)
+I would love to hear your recommendations! What should I read next? [Let me know!](/contact/)
 

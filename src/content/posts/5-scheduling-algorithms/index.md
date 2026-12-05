@@ -142,5 +142,5 @@ That said, there are always going to be times and situations for which the rules
 
 Personally, I take a combination of these approaches above and use a bit of common sense to decide what's best for any given set of tasks. For example, at the highest level, I schedule my family life first and then assess what time remains. I use an Urgency/Importance grid at the highest level of my working life, and use a Kanban board for my development work and for tracking my team's design and videography tasks. When I'm not feeling at my best and am getting tired (or feel I might become tired), I bring in ideas from E.N.D.
 
-What are your favourite ways of deciding how to organise your time? [Let me know on Twitter @RuthYMNg !](https://twitter.com/ruthymng)!
+What are your favourite ways of deciding how to organise your time? [Let me know!](/contact/)
 

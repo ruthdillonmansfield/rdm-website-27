@@ -138,5 +138,3 @@ Hans Rosling’s TED Talks: After he sadly passed away in 2017, TED published a 
 
 Factfulness: If you feel so inclined and have around £10-£12 to spare, do read their wonderful book. It was worth every penny I paid.
 
-[Follow me on Twitter here](https://twitter.com/ruthymng) to keep up with all my latest content!
-

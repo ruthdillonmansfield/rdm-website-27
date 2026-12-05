@@ -55,7 +55,7 @@ Whilst that's probably true, that is no excuse for not considering what kinds of
 
 Last year, a video of a black man trying to get soap out of a soap dispenser went viral.
 
-<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">If you have ever had a problem grasping the importance of diversity in tech and its impact on society, watch this video <a href="https://t.co/ZJ1Je1C4NW">pic.twitter.com/ZJ1Je1C4NW</a></p>&mdash; Chukwuemeka Afigbo (@nke_ise) <a href="https://twitter.com/nke_ise/status/897756900753891328?ref_src=twsrc%5Etfw">August 16, 2017</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">If you have ever had a problem grasping the importance of diversity in tech and its impact on society, watch this video <a href="https://t.co/ZJ1Je1C4NW">pic.twitter.com/ZJ1Je1C4NW</a></p>– Chukwuemeka Afigbo (@nke_ise) <a href="https://twitter.com/nke_ise/status/897756900753891328?ref_src=twsrc%5Etfw">August 16, 2017</a></blockquote>
 
 Afigbo's caption says it all.
 

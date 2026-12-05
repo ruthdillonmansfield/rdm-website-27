@@ -51,6 +51,3 @@ There is a whole world of fascinating thinking associated with Lewis’ Modal Re
 It really is brilliant stuff. David Lewis’ work has inspired an abundance of fascinating research and debate which must surely have inspired hundreds, if not thousands, of philosophers — including me.
 
 And who can possibly not admire a man with a beard like that?!
-
-— — —
-

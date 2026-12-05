@@ -6,6 +6,8 @@
 /portfolio                                                             /code/                                                       301!
 /portfolio/lowbar/*                                                    /code/                                                       301!
 /code/lowbar/*                                                         /code/                                                       301!
+/portfolio/ethgbp/*                                                    /code/                                                       301!
+/code/ethgbp/*                                                         /code/                                                       301!
 /portfolio/*                                                           /code/:splat                                                 301!
 /manifest.webmanifest                                                  /site.webmanifest                                            301!
 

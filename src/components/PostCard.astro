@@ -16,5 +16,5 @@ const t = TOPICS[d.topic as Topic];
 <Tag topic={d.topic} small />
 {showTitle && <h3 style="margin: 0; font-size: 23px; line-height: 1.22">{d.title}</h3>}
 <p style="margin: 0; font-size: 16px; line-height: 1.5; color: #3d474b">{d.description}</p>
-<span style="font-size: 14px; color: #5E6E74">{formatDate(d.updated ?? d.date)}</span>
+<span style="font-size: 14px; color: #5E6E74">{formatDate(d.date)}</span>
 </a>

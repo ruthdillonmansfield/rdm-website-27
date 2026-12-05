@@ -2,7 +2,7 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import { SURPRISE } from '../data/site';
 type Post = CollectionEntry<'posts'>;
 
-// Published posts, newest first (by original publish date).
+// Published posts, newest first by first-published date. `updated` never changes the order or the date shown on cards.
 export async function getPosts(): Promise<Post[]> {
   const all = await getCollection('posts', ({ data }) => !data.draft);
   return all.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());

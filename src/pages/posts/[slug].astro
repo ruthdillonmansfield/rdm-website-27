@@ -21,7 +21,6 @@ const { Content, headings } = await render(post);
 const toc = headings.filter((h) => h.depth === 2);
 const t = TOPICS[d.topic as Topic];
 const more = rabbitHole(post, all);
-const shown = d.updated ?? d.date;
 const path = `/posts/${d.slug}/`;
 const coverUrl = d.cover ? (await getImage({ src: d.cover, width: 1200, format: 'jpg' })).src : undefined;
 const jsonLd = [
@@ -73,7 +72,7 @@ const jsonLd = [
 <a href={`/categories/${t.slug}/`} class="tag" style="margin: 0; text-decoration: none; background: rgba(255,255,255,0.55); color: #2B1630"><span class="dot" style={`background: ${t.color}`}></span>{d.topic}</a>
 </nav>
 <h1 style="margin: 0; color: #2B1630; font-size: clamp(40px, 5cqi, 60px); line-height: 1.04; letter-spacing: -0.035em">{d.title}</h1>
-<div style="display: flex; align-items: center; gap: 12px; font-size: 15px; font-weight: 500; color: #2B1630"><span><strong>Ruth Dillon-Mansfield</strong> · <time datetime={isoDate(shown)}>{formatDate(shown)}</time>{d.updated && <span style="opacity: 0.8"> · Originally published <time datetime={isoDate(d.date)}>{formatDate(d.date)}</time></span>}</span></div>
+<div style="display: flex; align-items: center; gap: 12px; font-size: 15px; font-weight: 500; color: #2B1630"><span><strong>Ruth Dillon-Mansfield</strong> · <time datetime={isoDate(d.date)}>{formatDate(d.date)}</time>{d.updated && <span style="opacity: 0.8"> · Updated <time datetime={isoDate(d.updated)}>{formatDate(d.updated)}</time></span>}</span></div>
 </div>
 </RidgeHero>
 <article>

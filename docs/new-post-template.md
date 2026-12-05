@@ -8,7 +8,8 @@ description: One or two sentences for the cards, the standfirst under the title,
 topic: Philosophy               # Philosophy, Science, Business, Tech, Equality, Careers or General
 tags: [Metaphysics, Identity]
 date: 2026-12-04                # first published
-# updated: 2026-12-20           # add when you revise it; the byline then shows "Originally published"
+# updated: 2026-12-20           # add when you revise it. Posts are always listed and dated by their first-published date;
+#                                 the byline adds "Updated <date>" and search engines get the new date.
 cover: ./cover.jpg
 coverAlt: Describe the cover image for people who can't see it
 # coverCredit: Credit: Photographer name

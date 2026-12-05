@@ -156,7 +156,7 @@ if (lb && links.length) {
     if (animate && lb.open) { img.classList.add('swap'); setTimeout(() => { set(); img.onload = () => img.classList.remove('swap'); if (img.complete) img.classList.remove('swap'); }, 150); } else set();
     [links[i - 1], links[i + 1]].forEach((x) => { if (x) { const p = new Image(); p.src = x.href; } });
   };
-  const open = (n: number) => { show(n, false); lb.showModal(); document.documentElement.style.overflow = 'hidden'; requestAnimationFrame(() => requestAnimationFrame(() => lb.classList.add('in'))); };
+  const open = (n: number) => { show(n, false); lb.showModal(); document.documentElement.style.overflow = 'hidden'; void lb.offsetWidth; lb.classList.add('in'); };
   const shut = () => { lb.classList.remove('in'); document.documentElement.style.overflow = ''; setTimeout(() => { if (lb.open) lb.close(); opener?.focus({ preventScroll: true }); }, 220); };
   links.forEach((l, n) => l.addEventListener('click', (e) => { e.preventDefault(); opener = l; open(n); }));
   lb.addEventListener('cancel', (e) => { e.preventDefault(); shut(); });

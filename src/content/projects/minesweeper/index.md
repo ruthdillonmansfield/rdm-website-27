@@ -13,6 +13,17 @@ cover: ./game.png
 coverAlt: Minesweeper screenshot
 url: https://minesweeper-rdm.vercel.app/
 repo: https://github.com/ruthdillonmansfield/minesweeper
+screenshots:
+  - src: ./ms-setup.webp
+    alt: 'The home screen, with grid size and difficulty settings'
+  - src: ./ms-play.webp
+    alt: 'A game in progress'
+  - src: ./ms-win.webp
+    alt: 'A won game'
+  - src: ./ms-lose.webp
+    alt: 'A lost game, with the mines revealed'
+  - src: ./ms-mob.webp
+    alt: 'Minesweeper on a phone'
 ---
 
 I loved this game as a kid!

@@ -11,6 +11,19 @@ tags:
 cover: ./lay.png
 coverAlt: Odds Calculators screenshot
 url: https://matched-betting-calculators.vercel.app/?utm_source=rdm&utm_medium=affiliate&utm_campaign=rdm
+screenshots:
+  - src: ./rfb.webp
+    alt: 'The risk-free bet calculator'
+  - src: ./ap.webp
+    alt: 'The advantage play calculator'
+  - src: ./boost.webp
+    alt: 'The decimal odds boost calculator'
+  - src: ./conv.webp
+    alt: 'The odds converter'
+  - src: ./pl.webp
+    alt: 'The partial lay calculator'
+  - src: ./mob.webp
+    alt: 'The lay stake calculator on a phone'
 ---
 
 I found a lot of the calculators available a bit janky, and wanted to create a couple of new ones I hadn't found elsewhere.

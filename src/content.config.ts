@@ -39,6 +39,8 @@ const projects = defineCollection({
     coverAlt: z.string().default(''),
     url: z.string().url().optional(),
     repo: z.string().url().optional(),
+    // Extra screenshots shown in a gallery on the project's page.
+    screenshots: z.array(z.object({ src: image(), alt: z.string() })).default([]),
   }),
 });
 

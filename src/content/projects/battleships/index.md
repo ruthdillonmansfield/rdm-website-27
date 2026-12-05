@@ -14,6 +14,11 @@ cover: ./game.png
 coverAlt: Battleships screenshot
 url: https://battleships-rdm.netlify.app
 repo: https://github.com/ruthdillonmansfield/battleships2
+screenshots:
+  - src: ./battleships-setup.webp
+    alt: 'Setting up a game: choosing the ocean size and which ships to play with'
+  - src: ./battleships-gamesmall.webp
+    alt: 'A game in progress on a smaller board'
 ---
 
 I really wanted to bring one of my favourite childhood games to life on the screen after building Minesweeper. It was a big challenge considering how to generate a grid and automatically place the boats onto the grid, and then write a script to allow the human to play the computer. It was even more of a challenge writing a programme that sometimes wins - which it sometimes does!

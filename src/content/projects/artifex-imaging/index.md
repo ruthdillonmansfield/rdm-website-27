@@ -15,6 +15,13 @@ tags:
 - Nodemailer
 cover: ./site.png
 coverAlt: Artifex Website screenshot
+screenshots:
+  - src: ./artifex-pricing.webp
+    alt: 'The Artifex pricing page'
+  - src: ./artifex-mob.webp
+    alt: 'The Artifex home page on a phone'
+  - src: ./artifex-contact.webp
+    alt: 'The Artifex contact form'
 ---
 
 Artifex Imaging launched their business in 2018, and I built the website.

@@ -83,6 +83,19 @@ const jsonLd = [
 </aside>
 </div>
 
+{d.screenshots.length > 0 && (
+<section class="rail" aria-labelledby="shots" style="margin-top: 72px">
+<h2 id="shots" style="margin: 0 0 28px; font-size: 32px">Screenshots</h2>
+<div class="shots">
+{d.screenshots.map((s) => (
+<a href={s.src.src} target="_blank" rel="noopener" class="shot">
+<Image src={s.src} alt={s.alt} widths={[480, 720, 1000]} sizes="(min-width: 1100px) 520px, (min-width: 700px) 45vw, 100vw" style="width: 100%; height: auto; display: block" />
+</a>
+))}
+</div>
+</section>
+)}
+
 <div class="rail" style="margin-top: 72px; margin-bottom: 112px">
 <a href={`/code/${next.id}/`} style="display: flex; justify-content: space-between; align-items: center; gap: 20px; text-decoration: none; color: #1d2326; border-top: 1.5px solid #e1e8e5; border-bottom: 1.5px solid #e1e8e5; padding: 28px 0">
 <span><span style="display: block; font-size: 15px; color: #5E6E74; margin-bottom: 4px">Next project</span><span style="font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 26px">{next.data.title}</span></span>
@@ -91,3 +104,8 @@ const jsonLd = [
 </div>
 </article>
 </Base>
+<style>
+.shots{columns:2 320px;column-gap:24px}
+.shot{display:block;break-inside:avoid;margin:0 0 24px;border:1.5px solid #e1e8e5;border-radius:12px;overflow:hidden;background:#F3F7F0;transition:transform .2s,box-shadow .2s}
+.shot:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(29,35,38,.08)}
+</style>

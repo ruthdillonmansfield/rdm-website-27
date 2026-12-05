@@ -26,6 +26,8 @@ screenshots:
     alt: 'The pricing page on a phone'
 ---
 
-Artifex Imaging launched their business in 2018, and I built the website.
+Artifex was a mobile art imaging business, and I built its website back in 2019.
 
-Artifex provides ultra high-quality, completely unique mobile art-imaging services, meaning that if you have art that needs imaging for printing or digitisation, you can get that done without even leaving your home. With decades of experience in art imaging, printing, mounting and framing, Artifex founder Andrew Jackson has decided to take his services to new heights - I absolutely love this mobile art imaging solution!
+The idea was lovely. Rather than wrapping up your paintings and sending them off to be digitised, you'd have Artifex come to you. Founder Andrew Jackson would set up a proper imaging rig in your home, studio or gallery and capture the work there and then – using a lighting set-up he developed himself, so the texture of an oil painting came through (or a watercolour stayed nice and flat). From there, he could turn the images into giclée prints and limited editions.
+
+My job was to make all of that easy to understand and easy to book. So the site had a price calculator, where artists could pop in the size of a piece and get an estimate, and a simple enquiry form for everything else.

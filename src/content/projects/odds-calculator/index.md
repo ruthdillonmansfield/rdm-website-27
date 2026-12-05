@@ -12,17 +12,17 @@ cover: ./lay.png
 coverAlt: Odds Calculators screenshot
 url: https://matched-betting-calculators.vercel.app/?utm_source=rdm&utm_medium=affiliate&utm_campaign=rdm
 screenshots:
-  - src: ./rfb.webp
+  - src: ./rfb.png
     alt: 'The risk-free bet calculator'
-  - src: ./ap.webp
+  - src: ./ap.png
     alt: 'The advantage play calculator'
-  - src: ./boost.webp
+  - src: ./boost.png
     alt: 'The decimal odds boost calculator'
-  - src: ./conv.webp
+  - src: ./conv.png
     alt: 'The odds converter'
-  - src: ./pl.webp
+  - src: ./pl.png
     alt: 'The partial lay calculator'
-  - src: ./mob.webp
+  - src: ./mob.png
     alt: 'The lay stake calculator on a phone'
 ---
 

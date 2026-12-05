@@ -16,11 +16,11 @@ tags:
 cover: ./site.png
 coverAlt: Artifex Website screenshot
 screenshots:
-  - src: ./artifex-pricing.webp
+  - src: ./artifex-pricing.png
     alt: 'The Artifex pricing page'
-  - src: ./artifex-mob.webp
+  - src: ./artifex-mob.png
     alt: 'The Artifex home page on a phone'
-  - src: ./artifex-contact.webp
+  - src: ./artifex-contact.png
     alt: 'The Artifex contact form'
 ---
 

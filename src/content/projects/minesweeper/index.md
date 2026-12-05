@@ -14,15 +14,15 @@ coverAlt: Minesweeper screenshot
 url: https://minesweeper-rdm.vercel.app/
 repo: https://github.com/ruthdillonmansfield/minesweeper
 screenshots:
-  - src: ./ms-setup.webp
+  - src: ./ms-setup.png
     alt: 'The home screen, with grid size and difficulty settings'
-  - src: ./ms-play.webp
+  - src: ./ms-play.png
     alt: 'A game in progress'
-  - src: ./ms-win.webp
+  - src: ./ms-win.png
     alt: 'A won game'
-  - src: ./ms-lose.webp
+  - src: ./ms-lose.png
     alt: 'A lost game, with the mines revealed'
-  - src: ./ms-mob.webp
+  - src: ./ms-mob.png
     alt: 'Minesweeper on a phone'
 ---
 

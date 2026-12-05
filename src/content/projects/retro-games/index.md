@@ -13,15 +13,15 @@ cover: ./connect4.png
 coverAlt: Retro Games screenshot
 url: https://retro-games-a1e08.firebaseapp.com
 screenshots:
-  - src: ./retrogames-home.webp
+  - src: ./retrogames-home.png
     alt: 'The Retro Games home screen'
-  - src: ./retrogames-noughts-crosses.webp
+  - src: ./retrogames-noughts-crosses.png
     alt: 'Noughts and Crosses'
-  - src: ./retrogames-hangman1.webp
+  - src: ./retrogames-hangman1.png
     alt: 'Hangman, mid-game'
-  - src: ./retrogames-hangman2.webp
+  - src: ./retrogames-hangman2.png
     alt: 'Hangman, starting a new word'
-  - src: ./retrogames-connect4.webp
+  - src: ./retrogames-connect4.png
     alt: 'Connect Four'
 ---
 

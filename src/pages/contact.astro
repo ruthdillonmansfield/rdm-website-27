@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import meta from '../data/pages.yml';
 ---
 <Base title={meta.contact.title} description={meta.contact.description} current="contact" footer={false} headerDark>
-<section style="position: relative; min-height: 900px; background: #141B33; color: #fff; overflow: hidden">
+<section style="position: relative; min-height: max(100vh, 900px, 62.5vw); background: #141B33; color: #fff; overflow: hidden">
 <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block">
 <defs><linearGradient id="dsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141B33"/><stop offset="0.7" stop-color="#3B2F5E"/><stop offset="1" stop-color="#6A4378"/></linearGradient>
 <linearGradient id="dlake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1D3550"/><stop offset="1" stop-color="#0B1426"/></linearGradient><clipPath id="contactclip"><rect x="-5000" y="680" width="20000" height="5000"/></clipPath></defs>

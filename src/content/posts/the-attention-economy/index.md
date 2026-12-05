@@ -17,7 +17,7 @@ rabbitHole:
 
 ---
 
-_"A life is nothing more or less than the sum of what fills the attentional bandwidth of the person living it"_ - Oliver Burkeman, _The Thieves of Time_ [New Philosopher November 2018]
+_"A life is nothing more or less than the sum of what fills the attentional bandwidth of the person living it"_ – Oliver Burkeman, _The Thieves of Time_ [New Philosopher November 2018]
 
 ---
 
@@ -27,7 +27,7 @@ As marketers, we have a duty to understand the potential consequences of our day
 
 ## What is the attention economy?
 
-The attention economy has been a fact of life for decades - even centuries, in some form. But it has become an entirely new kind of beast over the last few decades as a consequence of the digitisation of our lives - a consequence which probably started out as an unintended one.
+The attention economy has been a fact of life for decades – even centuries, in some form. But it has become an entirely new kind of beast over the last few decades as a consequence of the digitisation of our lives – a consequence which probably started out as an unintended one.
 
 :hl[But now there is a great deal of intention driving the attention economy. Addictive content belies a fearsome battle between businesses, particularly large corporations, all vying for the scarcest and most valuable of resources: our attention.]
 
@@ -53,17 +53,17 @@ It's well known that being parted from our mobile phones causes stress. Real, me
 
 <img src="https://res.cloudinary.com/ruth-ng/image/upload/f_auto,q_auto,w_1400/v1549709089/shutterstock_753197491.jpg" alt="mobile phone addiction" loading="lazy" decoding="async">
 
-Yet in the corporations' missions to lock out their competitors, they also try to part us - psychologically at least - from some of the most important aspects of our humanity. 1 hour on our phones is an hour we aren't spending with our families and friends. It's an hour we're not spending exercising, looking after our very bodies.
+Yet in the corporations' missions to lock out their competitors, they also try to part us – psychologically at least – from some of the most important aspects of our humanity. 1 hour on our phones is an hour we aren't spending with our families and friends. It's an hour we're not spending exercising, looking after our very bodies.
 
-When it goes wrong, the attention economy - the sum of the effort of millions of marketers, engineers, designers from around the world - can be evil.
+When it goes wrong, the attention economy – the sum of the effort of millions of marketers, engineers, designers from around the world – can be evil.
 
 ## But it can also do good
 
-Some people will say that if you decide to click or buy something you see online, that's because you wanted to click or buy it. It is in your interest - that is what you wanted at that time.
+Some people will say that if you decide to click or buy something you see online, that's because you wanted to click or buy it. It is in your interest – that is what you wanted at that time.
 
 It's not strictly true, since what you want is not always what is in your interest. But it is certainly true that we can find out about genuinely useful products and services online, which have the potential to enrich our lives, as consumers.
 
-If I'm browsing through Instagram and see an advert for nail varnish, I'm not likely to be engaged because I don't wear nail varnish. It would be a waste of my time - a waste of my _attention_. If I see an advert for canvas shoes, I'd be more likely to find it relevant because I like wearing canvas shoes - in fact, I like wearing them so much that I often wear them out and want to buy new ones. Often enough to make their ad spend worth it, I will buy them.
+If I'm browsing through Instagram and see an advert for nail varnish, I'm not likely to be engaged because I don't wear nail varnish. It would be a waste of my time – a waste of my _attention_. If I see an advert for canvas shoes, I'd be more likely to find it relevant because I like wearing canvas shoes – in fact, I like wearing them so much that I often wear them out and want to buy new ones. Often enough to make their ad spend worth it, I will buy them.
 
 Meanwhile, as a marketer fulfilling the potential of your brand and profitability is all but impossible without the help from advertising and social media.
 
@@ -75,19 +75,19 @@ What does this mean for us, the people working for businesses who want to reach 
 
 ### 1. We must resist the temptation to create content which encourages behaviour which is inherently addictive.
 
-In all good conscience, an ethical marketer should, where possible, avoid creating anything that exists to addict. The greatest and most damaging example of this is "pseudo-rewards" - likes, favourites, shares. We should all be concerned about the habit-forming nature of modern social media platforms, which rely on those little bursts of dopamine released in our brains that occur when content is interacted with. Of course, it follows that we mustn't create addictive, damaging digital experiences ourselves, or share them.
+In all good conscience, an ethical marketer should, where possible, avoid creating anything that exists to addict. The greatest and most damaging example of this is "pseudo-rewards" – likes, favourites, shares. We should all be concerned about the habit-forming nature of modern social media platforms, which rely on those little bursts of dopamine released in our brains that occur when content is interacted with. Of course, it follows that we mustn't create addictive, damaging digital experiences ourselves, or share them.
 
 ### 2. Know who your audience is, and what they want.
 
 Without knowing what your audience needs from you, you can't consistently provide genuinely valuable, useful content or genuinely valuable, useful products. You'll be wasting their time. You want to be able to solve a real problem that the people in your audience have.
 
-### 3. Create content that you believe your target audience will genuinely find useful - and then get it in front of those people.
+### 3. Create content that you believe your target audience will genuinely find useful – and then get it in front of those people.
 
-What are you providing? Ask yourself who your target audience is, and ask yourself if they will genuinely find it useful. If not, it will become just another five seconds your content is taking away from somebody. But there's more than that. Targeting is sometimes not thought of in a positive light - but if you don't target accurately, the wrong people will receive your content and you will take their time away from them. On the other hand, we must think carefully about whether our targeting might be considered discriminatory - that won't do, either.
+What are you providing? Ask yourself who your target audience is, and ask yourself if they will genuinely find it useful. If not, it will become just another five seconds your content is taking away from somebody. But there's more than that. Targeting is sometimes not thought of in a positive light – but if you don't target accurately, the wrong people will receive your content and you will take their time away from them. On the other hand, we must think carefully about whether our targeting might be considered discriminatory – that won't do, either.
 
 ### 4. Create less content. Create better content.
 
-Our first intuition is often to create _more_. But that is often not the right way. Listen to your audience - what do they want? Rather than investing three hours creating filler content, invest that time researching for a whitepaper to offer genuinely unique and specialist insights to your customers, or invest that time in building a supportive community, or organising an in-person event to share. There is a fine line between providing value and spamming people, and it is hard as a marketer to strike this. Be mindful never to stray beyond the line.
+Our first intuition is often to create _more_. But that is often not the right way. Listen to your audience – what do they want? Rather than investing three hours creating filler content, invest that time researching for a whitepaper to offer genuinely unique and specialist insights to your customers, or invest that time in building a supportive community, or organising an in-person event to share. There is a fine line between providing value and spamming people, and it is hard as a marketer to strike this. Be mindful never to stray beyond the line.
 
 ### 5. Go above and beyond.
 
@@ -99,7 +99,7 @@ Is your product or solution still conforming to its original purpose? Is it stil
 
 <img src="https://res.cloudinary.com/ruth-ng/image/upload/f_auto,q_auto,w_1400/v1549708989/shutterstock_770336959.jpg" alt="freedom from addiction" loading="lazy" decoding="async">
 
-If you're a marketer, it's very probable indeed that you are also a consumer. We know what it feels like to be a consumer, and it is prudent to remain aware of the attention economy and resist the temptation to allow it to damage us. When we step into our marketing shoes, we need to remember that the people receiving our message our just like us - lives which, as Burkeman said, are the sum of what fills their attentional bandwidth.
+If you're a marketer, it's very probable indeed that you are also a consumer. We know what it feels like to be a consumer, and it is prudent to remain aware of the attention economy and resist the temptation to allow it to damage us. When we step into our marketing shoes, we need to remember that the people receiving our message our just like us – lives which, as Burkeman said, are the sum of what fills their attentional bandwidth.
 
 What else can we do to capture attention in the attention economy ethically? [Let me know!](/contact/)
 

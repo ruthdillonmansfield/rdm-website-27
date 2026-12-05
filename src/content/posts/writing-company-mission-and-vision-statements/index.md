@@ -14,13 +14,13 @@ rabbitHole:
   different: what-is-the-buddhist-concept-of-emptiness
 ---
 
-I was inspired to write this after having spent a good month thinking hard about my company's brand summary. By some happy coincidence, I also found myself studying a module - as part of a CMI qualification I am working towards - with a section all about mission and vision statements. I wanted to put together a short summary of what I've learned in the last few months.
+I was inspired to write this after having spent a good month thinking hard about my company's brand summary. By some happy coincidence, I also found myself studying a module – as part of a CMI qualification I am working towards – with a section all about mission and vision statements. I wanted to put together a short summary of what I've learned in the last few months.
 
 ## Mission, vision... What's the difference?
 
 In short, a vision statement is about the effect you want your business to have on some community that you serve. A vision statement isn't really about your company!
 
-Meanwhile, a mission statement describes the purpose of your business - its _raison d'être_. It should make it obvious why your company is different from all your competitors. Unlike your business plan or marketing strategy, which should always be open to development, your mission statement should be designed to endure indefinitely.
+Meanwhile, a mission statement describes the purpose of your business – its _raison d'être_. It should make it obvious why your company is different from all your competitors. Unlike your business plan or marketing strategy, which should always be open to development, your mission statement should be designed to endure indefinitely.
 
 <img src="https://res.cloudinary.com/ruth-ng/image/upload/f_auto,q_auto,w_1400/v1557001325/mission_v_vision.png" alt="Mission = Every Day. Vision = Some Day" loading="lazy" decoding="async">
 
@@ -42,7 +42,7 @@ A sense of being on a mission to achieve a vision to which you relate makes you 
 
 Your vision statement should burst with ambition. It will be the very heart of your company, so inject every bit of imagination and passion into it!
 
-Remember, vision statements aren't about your company - they're about the difference you can make to the community you serve. I think these ones are great:
+Remember, vision statements aren't about your company – they're about the difference you can make to the community you serve. I think these ones are great:
 
 > **Alzheimer's Association:** A world without Alzheimer's disease
 >
@@ -90,7 +90,7 @@ If we make the task as simple as putting pen to paper, we're asking for failure!
 
 ### 1) Get people together
 
-From the executive team to employees, as many people as possible should have their say - perhaps even an expert from outside the business. People will likely have different opinions, and this step is all about revealing different views and navigating through them in order to reach a consensus. Apart from anything else, involving people will ultimately [make them more committed](http://www.na-businesspress.com/JMPP/RajasekarJ_Web14_6_.pdf).
+From the executive team to employees, as many people as possible should have their say – perhaps even an expert from outside the business. People will likely have different opinions, and this step is all about revealing different views and navigating through them in order to reach a consensus. Apart from anything else, involving people will ultimately [make them more committed](http://www.na-businesspress.com/JMPP/RajasekarJ_Web14_6_.pdf).
 
 ### 2) Evaluate your first efforts
 
@@ -104,7 +104,7 @@ Before sharing the mission statement, have a quick think about whether it can tr
 
 Finally, they must be shared effectively! This is often the part that gets forgotten. [Numerous academics](https://www.researchgate.net/publication/259265396_Mission_vision_and_values_What_do_they_say) have cautioned that the exercise is largely pointless unless the team are actively educated on what the mission statement is and how it should inform what they do, and that this is typically the part of the process [management is weakest at](https://www.researchgate.net/publication/46443369_Does_your_mission_statement_have_any_value_An_explorative_analysis_of_the_effectiveness_of_mission_statements_from_a_communication_perspective).
 
-Defining a vision and a mission is just the beginning. The next thing many executives consider is their businesses' values, target markets or brand identity - but it can and should all be underpinned by your vision and mission.
+Defining a vision and a mission is just the beginning. The next thing many executives consider is their businesses' values, target markets or brand identity – but it can and should all be underpinned by your vision and mission.
 
 I'd love to hear your ideas on this too, so [let me know what you think](/contact/)!
 

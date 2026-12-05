@@ -147,7 +147,7 @@ Response codes matter, so I reckon it's worth an aside to cover the big three...
 
 - **200 (OK)** – Make sure all your pages return this by default, unless there's a reason.
 - **404 (Not Found)** – Broken links? Fix 'em. They impact your site's credibility in search engines' eyes (and are rubbish for users, too.)
-- **301 (Permanent redirect)** - This is **crucial** when we change the URL of pages, because it points the "SEO juice" from the old page to the new page. We call that _link equity_. If we don't do this, we lose all the ranking power from the old page!
+- **301 (Permanent redirect)** – This is **crucial** when we change the URL of pages, because it points the "SEO juice" from the old page to the new page. We call that _link equity_. If we don't do this, we lose all the ranking power from the old page!
 
 :::key[Takeaway]
 Audit your site and fix errors that get flagged.
@@ -197,10 +197,10 @@ Site metadata tells search engines about your pages. Every marketing page needs:
 
 - **A title tag** – displayed on search engine results pages (SERPs) and browser tabs. Max 60 chars.
 - **A meta description** – short text summaries which display on search engine results pages (SERPs). Max 160 chars.
-- **A canonical tag** - tells search engines which versions of pages are the "main" or "canonical" page, which should be index. Prevents competing with yourself (a big example is if you have a `www.` subdomain!)
-- **A meta viewport tag** - tells the search engine how to render and display a page on different devices.
-- **A meta robots tag** - tells the search engine whether a page should be [indexed or followed](https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag).
-- **Open graph tags** - these tell social media sites like Facebook and LinkedIn what to display when you share a link to your page. [I wrote about these in detail here.](/posts/prepare-website-for-social-media-with-meta-tags/)
+- **A canonical tag** – tells search engines which versions of pages are the "main" or "canonical" page, which should be index. Prevents competing with yourself (a big example is if you have a `www.` subdomain!)
+- **A meta viewport tag** – tells the search engine how to render and display a page on different devices.
+- **A meta robots tag** – tells the search engine whether a page should be [indexed or followed](https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag).
+- **Open graph tags** – these tell social media sites like Facebook and LinkedIn what to display when you share a link to your page. [I wrote about these in detail here.](/posts/prepare-website-for-social-media-with-meta-tags/)
 
 There are more! But these are the ones I think devs should be implementing by default. Your marketers might request others. In general, less is often more. Here's what your page might look like if you include these:
 
@@ -282,7 +282,7 @@ A **headless CMS** provides content as data over an API, which can be integrated
 
 ## That's it (for now)
 
-SEO is an enormous topic. But, honestly, most web developers won't have to worry about getting into the detail - knowing the basics along with some technical best practice is often enough.
+SEO is an enormous topic. But, honestly, most web developers won't have to worry about getting into the detail – knowing the basics along with some technical best practice is often enough.
 
 It doesn't need to be complicated. But when you're confident in implementing basic best practices by default, spotting problems and fixing issues, you'll find that little bit of knowledge has a big impact (and can increase your stock value on the job market, too).
 

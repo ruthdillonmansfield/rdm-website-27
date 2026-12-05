@@ -9,21 +9,21 @@ tags:
 - Mocha/Chai
 - CSS
 cover: ./lay.png
-coverAlt: Odds Calculators screenshot
+coverAlt: Lay stake calculator
 url: https://matched-betting-calculators.vercel.app/?utm_source=rdm&utm_medium=affiliate&utm_campaign=rdm
 screenshots:
   - src: ./rfb.png
-    alt: 'The risk-free bet calculator'
+    alt: 'Risk-free bet calculator'
   - src: ./ap.png
-    alt: 'The advantage play calculator'
+    alt: 'Advantage play calculator'
   - src: ./boost.png
-    alt: 'The decimal odds boost calculator'
+    alt: 'Odds boost calculator'
   - src: ./conv.png
-    alt: 'The odds converter'
+    alt: 'Odds converter'
   - src: ./pl.png
-    alt: 'The partial lay calculator'
+    alt: 'Partial lay calculator'
   - src: ./mob.png
-    alt: 'The lay stake calculator on a phone'
+    alt: 'Lay stake calculator on mobile'
 ---
 
 I found a lot of the calculators available a bit janky, and wanted to create a couple of new ones I hadn't found elsewhere.

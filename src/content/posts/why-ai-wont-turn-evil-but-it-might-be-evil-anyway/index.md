@@ -96,8 +96,8 @@ Sadly, this is increasingly the norm – with extremely human consequences. I'l
 
 Sources:
 
-- Other Minds - Peter Godfrey-Smith
-- Life 3.0 - Max Tegmark
-- Sapiens - Yuval Noah Harari
+- Other Minds – Peter Godfrey-Smith
+- Life 3.0 – Max Tegmark
+- Sapiens – Yuval Noah Harari
 - Factfulness – Hans Rosling
 

@@ -55,13 +55,13 @@ They are quite right on both counts.
 
 I believe that when I assert that I exist, I am _correct_ but my assertion was _false_. Coming back to this later.
 
-The illusion of my existence can be attributed to spacetime subregions arranged such as to produce the emergent property of consciousness resulting in a self–aware substructure—properties which only exist insofar as it is perceptually useful (or unavoidable, in the case of our consciousness) for us to identify them.
+The illusion of my existence can be attributed to spacetime subregions arranged such as to produce the emergent property of consciousness resulting in a self–aware substructure – properties which only exist insofar as it is perceptually useful (or unavoidable, in the case of our consciousness) for us to identify them.
 
 These are both points I will clarify in subsequent passages.
 
 What I strictly mean when I refer to "I", "you", "tables" – etc. – is a subregion of spacetime ‘arranged' (or so ’conscious' subregions perceive) x–wise.
 
-It might seem as if I am biting a considerable bullet here. In fact though, this is a bullet I think it is a mistake not to bite — it is no genuine bullet, but a fact that contributes to the main substance of the argument. Our powerful perceptual experience is simply misleading us.
+It might seem as if I am biting a considerable bullet here. In fact though, this is a bullet I think it is a mistake not to bite – it is no genuine bullet, but a fact that contributes to the main substance of the argument. Our powerful perceptual experience is simply misleading us.
 
 ## The bullets I'm biting
 
@@ -102,7 +102,7 @@ The same can be said for consciousness. Consciousness could be seen as an emerge
 
 <a href="/posts/integrated-information-theory/" target="_blank"> I wrote a lot about this in a previous blog which you can read here.</a>
 
-We don't have words for every possible arrangement of particles - just ones we find useful like "wet" or "viscous". As another example, three–sided shapes are called ‘triangles’, eight–sided shapes are called ‘octagons', but hundred–sided shapes have no name in English and infinitely many irregular shapes might by referred to just as ‘irregular polygons’.
+We don't have words for every possible arrangement of particles – just ones we find useful like "wet" or "viscous". As another example, three–sided shapes are called ‘triangles’, eight–sided shapes are called ‘octagons', but hundred–sided shapes have no name in English and infinitely many irregular shapes might by referred to just as ‘irregular polygons’.
 
 This should indicate that emergent properties need not have genuine ontological commitments. They're simply useful in navigating the world. "Conscious" falls into this category.
 

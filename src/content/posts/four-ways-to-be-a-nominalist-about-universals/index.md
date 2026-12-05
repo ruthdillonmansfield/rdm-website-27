@@ -28,7 +28,7 @@ So, what is it about my banana that gives it its "yellowness"?
 
 ## One answer: universals
 
-Disclaimer: As a stubborn ontological minimalist, I don't like universals very much. I find the idea unparmonious since it adds some - if not several - layers of unecessary complexity on top of our best science (although this, by itself, should not be our only motivation. I'm not too sure about naturalism!)
+Disclaimer: As a stubborn ontological minimalist, I don't like universals very much. I find the idea unparmonious since it adds some – if not several – layers of unecessary complexity on top of our best science (although this, by itself, should not be our only motivation. I'm not too sure about naturalism!)
 
 Let's imagine for a moment that I have two bananas in a bowl.
 
@@ -40,7 +40,7 @@ According to some, universals _are_ what explains the similarity: they all share
 So universals are abstract entities which can be instantiated by any number of objects or "particulars".
 :::
 
-It's important that on this understanding, particulars are concrete objects and universals are abstract objects. By-the-by, universals aren't all properties - they can also explain types or kinds, such as mammals, as well as relations, such as left-of or sister-of.
+It's important that on this understanding, particulars are concrete objects and universals are abstract objects. By-the-by, universals aren't all properties – they can also explain types or kinds, such as mammals, as well as relations, such as left-of or sister-of.
 
 ## Four options
 
@@ -78,7 +78,7 @@ We want to think that the class of things which are genetically predisposed to h
 
 An appeal to Lewis' [Modal Realism](/posts/celebrating-david-lewis-modal-realism/) helps to clear this up by appealing to objects in other possible worlds, but as we see in the blog I link to, this might not be a preferred route. In fact, I'd rather accept universals into my ontology than accept Modal Realism, and as I've already said, universals are too big a bullet for me to bite!
 
-Indeed, it's not even obvious that this is enough. It only works for contingent properties - but what about necessary properties of objects? We want to believe that the set of all the things with three sides is the same as the set of things with three corners. But being confronted with two sets of the same kind of thing doesn't distinguish the properties.
+Indeed, it's not even obvious that this is enough. It only works for contingent properties – but what about necessary properties of objects? We want to believe that the set of all the things with three sides is the same as the set of things with three corners. But being confronted with two sets of the same kind of thing doesn't distinguish the properties.
 
 ## 3) Resemblance Nominalism
 
@@ -86,7 +86,7 @@ This kind of nominalism cuts out this talk of truly existent properties, and I t
 
 Resemblance nominalists say that Banana A has the property of "yellowness" if it _resembles_ other things which are also yellow, like Banana B. More broadly, the thing that makes it true that _"x is p"_ is that _x_ resembles other things which are _p_.
 
-The matter that needs scrutiny here is this - what makes it true that _x_ resembles _y_? We can't turn to properties in this case since a property would itself be analysed in terms of resemblance! What about a resemblence relation? Well, as with trope nominalism, it had better not be a universal, but again, it looks repeatable.
+The matter that needs scrutiny here is this – what makes it true that _x_ resembles _y_? We can't turn to properties in this case since a property would itself be analysed in terms of resemblance! What about a resemblence relation? Well, as with trope nominalism, it had better not be a universal, but again, it looks repeatable.
 
 As with class nominalism, the resemblance nominalist must face the objection of _coextensive properties_, and could handle the objection in the same way.
 
@@ -98,7 +98,7 @@ We call bananas "yellow", but there isn't some corresponding property of "being 
 
 The detractor might add that _surely_ there is something that a rubber duck and a banana have in common? Something about reality must reflect the intuition that we have that these two objects are the same colour?
 
-To deny this - as Quine did - is to be what is known as an _Ostrich Nominalist_, so called since they refuse to engage in the debate about universals or, to put it in what is perhaps an uncharitable way, "stick their heads in the sand". Only the particular exists, there are no properties or universals giving them their nature. The phrase "the banana is yellow" cannot be analysed. It is simply a brute fact.
+To deny this – as Quine did – is to be what is known as an _Ostrich Nominalist_, so called since they refuse to engage in the debate about universals or, to put it in what is perhaps an uncharitable way, "stick their heads in the sand". Only the particular exists, there are no properties or universals giving them their nature. The phrase "the banana is yellow" cannot be analysed. It is simply a brute fact.
 
 This has the benefit of being very parsimonious. We're not making any ontological commitment to anything except for particulars.
 

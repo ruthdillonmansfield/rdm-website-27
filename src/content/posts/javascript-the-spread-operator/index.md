@@ -1,7 +1,7 @@
 ---
 title: 'JavaScript: The Spread Operator'
 slug: javascript-the-spread-operator
-description: The spread operator is awesome. It can do SO much — it’s efficient, readable, and can save a whole load of mess. I don’t know how you can not love it!
+description: The spread operator is awesome. It can do SO much  –  it’s efficient, readable, and can save a whole load of mess. I don’t know how you can not love it!
 topic: Tech
 tags:
 - Coding
@@ -15,9 +15,9 @@ rabbitHole:
   different: what-is-paraconsistent-logic
 ---
 
-The spread operator is awesome. It can do SO much — it’s efficient, readable, and can save a whole load of mess. I don’t know how you can not love it!
+The spread operator is awesome. It can do SO much  –  it’s efficient, readable, and can save a whole load of mess. I don’t know how you can not love it!
 
-It’s a reasonably new feature of JavaScript that came with ECMA2015 (or ES6, if you prefer, although the former is technically correct!) — or for those unfamiliar with these terms — a recent standard update of JavaScript.
+It’s a reasonably new feature of JavaScript that came with ECMA2015 (or ES6, if you prefer, although the former is technically correct!)  –  or for those unfamiliar with these terms  –  a recent standard update of JavaScript.
 
 So, What is the Spread Operator?
 
@@ -55,7 +55,7 @@ smallNums.push(...bigNums);
 // smallNums is [1, 2, 3, 4, 5, 6];
 ```
 
-Self explanatory — and beautiful. Using the spread operator allows you to turn smallNums into a flat array (rather than a nested array, which would be the result without spread syntax).
+Self explanatory  –  and beautiful. Using the spread operator allows you to turn smallNums into a flat array (rather than a nested array, which would be the result without spread syntax).
 
 ## Concatenating arrays
 
@@ -68,11 +68,11 @@ nums = [...smallNums, ...bigNums];
 // nums is[1, 2, 3, 4, 5, 6];
 ```
 
-Be warned though, if performance is important to you, this may not be the best choice as it actually runs a fair bit slower than .concat() — but it is still great to be aware of it because it’s really readable and tidy!
+Be warned though, if performance is important to you, this may not be the best choice as it actually runs a fair bit slower than .concat()  –  but it is still great to be aware of it because it’s really readable and tidy!
 
 ## Another way to split strings
 
-I don’t have anything against String.prototype.split() — but the spread operator’s way of doing it is pretty cool, and the kind of thing a nifty JS developer should know! Check this out:
+I don’t have anything against String.prototype.split()  –  but the spread operator’s way of doing it is pretty cool, and the kind of thing a nifty JS developer should know! Check this out:
 
 ```javascript
 var myName = 'Ruth';
@@ -167,7 +167,7 @@ This is all pretty similar to cloning and merging with arrays, but it’s fabulo
 
 ## Don’t Get Confused!
 
-Beware — if you see ... in code, it’s not necessarily the spread operator. It could also be the rest parameters.
+Beware  –  if you see ... in code, it’s not necessarily the spread operator. It could also be the rest parameters.
 
 Rest parameters create functions which can accept any number of arguments. You’ll be able to recognise them easily because they are always found within (and at the end of) function parameters. Here’s an example, just so you can recognise them:
 
@@ -181,7 +181,7 @@ add(1, 2, 3, 4);
 // [2, 3, 4]
 ```
 
-I’ll do another blog post on Rest Parameters — watch this space!
+I’ll do another blog post on Rest Parameters  –  watch this space!
 
 Is your goal to become a pro developer? Become a Software Developer in as few as 12 weeks at [Northcoders, the Coding Bootcamp for the North!](https://northcoders.com)
 

@@ -1,7 +1,7 @@
 ---
 title: 'Why You Should Read: Black and British by David Olusoga'
 slug: why-you-should-read-black-and-british-by-david-olusoga
-description: It's time to remember. Olusoga explores the forgotten history of the relationship between Britain, Africa and the Caribbean - a hidden reality that permeates every aspect of life today.
+description: It's time to remember. Olusoga explores the forgotten history of the relationship between Britain, Africa and the Caribbean – a hidden reality that permeates every aspect of life today.
 topic: Equality
 tags:
 - Equality

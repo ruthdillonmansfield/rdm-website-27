@@ -1,5 +1,5 @@
 ---
-title: 'Optimal Stopping: When To Stop  — According To Maths'
+title: 'Optimal Stopping: When To Stop – According To Maths'
 slug: the-optimal-stopping-problem
 description: When should you stop looking and start leaping? It's a question we face all the time, in situations from dating to hiring, trading to parking. Luckily, maths has an answer for us!
 seoTitle: 'Optimal Stopping and the 37% Rule: When to Stop Looking'
@@ -70,7 +70,7 @@ Let’s say you’re 20 years old and want to marry when you’re 30, and that i
 
 You could date 10 people in that time.
 
-Now, if you were to marry the first person you dated, your odds of marrying the best person would be 10% — certainly not outstanding.
+Now, if you were to marry the first person you dated, your odds of marrying the best person would be 10%  –  certainly not outstanding.
 
 To get a sense of what’s out there, you would need to date a few more people.
 
@@ -96,7 +96,7 @@ If you’ve decided you’re only going to interview 2 people before “leaping�
 
 <img src="https://res.cloudinary.com/ruth-ng/image/upload/f_auto,q_auto,w_1400/v1535916007/leap-of-faith.png" alt="The leap of faith" loading="lazy" decoding="async">
 
-What if you could — hypothetically — interview a million people? As bizarre and counterintuitive as this may seem, your odds are still 37%. And that’s surely incredible.
+What if you could  –  hypothetically  –  interview a million people? As bizarre and counterintuitive as this may seem, your odds are still 37%. And that’s surely incredible.
 
 :hl[No matter how many options you consider or how long you look for, your chances of selecting the best possible outcome will always be 37%.]
 

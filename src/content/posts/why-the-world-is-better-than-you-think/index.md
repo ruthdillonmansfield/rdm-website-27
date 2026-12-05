@@ -20,7 +20,7 @@ rabbitHole:
 
 <img src="https://res.cloudinary.com/ruth-ng/image/upload/f_auto,q_auto,w_1400/v1535913486/factfulness-hans-rosling.png" alt="Factfulness: Hans Rosling" loading="lazy" decoding="async">
 
-This blog is inspired by a wonderful book called Factfulness. Factfulness, by renowned statistician Hans Rosling with his son and daughter-in-law Ola and Anna, changed the way I perceived the world. It is the best book I have read in the past year. I very strongly encourage you to read it — this blog exists to encourage you to do so!
+This blog is inspired by a wonderful book called Factfulness. Factfulness, by renowned statistician Hans Rosling with his son and daughter-in-law Ola and Anna, changed the way I perceived the world. It is the best book I have read in the past year. I very strongly encourage you to read it  –  this blog exists to encourage you to do so!
 
 I really enjoy studying graphs, trends and data. After reading this book, I spent a good long while playing with interactive graphs, studying data sources and reading blogs. In this post, I share some of the ideas and realities that I’ve found most interesting, and visit just a few of the most important ideas in this incredible book. They’re truly “Ideas worth spreading”.
 
@@ -42,7 +42,7 @@ I guessed between 50% and 60%! …Your answer was right in the 1950s.
 I guessed between 30% and 50%! …Your answer was right in the 1960s & 70s.
 I guessed between 20% and 30%! …Your answer was right in the 1980s & 1990s.
 I guessed between 10% and 20%! …Impressive. But still wrong!
-Such is our progress that, today, only 9% of people live in low-income countries. If you guessed that — very well done indeed..!
+Such is our progress that, today, only 9% of people live in low-income countries. If you guessed that  –  very well done indeed..!
 
 9%, of course, is too many. It is shameful. But we must see this number with a clear head and with hope. The data points to hope.
 
@@ -75,7 +75,7 @@ The vast majority of people live somewhere in the middle. Here’s a couple of g
 
 No gap. Simply the reality that most people exist somewhere in the middle.
 
-Rosling’s instinct is that humans are predisposed to binary thinking. This intuition makes sense to me. It’s the most simple kind of distinction we know. Us or them. Yes or no. Good or bad. With or against. it makes for more dramatic stories, something journalists have — perhaps often unintentionally, or at least, not maliciously — exploited for centuries. The stories that opposites tell are the most dramatic and provocative. Which is, in turn, part of the reason we never hear about the middle 80%. The stories of those living in extreme poverty make extraordinary news for the rich news-consumer, and those of us that hope to do good in the world might give to causes which benefit the poorest. So charities convey their poverty to attract donation, support and man-power. All of this leads to…
+Rosling’s instinct is that humans are predisposed to binary thinking. This intuition makes sense to me. It’s the most simple kind of distinction we know. Us or them. Yes or no. Good or bad. With or against. it makes for more dramatic stories, something journalists have  –  perhaps often unintentionally, or at least, not maliciously  –  exploited for centuries. The stories that opposites tell are the most dramatic and provocative. Which is, in turn, part of the reason we never hear about the middle 80%. The stories of those living in extreme poverty make extraordinary news for the rich news-consumer, and those of us that hope to do good in the world might give to causes which benefit the poorest. So charities convey their poverty to attract donation, support and man-power. All of this leads to…
 
 ## The Negativity Instinct
 
@@ -109,7 +109,7 @@ Given that the number of children in the world:
 
 how many children will there be in the world in 50 years from now?
 
-If you thought it would be 4 billion, you shared my intuition. But no — in 50 years, the UN predicts that there will be 2 billion children. That’s right! We’ve pretty much reached what is termed [“Peak Child”](https://ourworldindata.org/peak-child). So if that’s true, why will the world’s population continue to increase? Well, it’s because the number of adults is going to increase. And the main reason is not because more children will be born, rather, children that have already been born will get older.
+If you thought it would be 4 billion, you shared my intuition. But no  –  in 50 years, the UN predicts that there will be 2 billion children. That’s right! We’ve pretty much reached what is termed [“Peak Child”](https://ourworldindata.org/peak-child). So if that’s true, why will the world’s population continue to increase? Well, it’s because the number of adults is going to increase. And the main reason is not because more children will be born, rather, children that have already been born will get older.
 
 <img src="https://res.cloudinary.com/ruth-ng/image/upload/f_auto,q_auto,w_1400/v1535913439/world-population-reality.png" alt="UN Population Growth" loading="lazy" decoding="async">
 

@@ -16,7 +16,7 @@ tags:
 - MongoDB
 - Heroku
 cover: ./chattaranga.jpg
-coverAlt: Chattaranga screenshot
+coverAlt: Language picker
 ---
 
 Chat Roulette meets Duolingo!

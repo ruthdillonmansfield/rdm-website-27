@@ -29,7 +29,7 @@ Yes! We are. We are responsible for everything that we do, whether we are being 
 
 No. That does not mean we need to quit your jobs and sacrifice our income and livelihood on ethical grounds over a refusal to create a slightly biased UX.
 
-What it should mean is that we are cognizant of what we are doing (or not doing), and take risk proportional to our positions and circumstances to make suggestions about what our product, team, design, testing processes - whatever - could be doing better.
+What it should mean is that we are cognizant of what we are doing (or not doing), and take risk proportional to our positions and circumstances to make suggestions about what our product, team, design, testing processes – whatever – could be doing better.
 
 ## Ethical, Responsible Development
 
@@ -75,7 +75,7 @@ Edge cases make complete sense when we are referring to the features of a produc
 
 ### Ugly UX
 
-There's a few nasty UX habits creeping up around the web. Let's look at one of them - ["confirm shaming"](https://www.viget.com/articles/shame-the-confirmshamers/). It looks like this...
+There's a few nasty UX habits creeping up around the web. Let's look at one of them – ["confirm shaming"](https://www.viget.com/articles/shame-the-confirmshamers/). It looks like this...
 
 <img src="https://res.cloudinary.com/ruth-ng/image/upload/f_auto,q_auto,w_1400/v1538592646/Screen_Shot_2018-10-03_at_19.49.03.png" alt="bad UX" loading="lazy" decoding="async">
 

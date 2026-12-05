@@ -44,7 +44,7 @@ Lay out the figurative red carpet for your reader and spoon-feed them relevant i
 
 You are far, far more likely to get an interview if your CV is tailored to the job and company you are submitting it to.
 
-Imagine — you’re hiring a Junior Full-Stack JavaScript Developer. You receive two CVs — one from a candidate who mentions PHP far more than they mention JavaScript, and one who gives examples of full-stack JavaScript projects (also mentioning that they know PHP). I know which one I’d put to the top of the list.
+Imagine  –  you’re hiring a Junior Full-Stack JavaScript Developer. You receive two CVs  –  one from a candidate who mentions PHP far more than they mention JavaScript, and one who gives examples of full-stack JavaScript projects (also mentioning that they know PHP). I know which one I’d put to the top of the list.
 
 4. **Write with flair**
 
@@ -60,7 +60,7 @@ Are you an aspiring Java developer? make sure you’ve mentioned Java at least 3
 
 Usually, you’ll include your first and last name, number, email, address and Github. You could include your LinkedIn and Twitter if it’s appropriate.
 
-Make sure your Github is cleaned up — it’s worth paying a few pennies a month to keep any repositories you want to hide private.
+Make sure your Github is cleaned up  –  it’s worth paying a few pennies a month to keep any repositories you want to hide private.
 
 Don’t include your middle name. And whilst common in Europe, including a date of birth or a photograph is frowned upon in Britain as it could contravene equal opportunity legislation. Including any of these details can also open you up to identity theft!
 
@@ -72,17 +72,17 @@ No personal profile is better than an average one! Unless you have something to 
 
 List your core skills.
 
-Avoid separating skills into ‘Expert/Some Knowledge’ — you are a budding Junior Developer. From an employer’s perspective, you’re probably not an expert in anything (yet!).
+Avoid separating skills into ‘Expert/Some Knowledge’  –  you are a budding Junior Developer. From an employer’s perspective, you’re probably not an expert in anything (yet!).
 
 Don’t write anything down that might catch you out at interview. You need to be able to demonstrate you’re at least somewhat knowledgeable about that particular langauge, framework, library, database or whatever it might be. If you say you know SQL, but can’t tell them how you’d update a record, you’ll be in trouble!
 
-Be careful with using a table to display your skills. Sometimes machines will read your CV rather than humans — and a lot of recruitment software can’t read tables!
+Be careful with using a table to display your skills. Sometimes machines will read your CV rather than humans  –  and a lot of recruitment software can’t read tables!
 
 4. **Education? Relevant Experience? Projects?**
 
 The most important parts of your CV should be in the first half page. It’s great for your potential Node employer that you’ve used Node, but if they won’t find out until Page 2, they’ve just gone down a whole page without finding what they wanted.
 
-So what’s the most relevant part? Your education, or your recent job? Or perhaps you’ve worked on some impressive code projects? That is the next section of your CV. It can be helpful to break your professional experience down into relevant experience and other experience — if it fits your situation. If you’ve just graduated from Coding Bootcamp, you should put that first alongside your projects.
+So what’s the most relevant part? Your education, or your recent job? Or perhaps you’ve worked on some impressive code projects? That is the next section of your CV. It can be helpful to break your professional experience down into relevant experience and other experience  –  if it fits your situation. If you’ve just graduated from Coding Bootcamp, you should put that first alongside your projects.
 
 When describing your jobs, use action words. Organised. Managed. Negotiated. Planned. But avoid the ‘buzzwords’ (please don’t say ‘highly-motivated’..!) Instead, prove what you have achieved by giving data, hard facts, wherever possible. “Achieved 112% of my sales target”. “Secured a grant increase of 30%”. Similarly, don’t be coy; be proud! If you’ve managed a team, don’t just say “managed a team of inside salespeople”, say “managed a team of 8 inside salespeople with a combined quota of £140,000”.
 

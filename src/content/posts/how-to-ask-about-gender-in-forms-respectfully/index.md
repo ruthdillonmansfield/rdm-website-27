@@ -81,7 +81,7 @@ There are all kinds of ways we can improve this form. Let's visit them one by on
 
 ## Sex or gender?
 
-In many product, marketing, community, and workplace contexts, what you probably want to understand is gender identity, not sex. But in some contexts — healthcare, safeguarding, official statistics, sport, sex-based services, clinical risk, or legal compliance — sex may be the relevant data point.
+In many product, marketing, community, and workplace contexts, what you probably want to understand is gender identity, not sex. But in some contexts – healthcare, safeguarding, official statistics, sport, sex-based services, clinical risk, or legal compliance – sex may be the relevant data point.
 
 The important thing is not to use “sex” and “gender” interchangeably. Decide what you actually need, ask that question clearly, and avoid collecting either unless you have a clear reason.
 

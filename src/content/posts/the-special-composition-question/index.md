@@ -188,17 +188,17 @@ If you have a high tolerance for unresolved metaphysical facts, you might be abl
 
 ## Is something wrong with the SCQ? A final option: Existence Monism
 
-We haven't arrived at a satisfying conclusion. By now, you may be wondering whether there is something wrong with the SCQ — "When, if ever, do objects compose?". Perhaps it is misdirected.
+We haven't arrived at a satisfying conclusion. By now, you may be wondering whether there is something wrong with the SCQ – "When, if ever, do objects compose?". Perhaps it is misdirected.
 
 It starts from an assumption of many-ness, of a reality teeming with separate objects. It then seeks to find out how and when these objects come together to form composite structures.
 
 As an existence monist, I see this as a misstep.
 
 :::key
-**Existence Monism**: There is exactly one concrete object — the universe
+**Existence Monism**: There is exactly one concrete object – the universe
 :::
 
-On this view, all seemingly separate entities we perceive — pens, stars, humans — are simply subregions of the one-and-only object (the universe). They are not truly distinct or separate but merely patterns of order within the unified whole.
+On this view, all seemingly separate entities we perceive – pens, stars, humans – are simply subregions of the one-and-only object (the universe). They are not truly distinct or separate but merely patterns of order within the unified whole.
 
 :hl[So the very concept of objects composing becomes moot.]
 

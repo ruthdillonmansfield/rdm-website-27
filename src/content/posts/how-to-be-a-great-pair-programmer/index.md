@@ -22,7 +22,7 @@ And there's definitely an art to being a great pair. And you want to be a great 
 
 ## 1. Preparing and planning the day
 
-**Care about your pair**! Ask them how they are feeling. Are they tired, or need emotional support? You're both human - this is the best time to check. This should also set the scene for the rest of the day. You might like to say something like: "If you start to feel a bit lost or left out, please let me know. I'd much rather you say. If you don't mind, I'll do the same."
+**Care about your pair**! Ask them how they are feeling. Are they tired, or need emotional support? You're both human – this is the best time to check. This should also set the scene for the rest of the day. You might like to say something like: "If you start to feel a bit lost or left out, please let me know. I'd much rather you say. If you don't mind, I'll do the same."
 
 **Plan your work**. What are you hoping to get out of the session? What's the goal? What do you want to learn? If you work for a business that implements agile, what did you commit to in the stand-up?
 
@@ -32,7 +32,7 @@ And there's definitely an art to being a great pair. And you want to be a great 
 
 ## 2. Work Together
 
-**Listen!** Almost all of us have a habit of focussing on our own ideas, but there will almost always be someone with a better idea - and that person might be your pair. But if you don't listen, you might never know... And don't interrupt. Interrupting means not listening!
+**Listen!** Almost all of us have a habit of focussing on our own ideas, but there will almost always be someone with a better idea – and that person might be your pair. But if you don't listen, you might never know... And don't interrupt. Interrupting means not listening!
 
 **Suggestions (not orders!)** Say "I think a .map() might work well here, what do you reckon?" Don't say "Ok, now create a .map()".
 

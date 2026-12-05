@@ -99,7 +99,7 @@ _It is necessary that Alice is fickle_
 □Fa
 :::
 
-Now let's go back to Sentence A - □_'9>5'_. The quotation marks around 9>5 tell us that's a linguistic expression, and that '□' is the predicate. In our English version, '\_\_\_ expresses a necessary truth' is our predicate.
+Now let's go back to Sentence A – □_'9>5'_. The quotation marks around 9>5 tell us that's a linguistic expression, and that '□' is the predicate. In our English version, '\_\_\_ expresses a necessary truth' is our predicate.
 
 But Sentence B treats '□' as a statement operator. The sentence is like this: 'it is necessarily true that \_\_\_'.
 
@@ -191,7 +191,7 @@ C\*!: There is an object of which it is necessarily true that the object is grea
 
 This forces a _de re_ sentence in which we say something is true _of the object_. We can't reduce the operator to the simple predicate '□' like we did with Sentence B.
 
-Because we can't "quantify across modal operators", as Quine puts it, we should only use analytic sentences, in quotation marks. This entails what's known as Aristotelian Essentialism - that objects can have properties necessarily. But Quine doesn't like this at all. He believes modal concepts are strictly linguistic, they don't correspond to the world. In other words, they're _de dicto_ claims rather than _de re_.
+Because we can't "quantify across modal operators", as Quine puts it, we should only use analytic sentences, in quotation marks. This entails what's known as Aristotelian Essentialism – that objects can have properties necessarily. But Quine doesn't like this at all. He believes modal concepts are strictly linguistic, they don't correspond to the world. In other words, they're _de dicto_ claims rather than _de re_.
 
 ## Interlude: Barcan Formula
 
@@ -207,7 +207,7 @@ For the next section, it will be useful to understand the Barcan Formula. It goe
 
 For our purposes in understanding Quine, this means that _de dicto_ claims imply their _de re_ counterparts.
 
-The Barcan Formula isn't undisputed - for example, it entails that there are no merely possible objects. But for now, let's run with it.
+The Barcan Formula isn't undisputed – for example, it entails that there are no merely possible objects. But for now, let's run with it.
 
 ## Why not _de re_ modality?
 

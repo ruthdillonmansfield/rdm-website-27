@@ -1,7 +1,7 @@
 ---
 title: Do Numbers Exist?
 slug: do-numbers-exist
-description: You can point at sheep, you can point at restaurants - but not at numbers. What makes maths real - if anything?
+description: You can point at sheep, you can point at restaurants – but not at numbers. What makes maths real – if anything?
 topic: Philosophy
 tags:
 - Mathematics
@@ -31,7 +31,7 @@ The [Collatz Conjecture](https://occupymath.wordpress.com/2017/04/13/a-wonder-of
 
 When I say "there is a pen on my desk", it's based on an intuition that there's something about the way the world (or reality) is that makes that true, namely the pen on my desk.
 
-That sounds like a very good intuition on most counts - who wouldn't want to say that this is a true statement? (Perhaps incredibly pedantic people - [like me](/posts/what-is-an-object/) - but let's put that aside for this one..!)
+That sounds like a very good intuition on most counts – who wouldn't want to say that this is a true statement? (Perhaps incredibly pedantic people – [like me](/posts/what-is-an-object/) – but let's put that aside for this one..!)
 
 Similarly, when thinking about the existence of mathematical objects, when I say "there is an integer between 3 and 5", we surely want our theory of the philosophy of mathematics to make this true too. Quite clearly, there _is_ an integer between 3 and 5. It's 4. To deny this would be nonsensical! But what can we point to in the world, in reality, that makes this true? On the face of it, there's nothing.
 
@@ -47,17 +47,17 @@ For Hertz, the unreasonable effectiveness of mathematics was far more than coinc
 
 ### A Detour Into A Cave
 
-Imagine you're a prisoner in a cave, unable to turn your head, staring at the wall ahead. There's a fire behind you, illuminating the wall, and between you and the fire a stage where puppeteers cast shapes against the wall. You've never known any different - this is your reality.
+Imagine you're a prisoner in a cave, unable to turn your head, staring at the wall ahead. There's a fire behind you, illuminating the wall, and between you and the fire a stage where puppeteers cast shapes against the wall. You've never known any different – this is your reality.
 
 <img src="https://res.cloudinary.com/ruth-ng/image/upload/f_auto,q_auto,w_1400/v1538076460/platos-cave.jpg" alt="Plato" loading="lazy" decoding="async">
 
-If the prisoners saw the shadow of a chair pass behind them, they would think that the chair was the shadow - but (according to Plato), the chair is actually behind them.
+If the prisoners saw the shadow of a chair pass behind them, they would think that the chair was the shadow – but (according to Plato), the chair is actually behind them.
 
-The objects that _really_ exist are what Plato called **Forms**, or more simply, abstract objects. The "shadows" we interact with in our world are just that - projections of the Forms.
+The objects that _really_ exist are what Plato called **Forms**, or more simply, abstract objects. The "shadows" we interact with in our world are just that – projections of the Forms.
 
-According to this picture of reality, we've never seen anything truly red - the things we perceive as 'red' borrow their redness from the 'Form' of the red, or have the property of being red which they borrow from an abstract _redness_ object.
+According to this picture of reality, we've never seen anything truly red – the things we perceive as 'red' borrow their redness from the 'Form' of the red, or have the property of being red which they borrow from an abstract _redness_ object.
 
-And so it is with numbers - they are abstract objects which cannot causally interact with us, and which exist neither in space nor time. Yet, crucially, _they exist_.
+And so it is with numbers – they are abstract objects which cannot causally interact with us, and which exist neither in space nor time. Yet, crucially, _they exist_.
 
 ### But... Why?
 
@@ -73,7 +73,7 @@ But I don't think that mathematical entities necessarily have to exist in order 
 
 ## The Case Against Numbers
 
-_"Logic and mathematics are nothing but specialised linguistic structures"_ - Jean Piaget
+_"Logic and mathematics are nothing but specialised linguistic structures"_ – Jean Piaget
 
 ### Nominalism
 
@@ -99,17 +99,17 @@ Enter...
 
 Is that true?
 
-Well - what _is_ The University of Nottingham? Is it the set of buildings, or the ground it owns? Is it the institution? The legal entity? Is it all of these? Or none?
+Well – what _is_ The University of Nottingham? Is it the set of buildings, or the ground it owns? Is it the institution? The legal entity? Is it all of these? Or none?
 
 When it comes down to it, The University of Nottingham seems like an entity which we say exists because we all _agree_ it exists. It exists in our minds. It is a mere _fiction_.
 
-In the mind of the fictionalist, it is _correct_ - but not strictly true - for me to say that I went to the University of Nottingham.
+In the mind of the fictionalist, it is _correct_ – but not strictly true – for me to say that I went to the University of Nottingham.
 
 In the same way, it is correct (but not true) that 2 + 2 = 4.
 
 This frees us from any obligation of saying that mathematical objects exist. It's just a very helpful story that helps us navigate the world. However, it does also require us to say that most mathematical claims are strictly _false_. It's also pretty strange to think about the bizarre usefulness of this particular fiction over other less useful fictions, such as Middle Earth or Pisces.
 
-Remember, there are good reasons - defended fiercely by Quine - to believe in things which are required for our best scientific theories, following in the Quinean tradition (naturalism). In defense of fictionalism about mathematics, philosophers have argued that mathematics isn't required for our best scientific theories (for example Hartry Field, who describes reality [in such a way](https://plato.stanford.edu/entries/spacetime-holearg/) as to prove that - at least in some cases - maths is indeed redundant. Useful, but not required.) Others have maintained mathematics is required, but that this shouldn't require us to believe mathematical entities exist. Jody Azzouni, for example, points out that we often make claims about the numbers of things that exist ("there are 88 constellations" or "Snow White has 7 dwarves") - but that need not incur a genuine commitment to believing they really exist.
+Remember, there are good reasons – defended fiercely by Quine – to believe in things which are required for our best scientific theories, following in the Quinean tradition (naturalism). In defense of fictionalism about mathematics, philosophers have argued that mathematics isn't required for our best scientific theories (for example Hartry Field, who describes reality [in such a way](https://plato.stanford.edu/entries/spacetime-holearg/) as to prove that – at least in some cases – maths is indeed redundant. Useful, but not required.) Others have maintained mathematics is required, but that this shouldn't require us to believe mathematical entities exist. Jody Azzouni, for example, points out that we often make claims about the numbers of things that exist ("there are 88 constellations" or "Snow White has 7 dwarves") – but that need not incur a genuine commitment to believing they really exist.
 
 It looks like there are ways around the naturalistic claim, which we could deploy against the critic of fictionalism.
 

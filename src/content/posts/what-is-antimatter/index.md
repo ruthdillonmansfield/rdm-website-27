@@ -21,7 +21,7 @@ _Originally published on 16th March 2019_
 
 ---
 
-Most of us grew up with the idea of the warp core - the Star Trek universe's starship reactors which power starships through spacetime, driven by the explosive annihiliation of _matter_ with _antimatter_.
+Most of us grew up with the idea of the warp core – the Star Trek universe's starship reactors which power starships through spacetime, driven by the explosive annihiliation of _matter_ with _antimatter_.
 
 The stuff of science fiction, yes – but both matter and antimatter are equally real (although not, as we shall see, in equal quantities). It's also true that they [release enormous amounts of energy](https://home.cern/science/physics/matter-antimatter-asymmetry-problem) when they touch, annihilating each other as they do so, just like in the sci-fi classics.
 
@@ -45,19 +45,19 @@ Hydrogen and antiydrogen. A little rough, but you get the idea! :credit[Credit: 
 
 It's intuitive to think that for each token particle of matter which existed at the time of the Big Bang, there was a corresponding token particle of antimatter. [This is what theory predicts](https://home.cern/science/physics/matter-antimatter-asymmetry-problem).
 
-Yet if there had been, then all of the matter and antimatter should have annihilated each other, and nothing interesting would exist - no stars or galaxies, no planet Earth, no humans - just radiation.
+Yet if there had been, then all of the matter and antimatter should have annihilated each other, and nothing interesting would exist – no stars or galaxies, no planet Earth, no humans – just radiation.
 
 But that isn't what happened. About one particle of matter per billion escaped annihilation and went on to form the reality we know today.
 
 :::key
-Almost all of the antimatter seems to have disappeared - matter has prevailed.
+Almost all of the antimatter seems to have disappeared – matter has prevailed.
 :::
 
 This is known as the **baryon asymmetry problem**, and remains one of the greatest mysteries in physics to this day.
 
 So, how can this be?
 
-## Solution one - imbalance
+## Solution one – imbalance
 
 The most likely reason, as it is seen at the moment, is that matter and antimatter where _not_ created in equal quantities. At least, not quite. For every billion pairs of matter-antimatter, it seems that [_one_ extra particle](https://www.sciencefocus.com/space/why-didnt-the-big-bang-produce-equal-amounts-of-matter-and-antimatter/) of matter came into existence. Physicists don't know why this would be, although around the world experiments are happening to try to establish the cause of the asymmetry.
 
@@ -87,7 +87,7 @@ These findings make neutrinos one of the most promising pieces of the puzzle, al
 
 One idea is that "oscillating" particles in the first moments of the Big Bang were influenced by something, causing them to decay more often as matter than antimatter. What that "something" could be, though, is not known. [These oscillations have been observed](https://home.cern/science/physics/matter-antimatter-asymmetry-problem), but whatever might have influenced the bias has not.
 
-## Solution two - antigalaxies
+## Solution two – antigalaxies
 
 Perhaps our perception that matter has prevailed over antimatter is false. On this view, there might be entire galaxies and superclusters comprised of antimatter.
 
@@ -107,7 +107,7 @@ Advances in particle physics, however, bring us closer to unlocking antimatter's
 
 There is loads to read and watch, both online and offline on antimatter.
 
-[Symmetry Magazine](https://www.symmetrymagazine.org) is an extraordinary, free online resource - it is very easy to get absorbed, and I highly recommend it!
+[Symmetry Magazine](https://www.symmetrymagazine.org) is an extraordinary, free online resource – it is very easy to get absorbed, and I highly recommend it!
 
 If you are interested in the deep forces shaping the universe, whilst published a while ago, Martin Rees' 1999 _Just Six Numbers_ is an excellent and accessible read.
 

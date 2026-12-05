@@ -70,7 +70,7 @@ Even if this is the case though, I'm not entirely convinced that whether photogr
 
 ### Transparency
 
-Benovsky's examples are interesting. They do more than call into question whether taking a photograph is purely causal. They also call into question Scruton's claim that photographs are transparent - and I think there is an important bit of refinement we should do here.
+Benovsky's examples are interesting. They do more than call into question whether taking a photograph is purely causal. They also call into question Scruton's claim that photographs are transparent – and I think there is an important bit of refinement we should do here.
 
 As Kendall Walton notes in _Marvellous Images_, photographs can be opaque! By manipulating exposure or contrast for example, we can get a huge amount of control over what is seen.
 

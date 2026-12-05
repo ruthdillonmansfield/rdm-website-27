@@ -59,7 +59,7 @@ Are they counting people who are employed in non-developer positions still in IT
 
 Also, what's the timeframe someone needs to get hired in to count as a successfully hired grad? 90% hired within 8 weeks into software developer jobs is very different to 95% hired (in any job at all) within 12 months..!
 
-What's the average starting salary? Remember - this might vary by location, so if a school in London and a school in Newcastle have the same starting salaries, that probably isn't a good sign for the London school.
+What's the average starting salary? Remember – this might vary by location, so if a school in London and a school in Newcastle have the same starting salaries, that probably isn't a good sign for the London school.
 
 A lot of schools will play with their numbers to spruce up their stats, so remember to ask exactly how they're calculating them.
 

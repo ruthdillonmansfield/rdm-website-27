@@ -52,7 +52,7 @@ In what follows, I will:
 
 As we have said, objects do not strictly exist.
 
-To elucidate, let me borrow an argument from Jonathan Schaffer which features in the fascinating book <a href="http://www.jonathanschaffer.org/grounds.pdf" target="_blank">_Metametaphysics_</a>. The argument was originally proposed contra Mereological Nihilism as a motivation for existential permissivism — treating non–fundamental objects as an ‘ontological free lunch'. Schaffer endorses a different kind of monism called priority monism.
+To elucidate, let me borrow an argument from Jonathan Schaffer which features in the fascinating book <a href="http://www.jonathanschaffer.org/grounds.pdf" target="_blank">_Metametaphysics_</a>. The argument was originally proposed contra Mereological Nihilism as a motivation for existential permissivism – treating non–fundamental objects as an ‘ontological free lunch'. Schaffer endorses a different kind of monism called priority monism.
 
 **Premise 1** My body has proper parts (e.g. my hands)
 

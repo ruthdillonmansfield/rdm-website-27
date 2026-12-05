@@ -213,9 +213,9 @@ _Fountain_ is an early example of how the relation between a potential work of a
 Prominent thinkers in the philosophy of art make some version of the argument that the relation of artwork to the institutions of the art world are not just necessary but sufficient for something to be art. I borrow an example from [Arthur Danto](https://www.jstor.org/stable/429082), who used Andy Warhol's "Brillo Boxes" to support his theory of art. Warhol's Brillo Boxes are visually indistinguishable from everyday Brillo soap pad boxes. Its status as "art" is determined entirely by a its relation to the _art world_, which includes artists, critics, collectors, institutions and more.
 
 :::figure
-![Brillo Boxes - Andy Warhol, 1969](./warhol-brillo.jpeg)
+![Brillo Boxes – Andy Warhol, 1969](./warhol-brillo.jpeg)
 
-Brillo Boxes - Andy Warhol, 1969 :credit[Credit:© <a href="https://www.flickr.com/photos/ian_e_abbott/48482560827">Ian Abbott</a> <a href="https://creativecommons.org/licenses/by-nc-sa/2.0/">CC BY-NC-SA 2.0</a>] :credit[Credit: © Ian Abbott]
+Brillo Boxes – Andy Warhol, 1969 :credit[Credit:© <a href="https://www.flickr.com/photos/ian_e_abbott/48482560827">Ian Abbott</a> <a href="https://creativecommons.org/licenses/by-nc-sa/2.0/">CC BY-NC-SA 2.0</a>] :credit[Credit: © Ian Abbott]
 :::
 
 On a separate note, controversies around artworks like _Fountain_ and _Brillo Boxes_ are clear examples of how artistic gatekeeping can shape (or fail to shape) what expression is considered art.

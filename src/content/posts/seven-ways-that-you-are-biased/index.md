@@ -21,7 +21,7 @@ rabbitHole:
 
 Over the summer, my colleague and I went to the InnovateHer Summit, a meeting of the InnovateHer network to discuss diversity and inclusion in tech. [InnovateHer](https://www.innovateher.co.uk) provide educational programmes for girls aged 12-16 to give them the confidence and skills they need to pursue a career in tech.
 
-Amy Lynch, the Head of Diversity & Inclusion at [ThoughtWorks](https://www.thoughtworks.com) was invited to speak on unconscious bias. We learned a few really important things, so I decided to do a bit of my own research, and in turn - since this is such a crucial topic - share it with our community.
+Amy Lynch, the Head of Diversity & Inclusion at [ThoughtWorks](https://www.thoughtworks.com) was invited to speak on unconscious bias. We learned a few really important things, so I decided to do a bit of my own research, and in turn – since this is such a crucial topic – share it with our community.
 
 ## We are all biased
 
@@ -33,7 +33,7 @@ But it can also tempt us to make incorrect and/or immoral assumptions which we o
 
 Luckily, being aware of our own bias helps us tackle this head on. Here are a few of the most important biases I've learned about.
 
-### 1 - Affinity Bias
+### 1 – Affinity Bias
 
 Affinity bias can be thought of as the "like me" effect.
 
@@ -43,7 +43,7 @@ Company's interview processes are usually hooked up to establish "cultural fit".
 
 The good news is that being conscious of affinity bias can make a big difference. When we understand that working with people with different life experiences and different opinions is a good thing, we can strive to be open to surrounding ourselves with people regardless of these things, and begin to truly value that different experience and different point of view.
 
-### 2 - Conformity Bias
+### 2 – Conformity Bias
 
 When we try to fit in with the people around us rather than use our own judgement or contribute our own ideas, we have conformity bias. Humans like harmony, they like following the herd, and often see it as a virtue worth silencing ourselves for, for fear of disrupting the status quo. This psychological default probably dates back from our hunter/gatherer ancestors, where working together meant survival.
 
@@ -57,7 +57,7 @@ Worse, that person might think that idea A is unethical, they might not say so f
 
 When it comes to hiring, this can have immediate effects. If you're on a panel, and the two other panel members want to hire one person, you'd be more likely to agree, even if you have a good reason to think another person is better for the job.
 
-### 3 - Attribution Bias
+### 3 – Attribution Bias
 
 We're often predisposed to attribute the behaviour of others to something that is personal to them, rather than something that is part of their situational reality. Meanwhile, when we succeed, we're predisposed to attribute our success to ourselves, whilst when we fail, we're more likely to attribute our failure to external factors.
 
@@ -67,7 +67,7 @@ For example, people are statistically more likely to think that women are less c
 
 It's incredibly important that we consider all of these factors. We must give credit wherever credit is due, and particularly when assessing situations where things go wrong, we must consider both internal and external factors on an individual basis and with a view to improve and learn, not to blame.
 
-### 4 - Dunning-Krueger Effect
+### 4 – Dunning-Krueger Effect
 
 ...Or in other words, "The more you know, the less you think you know".
 
@@ -79,7 +79,7 @@ The effect can also cause people to say they believe something is true when in f
 
 This is also the effect we see when managers are predisposed to assume that something outside of their field of expertise is more straightforward than it is.
 
-### 5 - Confirmation Bias
+### 5 – Confirmation Bias
 
 I read Prospect magazine. Prospect is [considered by Media Bias Fact Check](https://mediabiasfactcheck.com/prospect-magazine/) to have a slight lean to the centre-left. It's no coincidence, as I've always thought of myself as sitting around the centre-left on the political spectrum.
 
@@ -90,7 +90,7 @@ Another example? Ask a creationist and evolutionary biologist about the fossil r
 This can also make us predisposed to engage with people who believe the same things we do. This isn't good, especially in the workplace. As we've seen above, we can be most productive and most ethical when we consider a range of opinions.
 What's the best practice here, then? We must try to be honest about what we do or do not know, and highlight when we are presenting something we _believe_ is true rather than something that we _know_ is true. We must also make an effort to recognise this in other people, and find considerate ways to watch out for this behaviour when it has a chance of adversely affecting another person or a project.
 
-### 6 - "Beauty" Bias
+### 6 – "Beauty" Bias
 
 Generally, the more attractive you think somebody is, the more likely you are to think they are competent. Conversely, this can be considered a kind of discrimination against those that a given group deem less attractive.
 
@@ -100,7 +100,7 @@ That said, here's an interesting thing – women that are generally considered t
 
 Once we recognise this bias in ourselves, it's a relatively simple one to do something about. Be aware, and call ourselves out on it!
 
-### 7 - The Halo Effect & The Horns Effect
+### 7 – The Halo Effect & The Horns Effect
 
 These effects cause us to let one of somebody's traits overshadow their other traits. This could be either a good trait (halo) or a bad trait (horns). In other words, if you believe somebody has a negative trait, you're more likely to assume the worst about every aspect of them. Conversely, if you believe someone has a positive trait, you're likely to assume the best.
 

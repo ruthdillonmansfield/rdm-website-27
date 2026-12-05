@@ -44,11 +44,11 @@ Earth was born 9 billion years later, and a few more billion years after that, h
 
 But the conditions for life won't be there forever. In fact, there's probably only 100,000,000,000,000,000 years of viable life time. That sounds like rather a long time, but hold your horses...
 
-Eventually, the universe will fizzle out. The last stars will have died long ago, and their remains sucked into black holes. The work of the Second Law will be done - entropy will finally stop increasing, because everything will be maximally disordered. Nothing will happen, and nothing will continue to happen, forever. But that is going to take rather a long time indeed. In fact, it's going to take around 10, 000,000,000, 000,000,000, 000,000,000, 000,000,000, 000,000,000, 000,000,000, 000,000,000, 000,000,000, 000,000,000, 000,000,000, 000,000,000 years - give or take.
+Eventually, the universe will fizzle out. The last stars will have died long ago, and their remains sucked into black holes. The work of the Second Law will be done – entropy will finally stop increasing, because everything will be maximally disordered. Nothing will happen, and nothing will continue to happen, forever. But that is going to take rather a long time indeed. In fact, it's going to take around 10, 000,000,000, 000,000,000, 000,000,000, 000,000,000, 000,000,000, 000,000,000, 000,000,000, 000,000,000, 000,000,000, 000,000,000, 000,000,000 years – give or take.
 
 ## Visualising it
 
-So - going back to Professor Cox - what would that fraction of time that life is possible for look like on a timescale? Let's try and visualise that!
+So – going back to Professor Cox – what would that fraction of time that life is possible for look like on a timescale? Let's try and visualise that!
 
 Let's start with the part where life _is_ possible. We'll say that it's 1 cm long, and this represents the amount of time where life can exist. If Cox is right, then this 1cm section is one-thousandth of a billion billion billionth, billion billion billionth, billion billion billionth, of a per cent of the whole time line.
 
@@ -58,7 +58,7 @@ Or if you prefer: 0.000,000,000, 000,000,000, 000,000,000, 000,000,000, 000,000,
 
 Knowing that, we can work out the length of time in total.
 
-We would need a chart 1x10^83 cm long - or 1x10^81 m long - or 1 followed by 81 zeroes.
+We would need a chart 1x10^83 cm long – or 1x10^81 m long – or 1 followed by 81 zeroes.
 
 Or: 10,000,000,000, 000,000,000, 000,000,000, 000,000,000, 000,000,000, 000,000,000, 000,000,000, 000,000,000, 000,000,000! That's a lot of metres.
 
@@ -70,7 +70,7 @@ That's just 10, 000,000,000, 000,000,000, 000,000,000!
 
 Even if these numbers are a bit off because our science isn't perfect, or if my maths is a bit off because I haven't done powers since I was 14, a little shift either way won't make any difference, there is **no way** we are going to be drawing this graph..!
 
-Even if we say we're going to make the section representing "life possible" a fraction of a cm, it still isn't going to fit into the observable universe. We'd have to make divide the centimetre by 10, 52 times, in order to make the scale of the graph small enough to fit inside the observable universe (just..!) - and that is smaller than an atom (which is 1×10^−10), by quite a lot..! Not a very useful timescale, then...
+Even if we say we're going to make the section representing "life possible" a fraction of a cm, it still isn't going to fit into the observable universe. We'd have to make divide the centimetre by 10, 52 times, in order to make the scale of the graph small enough to fit inside the observable universe (just..!) – and that is smaller than an atom (which is 1×10^−10), by quite a lot..! Not a very useful timescale, then...
 
 ## Humbling facts
 
@@ -78,7 +78,7 @@ Spectacular stuff, isn't it?
 
 I'll finish up with a few of my favourite words from Professor Cox:
 
-_The most astonishing wonder of the Universe isn’t a star or a planet or a galaxy; it isn’t a thing at all — it’s a moment in time. And that time is now._
+_The most astonishing wonder of the Universe isn’t a star or a planet or a galaxy; it isn’t a thing at all – it’s a moment in time. And that time is now._
 
 _"Just as we, and all life on Earth, stand on this tiny speck adrift in infinite space, so life in the universe will only exist for a fleeting, bright instant in time. But that doesn’t make us insignificant, because we are the cosmos made concious. Life is the means by which the universe understands itself._
 

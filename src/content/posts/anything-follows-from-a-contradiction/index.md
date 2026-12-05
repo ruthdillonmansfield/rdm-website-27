@@ -28,7 +28,7 @@ A moon made of cheese. Triangles with five sides. Cats with ten legs. Time flowi
 
 This bizarre fact stems from a fundamental principle in formal logic known as the **Principle of Explosion**, also called _Ex Contradictione Quodlibet_ or _Ex Falso Quodlibet_. It’s foundational to classical logic (and other systems of logic), and vital for understanding how we argue, debate, and reason.
 
-I love formal logic (yes, I know — don’t worry — I have some other marginally less dry interests too..!) and Ex Contradictione Quodlibet is my favourite proof.
+I love formal logic (yes, I know  –  don’t worry  –  I have some other marginally less dry interests too..!) and Ex Contradictione Quodlibet is my favourite proof.
 
 What this proof shows us is that in classical logic, accepting a contradiction allows any statement to follow.
 

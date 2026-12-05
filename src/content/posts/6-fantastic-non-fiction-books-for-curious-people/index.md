@@ -21,31 +21,31 @@ The endeavour of discovery is a pure joy. Here are six books that have captured 
 
 ## Other Minds
 
-### Peter Godfrey Smith - 2018
+### Peter Godfrey Smith – 2018
 
-Godfrey Smith invites us into a world beneath the waves, where - contrary to what is widely known - intelligent life envolved _twice_.
+Godfrey Smith invites us into a world beneath the waves, where – contrary to what is widely known – intelligent life envolved _twice_.
 
-This other intelligent life - the octopus - may be the closest we ever come to meeting an alien. A philosopher by trade, he had studied octopuses for years beneath the waves before writing this book. Through this lens, he explores how consciousness, sentience and intelligence fit into our world, taking us back 3.8 billion years and examining the lesser-known evolutionary road to intelligence, with rigour and passion.
+This other intelligent life – the octopus – may be the closest we ever come to meeting an alien. A philosopher by trade, he had studied octopuses for years beneath the waves before writing this book. Through this lens, he explores how consciousness, sentience and intelligence fit into our world, taking us back 3.8 billion years and examining the lesser-known evolutionary road to intelligence, with rigour and passion.
 
-You've probably never wondered what it would be like to have almost independent bundles of neurons - mini-brains - in your legs, but you sure will after reading this..!
+You've probably never wondered what it would be like to have almost independent bundles of neurons – mini-brains – in your legs, but you sure will after reading this..!
 
 <img src="https://res.cloudinary.com/ruth-ng/image/upload/f_auto,q_auto,w_1400/v1560680510/20190616_110440-01.jpg" alt="Other Minds" loading="lazy" decoding="async">
 
 ## The World Without Us
 
-### Alan Weisman - 2007
+### Alan Weisman – 2007
 
 A beautiful yet haunting and meticulously researched thought experiment. This book is a total gem.
 
-What would happen if humanity simply disappeared? How long would it take for all trace of our triumphs - and mistakes - to fade away? Humans pump 13 million gallons of water out of the New York subway every day. In 36 hours, it floods completely. In 100 years, €1.5 billion Chernobyl's containment will begin to fall apart. But that will hardly matter, because by this time, 450 nuclear reactors will have gone into meltdown. Eventually, entire cities will turn to dust and the nature that survived will reclaim them for the planet. As for the 8 billion tonnes of plastic (as it is today, in 2019) that we have created - its legacy will last hundreds of thousands of years. But this speculative story about how nature would reconquer the planet is nevertheless resplendent and beautiful, and has pride of place on my bookshelf!
+What would happen if humanity simply disappeared? How long would it take for all trace of our triumphs – and mistakes – to fade away? Humans pump 13 million gallons of water out of the New York subway every day. In 36 hours, it floods completely. In 100 years, €1.5 billion Chernobyl's containment will begin to fall apart. But that will hardly matter, because by this time, 450 nuclear reactors will have gone into meltdown. Eventually, entire cities will turn to dust and the nature that survived will reclaim them for the planet. As for the 8 billion tonnes of plastic (as it is today, in 2019) that we have created – its legacy will last hundreds of thousands of years. But this speculative story about how nature would reconquer the planet is nevertheless resplendent and beautiful, and has pride of place on my bookshelf!
 
-Weisman does all this without judgement - he simply - very prosaically - presents research. It is the conclusions, not the author, that really puts humanity in its place.
+Weisman does all this without judgement – he simply – very prosaically – presents research. It is the conclusions, not the author, that really puts humanity in its place.
 
 <img src="https://res.cloudinary.com/ruth-ng/image/upload/f_auto,q_auto,w_1400/v1560680518/20190616_110142-02.jpg" alt="The World Without Us by Alan Weisman" loading="lazy" decoding="async">
 
 ## Factfulness
 
-### Hans Rosling - 2018
+### Hans Rosling – 2018
 
 The late Hans Rosling was deeply passionate about helping people think clearly about the way the world is.
 
@@ -59,13 +59,13 @@ Bill Gates said that this was one of the most important books he'd ever read, an
 
 ## Our Mathematical Universe
 
-### Max Tegmark - 2014
+### Max Tegmark – 2014
 
 Enthralling! Max Tegmark, a professor of physics at MIT, is my favourite physicist. He describes his approach to his work as a "Jekyll/Hyde strategy": writing respectable, mainstream papers during the day, but indulging in "wacky" papers on the ultimate nature of reality by night.
 
-I was never happy with the common interpretation of Schroedinger's wave equation. How could it be that the particle only "decides" what/where it is when observed? That struck me as nonsense. That's what drew me to this book in particular, because Tegmark feels the same way - and has a more satisfying, if gargantuan, solution.
+I was never happy with the common interpretation of Schroedinger's wave equation. How could it be that the particle only "decides" what/where it is when observed? That struck me as nonsense. That's what drew me to this book in particular, because Tegmark feels the same way – and has a more satisfying, if gargantuan, solution.
 
-The path to his eventual conclusion is tantalising, with Jekyll taking us on a gentle route through established science - our immediate cosmic environment with subatomic interludes - before transforming into Hyde and showing us beyond the boundaries of the visible universe and towards the more wildly speculative. The expanses beyond range from other universes with entirely different laws of physics to a quantum multiverse to answer the Schroedinger problem. Finally Tegmark comes to the crux of his Pythagorean thesis: physical reality is made of maths. All that there is can be reduced to gigantic mathematical patterns.
+The path to his eventual conclusion is tantalising, with Jekyll taking us on a gentle route through established science – our immediate cosmic environment with subatomic interludes – before transforming into Hyde and showing us beyond the boundaries of the visible universe and towards the more wildly speculative. The expanses beyond range from other universes with entirely different laws of physics to a quantum multiverse to answer the Schroedinger problem. Finally Tegmark comes to the crux of his Pythagorean thesis: physical reality is made of maths. All that there is can be reduced to gigantic mathematical patterns.
 
 I don't happen to agree, but that doesn't stop this being one of my favourite books of all time.
 
@@ -73,19 +73,19 @@ I don't happen to agree, but that doesn't stop this being one of my favourite bo
 
 ## Sapiens
 
-### Yuval Noah Harari - 2015
+### Yuval Noah Harari – 2015
 
 It's already a classic, and it deserves to be.
 
 Gripping from start to finish, I found myself laughing out loud frequently while consuming this somewhat sobering yet hopeful book. Harari takes us back to the cognitive revolution some 70,000 years ago right up to the present day and beyond, with an exploration of posthumanity, into which he delves in his later book Homo Deus (this was, admittedly, my least favourite part).
 
-Although slightly prone to sweeping statements and a touch of sensationalism at moments, it does not detract from the experience of reading a book that really puts things into perspective. I felt it was just as good as everybody promised - probably better.
+Although slightly prone to sweeping statements and a touch of sensationalism at moments, it does not detract from the experience of reading a book that really puts things into perspective. I felt it was just as good as everybody promised – probably better.
 
 <img src="https://res.cloudinary.com/ruth-ng/image/upload/f_auto,q_auto,w_1400/v1560680501/20190616_110333-01.jpg" alt="Sapiens" loading="lazy" decoding="async">
 
 ## What We Cannot Know
 
-### Marcus du Sautoy - 2016
+### Marcus du Sautoy – 2016
 
 Where is the boundary past which our curiosity can never take us?
 

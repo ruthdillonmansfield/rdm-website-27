@@ -22,7 +22,7 @@ You're trying to solve a coding problem. After writing a few lines, you decide t
 
 That's how I used to feel about error messages. In fact, that's how most people feel about them to start with.
 
-This blog post is for anyone who is getting started with coding — especially JavaScript — and who (like most people) find error messages scary!
+This blog post is for anyone who is getting started with coding – especially JavaScript – and who (like most people) find error messages scary!
 
 ## Red is beautiful
 
@@ -30,13 +30,13 @@ Error messages are your friends. They are there to tell you what is wrong, where
 
 It's when your code doesn't work and you don't get an error message that you're really in trouble...
 
-Successful developers see error messages all the time. Seeing, understanding and subsequently solving errors are part of the life cycle of writing code. This process is one all developers must master over time. It's sometimes scary for beginners — and that is normal!
+Successful developers see error messages all the time. Seeing, understanding and subsequently solving errors are part of the life cycle of writing code. This process is one all developers must master over time. It's sometimes scary for beginners – and that is normal!
 
 ## How to use error messages to fix your code
 
 We'll step through a few examples later, but first, let's look through the theory. Whenever you get an error message...
 
-1. **Don't panic!** Do not delete all your code! I so often see people delete all the great code they've already written — there might only be a tiny thing that's stopping it working. I know it's tempting (I used to do this all the time!) but keep calm and...
+1. **Don't panic!** Do not delete all your code! I so often see people delete all the great code they've already written – there might only be a tiny thing that's stopping it working. I know it's tempting (I used to do this all the time!) but keep calm and...
 
 2. **Read the error!** Does it tell you what the problem is? If not...
 
@@ -52,7 +52,7 @@ We'll step through a few examples later, but first, let's look through the theor
 
 ### 1. An example: Syntax Errors
 
-For this blog, we'll be writing our functions in JavaScript — but the principles are similar in the other programming languages, too.
+For this blog, we'll be writing our functions in JavaScript – but the principles are similar in the other programming languages, too.
 
 Let's start with one of the most common types of errors for people just starting out with JavaScript. Imagine that we're writing a function <code>multiply</code> that multiplies two numbers together. We write the following:
 
@@ -84,7 +84,7 @@ Let's look at another common error...
 
 ### 2. The Reference Error
 
-Let's imagine we're writing a function <code>reverseNumber</code> that takes a number (for example, 123), and reverses it (321). We're not trying to write the most efficient or shortest solution right now — we just want to get it working. Our code looks like this:
+Let's imagine we're writing a function <code>reverseNumber</code> that takes a number (for example, 123), and reverses it (321). We're not trying to write the most efficient or shortest solution right now – we just want to get it working. Our code looks like this:
 
 <img src="https://res.cloudinary.com/ruth-ng/image/upload/f_auto,q_auto,w_1400/v1538323103/errors21.png" alt="Code 3" loading="lazy" decoding="async">
 
@@ -96,15 +96,15 @@ Let's do just what we did before, and break it down!
 
 <img src="https://res.cloudinary.com/ruth-ng/image/upload/f_auto,q_auto,w_1400/v1538323197/befriending-errors-3.png" alt="Error message 4" loading="lazy" decoding="async">
 
-So, first — what line is the erroneous code on? That's at the top — 4!
+So, first – what line is the erroneous code on? That's at the top – 4!
 
-Second — what kind of error is it? It's a <code>ReferenceError</code>! In plain English, a reference error means you've tried to name something that doesn't exist.
+Second – what kind of error is it? It's a <code>ReferenceError</code>! In plain English, a reference error means you've tried to name something that doesn't exist.
 
-Finally — what other information does the error give us? Well, the error shows us the section of code that is causing the error to be thrown, and tells us that <code>reversednumber is not defined</code>.
+Finally – what other information does the error give us? Well, the error shows us the section of code that is causing the error to be thrown, and tells us that <code>reversednumber is not defined</code>.
 
 What?! But we defined it on the line above!
 
-When I was learning to code, I learned a very important lesson: the code is almost never the problem — you, the human, are the problem. It never lies! So reversednumber is really not defined.
+When I was learning to code, I learned a very important lesson: the code is almost never the problem – you, the human, are the problem. It never lies! So reversednumber is really not defined.
 
 Look closely? I'm kicking myself! I defined my variable as <code>reversedNumber</code>, in camel casing with a capital N.
 
@@ -130,7 +130,7 @@ If we run this code, we get this error:
 
 When you're using a feature of the language that you're not 100% confident with, and an error is thrown, it is always worth reading the documentation. Often, they will give you an idea of what might be wrong!
 
-Before we break this down together, have a go yourself — what do you think is wrong here? Here are some clues...
+Before we break this down together, have a go yourself – what do you think is wrong here? Here are some clues...
 
 1. [Read the documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map) for the <code>.map()</code> method. Is there something jumping out at you?
 
@@ -138,9 +138,9 @@ Before we break this down together, have a go yourself — what do you think is 
 
 <img src="https://res.cloudinary.com/ruth-ng/image/upload/f_auto,q_auto,w_1400/v1538323525/dev-thinking.jpg" alt="Dev thinking" loading="lazy" decoding="async">
 
-Well — <code>.map()</code> is an array method! But we're trying to use it on a string. That's not going to work.
+Well – <code>.map()</code> is an array method! But we're trying to use it on a string. That's not going to work.
 
-So then we think — how can we turn the string into an array? If you don't know, you might Google it. If you've come across this problem before, you might know there's a method called <code>[.split()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/split)</code> that would be helpful here.
+So then we think – how can we turn the string into an array? If you don't know, you might Google it. If you've come across this problem before, you might know there's a method called <code>[.split()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/split)</code> that would be helpful here.
 
 Of course, we still want to return a string, so we would need to <code>[.join()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/join)</code> it at the end.
 
@@ -150,7 +150,7 @@ The code looks like this:
 
 Errors are your best friend when you're writing code. Whilst the examples above all throw pure JavaScript errors, you'll likely see all kinds of errors, and they will all look different. However in most cases, there's a way to work it out!
 
-Remember: when you see an error, don't panic. The more you code, the more you'll find errors helpful — eventually, they'll become your best friend!
+Remember: when you see an error, don't panic. The more you code, the more you'll find errors helpful – eventually, they'll become your best friend!
 
 ### Coding course for beginners
 

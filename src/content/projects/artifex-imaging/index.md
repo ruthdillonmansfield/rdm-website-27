@@ -14,16 +14,16 @@ tags:
 - Google Sheets API
 - Nodemailer
 cover: ./artifex-desktop-home.jpg
-coverAlt: The Artifex home page, with the original sunset artwork behind the headline "Your artwork, captured exactly as it is."
+coverAlt: Home page
 screenshots:
   - src: ./artifex-desktop-pricing.jpg
-    alt: 'The pricing page, with imaging prices and a price calculator'
+    alt: 'Pricing page'
   - src: ./artifex-desktop-contact.jpg
-    alt: 'The contact page, with a short enquiry form'
+    alt: 'Contact page'
   - src: ./artifex-mobile-home.jpg
-    alt: 'The home page on a phone'
+    alt: 'Home page on mobile'
   - src: ./artifex-mobile-pricing.jpg
-    alt: 'The pricing page on a phone'
+    alt: 'Pricing page on mobile'
 ---
 
 Artifex was a mobile art imaging business, and I built its website back in 2019.

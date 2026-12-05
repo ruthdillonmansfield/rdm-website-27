@@ -72,7 +72,7 @@ Imagine we're SEMrush. A potential customer starts researching SEO tools. Google
 AI overview on Google's SERP for "best SEO tools"
 :::
 
-_“But they haven’t clicked yet!”_ The reality is, they don’t need to — the trust transfer has already happened. We (SEMrush) are now a frontrunner in the potential customer's mind. Every touchpoint from the AI snippet to the landing page is warmer because E-E-A-T shaped the journey.
+_“But they haven’t clicked yet!”_ The reality is, they don’t need to – the trust transfer has already happened. We (SEMrush) are now a frontrunner in the potential customer's mind. Every touchpoint from the AI snippet to the landing page is warmer because E-E-A-T shaped the journey.
 
 Obviously, the funnel isn’t linear. Users bounce between problems and questions. E-E-A-T keeps us visible across that messy journey, so we don’t fall out of consideration.
 
@@ -139,9 +139,9 @@ It multiplies the effectiveness of everything else – a growth lever. And the 
 
 ## That's it.
 
-E-E-A-T gives us the right lens to capitalise on the expertise and experiences we already have. When used as trust architecture, it scaffolds a strategy that gets us in front of potential customers — and trusted — before they even click.
+E-E-A-T gives us the right lens to capitalise on the expertise and experiences we already have. When used as trust architecture, it scaffolds a strategy that gets us in front of potential customers – and trusted – before they even click.
 
 That makes E-E-A-T a growth lever powered by a loop: proof creates visibility, visibility creates warmer demand, warmer demand creates more proof.
 
-And in doing so, it gives us the best chance of showing up across every surface — SEO, AEO, GEO — without feeling like we have to choose.
+And in doing so, it gives us the best chance of showing up across every surface – SEO, AEO, GEO – without feeling like we have to choose.
 

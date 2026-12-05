@@ -10,17 +10,17 @@ tags:
 - Mocha/Chai
 - Firebase
 cover: ./connect4.png
-coverAlt: Retro Games screenshot
+coverAlt: Connect Four
 url: https://retro-games-a1e08.firebaseapp.com
 screenshots:
   - src: ./retrogames-home.png
-    alt: 'The Retro Games home screen'
+    alt: 'Home screen'
   - src: ./retrogames-noughts-crosses.png
     alt: 'Noughts and Crosses'
   - src: ./retrogames-hangman1.png
-    alt: 'Hangman, mid-game'
+    alt: 'Hangman'
   - src: ./retrogames-hangman2.png
-    alt: 'Hangman, starting a new word'
+    alt: 'Hangman, new word'
   - src: ./retrogames-connect4.png
     alt: 'Connect Four'
 ---

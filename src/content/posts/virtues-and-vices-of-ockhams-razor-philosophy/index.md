@@ -84,7 +84,7 @@ _Further Reading_
 
 [Quantitative Parsimony – Daniel Nolan](https://www.jstor.org/stable/688066?seq=1)
 
-[What Not to Multiply without Necessity - Jonathan Schaffer](http://www.jonathanschaffer.org/laser.pdf)
+[What Not to Multiply without Necessity – Jonathan Schaffer](http://www.jonathanschaffer.org/laser.pdf)
 
 [Do Not Revise Ockham's Razor Without Necessity – Sam Baron and Jonathan Tallant](http://eprints.nottingham.ac.uk/35006/1/Do%20not%20revise%20Ockhams%20razor%20Accepted.pdf)
 

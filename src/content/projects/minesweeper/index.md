@@ -10,20 +10,20 @@ tags:
 - Mocha/Chai
 - CSS
 cover: ./game.png
-coverAlt: Minesweeper screenshot
+coverAlt: Original version
 url: https://minesweeper-rdm.vercel.app/
 repo: https://github.com/ruthdillonmansfield/minesweeper
 screenshots:
   - src: ./ms-setup.png
-    alt: 'The home screen, with grid size and difficulty settings'
+    alt: 'Home screen'
   - src: ./ms-play.png
-    alt: 'A game in progress'
+    alt: 'Game in progress'
   - src: ./ms-win.png
-    alt: 'A won game'
+    alt: 'Won'
   - src: ./ms-lose.png
-    alt: 'A lost game, with the mines revealed'
+    alt: 'Lost'
   - src: ./ms-mob.png
-    alt: 'Minesweeper on a phone'
+    alt: 'On mobile'
 ---
 
 I loved this game as a kid!

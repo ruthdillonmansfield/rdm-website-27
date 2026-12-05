@@ -11,19 +11,19 @@ tags:
 - CSS
 - Styled-Components
 cover: ./game.png
-coverAlt: Battleships screenshot
+coverAlt: Game in progress
 url: https://battleships-rdm.netlify.app
 repo: https://github.com/ruthdillonmansfield/battleships2
 screenshots:
   - src: ./battleships-setup.png
-    alt: 'Setting up a game: choosing the ocean size and which ships to play with'
+    alt: 'Game setup'
   - src: ./battleships-gamesmall.png
-    alt: 'A game in progress on a smaller board'
+    alt: 'Smaller board'
   - src: ./battleships-mob.png
-    alt: 'Battleships on a phone'
+    alt: 'On mobile'
 ---
 
-I really wanted to bring one of my favourite childhood games to life on the screen after building Minesweeper. It was a big challenge considering how to generate a grid and automatically place the boats onto the grid, and then write a script to allow the human to play the computer. It was even more of a challenge writing a programme that sometimes wins - which it sometimes does!
+I really wanted to bring one of my favourite childhood games to life on the screen after building Minesweeper. It was a big challenge considering how to generate a grid and automatically place the boats onto the grid, and then write a script to allow the human to play the computer. It was even more of a challenge writing a programme that sometimes wins – which it sometimes does!
 
 My goal is to carry on working on this and try to get the computer to win almost half of the time...
 

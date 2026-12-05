@@ -20,8 +20,8 @@ export const TOPICS = {
   Tech: { slug: 'tech', color: '#4A585D', tint: '#E9EEEF' },
   // listed: false keeps the page and its posts live, but leaves it out of the category chips
   Equality: { slug: 'equality', color: '#1E6B5C', tint: '#E2F2EC', listed: false },
-  Careers: { slug: 'careers', color: '#5B3F72', tint: '#EEE8F3' },
-  General: { slug: 'general', color: '#5E6E74', tint: '#F0F3F2' },
+  Careers: { slug: 'careers', color: '#5B3F72', tint: '#EEE8F3', listed: false },
+  General: { slug: 'general', color: '#5E6E74', tint: '#F0F3F2', listed: false },
 } as const;
 export type Topic = keyof typeof TOPICS;
 

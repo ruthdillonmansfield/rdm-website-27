@@ -14,7 +14,7 @@ const cd = cardDate(post);
 <a href={`/posts/${d.slug}/`} class:list={['post', cls]} data-topic={d.topic}>
 {d.cover
   ? <Image class="pic" src={d.cover} alt="" widths={[360, 540, 720]} sizes={sizes} loading={eager ? 'eager' : 'lazy'} style="width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 10px; display: block" />
-  : <div class="pic" style={`aspect-ratio: 16 / 10; border-radius: 10px; background: ${t.tint}; display: flex; align-items: flex-end; padding: 22px`}><span style={`font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 26px; line-height: 1.15; letter-spacing: -0.02em; color: ${t.color}`}>{d.title}</span></div>}
+  : <div class="pic" style={`aspect-ratio: 16 / 10; border-radius: 10px; background: ${t.tint}; display: flex; align-items: flex-end; padding: 22px`}><span style={`font-family: 'Fraunces', 'Fraunces fallback', Georgia, serif; font-weight: 600; font-size: 26px; line-height: 1.15; letter-spacing: -0.02em; color: ${t.color}`}>{d.title}</span></div>}
 <Tag topic={d.topic} small />
 {showTitle && <h3 style="margin: 0; font-size: 23px; line-height: 1.22">{d.title}</h3>}
 <p style="margin: 0; font-size: 16px; line-height: 1.5; color: #3d474b">{d.description}</p>

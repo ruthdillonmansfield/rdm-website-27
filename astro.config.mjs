@@ -19,7 +19,7 @@ for (const dir of readdirSync('./src/content/posts')) {
 export default defineConfig({
   site: 'https://ruth-dm.co.uk',
   trailingSlash: 'always',
-  build: { format: 'directory' },
+  build: { format: 'directory', inlineStylesheets: 'always' },
   image: { domains: ['res.cloudinary.com'] },
   markdown: {
     processor: unified({ remarkPlugins: [remarkDirective, remarkBlocks] }),

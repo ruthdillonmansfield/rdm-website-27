@@ -53,7 +53,7 @@ const jsonLd = [{
 {posts.map((p, i) => <div data-tags={JSON.stringify(p.data.tags)} style="display: contents"><PostCard post={p} eager={i < 3} /></div>)}
 </div>
 <div style="margin-top: 64px; background: #F3F7F0; border-radius: 22px; padding: 28px 32px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
-<div><div style="font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 24px">Fancy a different rabbit hole?</div><p style="margin: 6px 0 0; font-size: 16px; color: #3d474b">There's plenty more in my corner of curiosity.</p></div>
+<div><div style="font-family: 'Fraunces', 'Fraunces fallback', Georgia, serif; font-weight: 600; font-size: 24px">Fancy a different rabbit hole?</div><p style="margin: 6px 0 0; font-size: 16px; color: #3d474b">There's plenty more in my corner of curiosity.</p></div>
 <div style="display: flex; gap: 8px; flex-wrap: wrap">{others.map((o) => <a href={`/categories/${TOPICS[o].slug}/`} class="chip" style="text-decoration: none; display: inline-flex; align-items: center">{o}</a>)}<a href="/posts/" class="chip chip-on" style="text-decoration: none; display: inline-flex; align-items: center">All posts</a></div>
 </div>
 </div>

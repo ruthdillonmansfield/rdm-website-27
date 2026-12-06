@@ -64,6 +64,7 @@ const jsonLd = [
   tags={d.tags}
   jsonLd={jsonLd}
   current="writing"
+  ads
 >
 <RidgeHero post>
 <div style="max-width: 680px; display: flex; flex-direction: column; align-items: flex-start; gap: 24px">
@@ -78,7 +79,7 @@ const jsonLd = [
 <article>
 <div class="rail grid" style="margin-top: 8px">
 <div class="t-read" style="grid-column: 1 / span 8">
-<p style="margin: 0 0 20px; font-family: 'Fraunces', Georgia, serif; font-size: 26px; line-height: 1.4; font-weight: 500; letter-spacing: -0.01em; color: #2B1630">{d.description}</p>
+<p style="margin: 0 0 20px; font-family: 'Fraunces', 'Fraunces fallback', Georgia, serif; font-size: 26px; line-height: 1.4; font-weight: 500; letter-spacing: -0.01em; color: #2B1630">{d.description}</p>
 {d.tags.length > 0 && <div style="display: flex; gap: 8px; flex-wrap: wrap">{d.tags.map((tag) => <span style="font-size: 13px; font-weight: 600; color: #4A585D; border: 1.5px solid #d3ddd8; border-radius: 999px; padding: 3px 10px">{tag}</span>)}</div>}
 </div>
 </div>
@@ -102,7 +103,7 @@ const jsonLd = [
 <div class="rail grid" style="margin-top: 64px">
 <div class="t-read" style="grid-column: 1 / span 8; display: flex; gap: 20px; align-items: flex-start; border-top: 1.5px solid #e1e8e5; border-bottom: 1.5px solid #e1e8e5; padding: 28px 0">
 <Image src={avatar} alt="" width={72} height={72} densities={[1, 2]} style="width: 72px; height: 72px; border-radius: 50%; flex: none" />
-<div><div style="font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 22px">Written by Ruth</div><p style="margin: 6px 0 0; font-size: 17px; line-height: 1.6; color: #3d474b">I help tech start-ups and scale-ups grow, and write about whatever I can't stop thinking about. Yes, I am a nerd. <a href="/about/">More about me</a></p></div>
+<div><div style="font-family: 'Fraunces', 'Fraunces fallback', Georgia, serif; font-weight: 600; font-size: 22px">Written by Ruth</div><p style="margin: 6px 0 0; font-size: 17px; line-height: 1.6; color: #3d474b">I help tech start-ups and scale-ups grow, and write about whatever I can't stop thinking about. Yes, I am a nerd. <a href="/about/">More about me</a></p></div>
 </div>
 </div>
 </article>
@@ -110,7 +111,7 @@ const jsonLd = [
 <div class="rail">
 <h2 style="margin: 0 0 32px; font-size: 40px">Fall down another rabbit hole</h2>
 <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 32px">
-{more.map((m) => <div style="display: flex; flex-direction: column; gap: 14px"><p style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-style: italic; font-size: 19px; color: #5E6E74">{m.label}</p><PostCard post={m.post} /></div>)}
+{more.map((m) => <div style="display: flex; flex-direction: column; gap: 14px"><p style="margin: 0; font-family: 'Fraunces', 'Fraunces fallback', Georgia, serif; font-style: italic; font-size: 19px; color: #5E6E74">{m.label}</p><PostCard post={m.post} /></div>)}
 </div>
 </div>
 </section>

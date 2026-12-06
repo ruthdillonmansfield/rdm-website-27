@@ -22,11 +22,12 @@ interface Props {
   current?: string;
   footer?: boolean;
   headerDark?: boolean;
+  ads?: boolean; // load AdSense (posts only, where the ad slot is)
 }
 const {
   title, description, path = Astro.url.pathname, canonical, image = '/og/default.png', imageAlt,
   type = 'website', published, modified, section, tags = [], jsonLd = [], noindex = false,
-  current, footer = true, headerDark = false,
+  current, footer = true, headerDark = false, ads = false,
 } = Astro.props;
 // Only the real site gets indexed and tracked. Staging and deploy previews are noindexed and untracked.
 const isLive = process.env.CONTEXT === 'production' && (process.env.URL || '').includes('ruth-dm.co.uk');
@@ -38,6 +39,13 @@ const consent = `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer
 gtag('consent','default',{analytics_storage:'granted',ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',functionality_storage:'granted',security_storage:'granted'});
 gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',region:${JSON.stringify(consentRegions)},wait_for_update:500});
 gtag('js',new Date());gtag('config','${SITE.ga4}',{anonymize_ip:true});`;
+// Analytics and AdSense load once the page has drawn and the browser is idle, so they don't slow the first paint.
+// AdSense (which also shows the consent message) loads only on posts, or when someone opens "Cookie settings".
+const thirdParty = `(function(){function add(src,cross){var s=document.createElement('script');s.async=true;s.src=src;if(cross)s.crossOrigin='anonymous';document.head.appendChild(s)}
+var adsLoaded=false;window.__loadAds=function(){if(adsLoaded)return;adsLoaded=true;add('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${SITE.adsenseClient}',true)};
+function go(){add('https://www.googletagmanager.com/gtag/js?id=${SITE.ga4}');${ads ? 'window.__loadAds();' : ''}}
+function idle(){'requestIdleCallback' in window?requestIdleCallback(go,{timeout:2000}):setTimeout(go,1)}
+document.readyState==='complete'?idle():addEventListener('load',idle,{once:true})})();`;
 ---
 <!doctype html>
 <html lang="en-GB">
@@ -77,8 +85,7 @@ gtag('js',new Date());gtag('config','${SITE.ga4}',{anonymize_ip:true});`;
 <meta name="google-adsense-account" content={SITE.adsenseClient} />
 {jsonLd.map((d) => <script type="application/ld+json" set:html={JSON.stringify(d)} />)}
 {isLive && <script is:inline set:html={consent} />}
-{isLive && <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${SITE.ga4}`}></script>}
-{isLive && <script is:inline async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${SITE.adsenseClient}`} crossorigin="anonymous"></script>}
+{isLive && <script is:inline set:html={thirdParty} />}
 </head>
 <body>
 <div class="page">
@@ -122,6 +129,7 @@ gtag('js',new Date());gtag('config','${SITE.ga4}',{anonymize_ip:true});`;
   // Reopen Google's consent message ("Cookie settings" links)
   document.querySelectorAll('[data-cookie-settings]').forEach((b) => b.addEventListener('click', () => {
     const w = window as any;
+    w.__loadAds?.();
     w.googlefc = w.googlefc || {};
     w.googlefc.callbackQueue = w.googlefc.callbackQueue || [];
     w.googlefc.callbackQueue.push(() => w.googlefc.showRevocationMessage?.());

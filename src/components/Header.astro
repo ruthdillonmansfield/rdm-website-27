@@ -14,7 +14,7 @@ const ink = onDark ? '#fff' : '#1d2326';
 <div class="rail" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding-top: 20px; padding-bottom: 20px">
 <a href="/" aria-label="Ruth Dillon-Mansfield, home" style={`display: flex; align-items: center; gap: 12px; text-decoration: none; color: ${ink}`}>
 <Image src={avatar} alt="" width={44} height={44} densities={[1, 2, 3]} loading="eager" style="width: 44px; height: 44px; border-radius: 50%; display: block; box-shadow: 0 0 0 3px rgba(255,255,255,0.7)" />
-<span class="wm" aria-hidden="true" style="font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 19px; letter-spacing: -0.01em">Ruth Dillon-Mansfield</span>
+<span class="wm" aria-hidden="true" style="font-family: 'Fraunces', 'Fraunces fallback', Georgia, serif; font-weight: 600; font-size: 19px; letter-spacing: -0.01em">Ruth Dillon-Mansfield</span>
 </a>
 <nav aria-label="Main" class="nav" style="display: flex; gap: 28px; flex-wrap: wrap; font-weight: 600; font-size: 16px">
 {nav.map((n) => n.key === current

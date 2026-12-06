@@ -4,28 +4,19 @@
 <radialGradient id="rglow"><stop offset="0" stop-color="#FFF6C8" stop-opacity="0.9"></stop><stop offset="1" stop-color="#FFF6C8" stop-opacity="0"></stop></radialGradient>
 <linearGradient id="rlake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A9D8F"></stop><stop offset="1" stop-color="#1B6E66"></stop></linearGradient>
 <linearGradient id="rmelt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"></stop><stop offset="0.3" stop-color="#fff" stop-opacity="0.25"></stop><stop offset="0.58" stop-color="#fff" stop-opacity="0.72"></stop><stop offset="0.74" stop-color="#fff" stop-opacity="0.93"></stop><stop offset="0.86" stop-color="#fff"></stop><stop offset="1" stop-color="#fff"></stop></linearGradient>
+<linearGradient id="rlight" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFB49A"></stop><stop offset="0.6" stop-color="#FFD9B0"></stop><stop offset="1" stop-color="#FFF3D8"></stop></linearGradient>
 <clipPath id="rabove"><rect x="-800" width="3040" height="360"></rect></clipPath><clipPath id="rbelow"><rect x="-800" y="360" width="3040" height="160"></rect></clipPath>
 </defs>
-<g clip-path="url(#rabove)"><rect x="-800" width="3040" height="360" fill="url(#rsky)"></rect><circle cx="1120" cy="250" r="190" fill="url(#rglow)"></circle><circle cx="1120" cy="250" r="44" fill="#FFF6C8"></circle>
-<polygon points="700,360 840,250 840,360" fill="#AEDBD3"></polygon><polygon points="840,250 980,360 840,360" fill="#D3EEE8"></polygon>
-<polygon points="900,360 1040,232 1040,360" fill="#AEDBD3"></polygon><polygon points="1040,232 1180,360 1040,360" fill="#D3EEE8"></polygon>
-<polygon points="820,360 1000,170 1000,360" fill="#62B5AE"></polygon><polygon points="1000,170 1180,360 1000,360" fill="#9BD8CF"></polygon>
-<polygon points="1060,360 1240,200 1240,360" fill="#9BD8CF"></polygon><polygon points="1240,200 1420,360 1240,360" fill="#62B5AE"></polygon>
-<polygon points="930,360 1340,140 1340,360" fill="#33CCAA"></polygon><polygon points="1340,140 1700,360 1340,360" fill="#1C9F90"></polygon></g>
+<g clip-path="url(#rabove)"><rect x="-800" width="3040" height="360" fill="url(#rsky)"></rect><rect x="-800" width="3040" height="360" fill="url(#rlight)" style="opacity: calc(var(--q, 0) * 0.8)"></rect><g class="r-sun" style="transform: translateY(calc(var(--q, 0) * -140px))"><circle cx="1120" cy="250" r="190" style="transform-box: fill-box; transform-origin: center; transform: scale(calc(1 + 0.35 * var(--q, 0)))" fill="url(#rglow)"></circle><circle cx="1120" cy="250" r="44" fill="#FFF6C8"></circle></g>
+<g style="transform-box: view-box; transform-origin: 720px 360px; transform: scale(calc(1 + 0.05 * (var(--q, 0) - 0.2)))"><polygon points="700,360 840,250 840,360" fill="#AEDBD3"></polygon><polygon points="840,250 980,360 840,360" fill="#D3EEE8"></polygon><polygon points="900,360 1040,232 1040,360" fill="#AEDBD3"></polygon><polygon points="1040,232 1180,360 1040,360" fill="#D3EEE8"></polygon></g>
+<g style="transform-box: view-box; transform-origin: 720px 360px; transform: scale(calc(1 + 0.18 * (var(--q, 0) - 0.2)))"><polygon points="820,360 1000,170 1000,360" fill="#62B5AE"></polygon><polygon points="1000,170 1180,360 1000,360" fill="#9BD8CF"></polygon><polygon points="1060,360 1240,200 1240,360" fill="#9BD8CF"></polygon><polygon points="1240,200 1420,360 1240,360" fill="#62B5AE"></polygon></g>
+<g style="transform-box: view-box; transform-origin: 720px 360px; transform: scale(calc(1 + 0.45 * (var(--q, 0) - 0.2)))"><polygon points="930,360 1340,140 1340,360" fill="#33CCAA"></polygon><polygon points="1340,140 1700,360 1340,360" fill="#1C9F90"></polygon></g></g>
 <g clip-path="url(#rbelow)"><rect x="-800" y="360" width="3040" height="160" fill="url(#rlake)"></rect>
 <g opacity="0.38" transform="translate(0,720) scale(1,-1)">
-<circle cx="1120" cy="250" r="190" fill="url(#rglow)"></circle>
-<circle cx="1120" cy="250" r="44" fill="#FFF6C8"></circle>
-<polygon points="700,360 840,250 840,360" fill="#AEDBD3"></polygon>
-<polygon points="840,250 980,360 840,360" fill="#D3EEE8"></polygon>
-<polygon points="900,360 1040,232 1040,360" fill="#AEDBD3"></polygon>
-<polygon points="1040,232 1180,360 1040,360" fill="#D3EEE8"></polygon>
-<polygon points="820,360 1000,170 1000,360" fill="#62B5AE"></polygon>
-<polygon points="1000,170 1180,360 1000,360" fill="#9BD8CF"></polygon>
-<polygon points="1060,360 1240,200 1240,360" fill="#9BD8CF"></polygon>
-<polygon points="1240,200 1420,360 1240,360" fill="#62B5AE"></polygon>
-<polygon points="930,360 1340,140 1340,360" fill="#33CCAA"></polygon>
-<polygon points="1340,140 1700,360 1340,360" fill="#1C9F90"></polygon>
+<g class="r-sun" style="transform: translateY(calc(var(--q, 0) * -140px))"><circle cx="1120" cy="250" r="190" style="transform-box: fill-box; transform-origin: center; transform: scale(calc(1 + 0.35 * var(--q, 0)))" fill="url(#rglow)"></circle><circle cx="1120" cy="250" r="44" fill="#FFF6C8"></circle></g>
+<g style="transform-box: view-box; transform-origin: 720px 360px; transform: scale(calc(1 + 0.05 * (var(--q, 0) - 0.2)))"><polygon points="700,360 840,250 840,360" fill="#AEDBD3"></polygon><polygon points="840,250 980,360 840,360" fill="#D3EEE8"></polygon><polygon points="900,360 1040,232 1040,360" fill="#AEDBD3"></polygon><polygon points="1040,232 1180,360 1040,360" fill="#D3EEE8"></polygon></g>
+<g style="transform-box: view-box; transform-origin: 720px 360px; transform: scale(calc(1 + 0.18 * (var(--q, 0) - 0.2)))"><polygon points="820,360 1000,170 1000,360" fill="#62B5AE"></polygon><polygon points="1000,170 1180,360 1000,360" fill="#9BD8CF"></polygon><polygon points="1060,360 1240,200 1240,360" fill="#9BD8CF"></polygon><polygon points="1240,200 1420,360 1240,360" fill="#62B5AE"></polygon></g>
+<g style="transform-box: view-box; transform-origin: 720px 360px; transform: scale(calc(1 + 0.45 * (var(--q, 0) - 0.2)))"><polygon points="930,360 1340,140 1340,360" fill="#33CCAA"></polygon><polygon points="1340,140 1700,360 1340,360" fill="#1C9F90"></polygon></g>
 </g>
 <rect x="-800" y="372" width="3040" height="148" fill="url(#rmelt)"></rect><rect x="-800" y="508" width="3040" height="16" fill="#fff"></rect></g>
 </svg>

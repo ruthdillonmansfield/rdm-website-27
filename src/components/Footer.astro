@@ -50,8 +50,8 @@ const year = new Date().getFullYear();
   @container page (max-width:767px){#contact{--moon-dx:-280px}}
   /* The night sky turns slowly, like the real thing. Each starfield sweeps a small arc, then fades out as the other fades in,
      so the sky never stops or jumps. Transform and opacity only, so it runs on the GPU and costs next to nothing. */
-  .f-stars{animation:fsky 90s linear infinite;animation-play-state:paused;opacity:0}
-  .f-b{animation-delay:-45s}
+  .f-stars{animation:fsky 25s linear infinite;animation-play-state:paused;opacity:0}
+  .f-b{animation-delay:-12.5s}
   #contact.f-on .f-stars{animation-play-state:running}
   @keyframes fsky{0%{opacity:0;transform:rotate(-6deg)}15%{opacity:1}50%{opacity:1}65%{opacity:0;transform:rotate(6deg)}100%{opacity:0;transform:rotate(6deg)}}
   @media (prefers-reduced-motion:reduce){.f-stars{animation:none}.f-a{opacity:1}}

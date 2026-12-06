@@ -66,7 +66,9 @@ const ink = onDark ? '#fff' : '#1d2326';
         hdr.classList.add('shown');
       } else if (travel >= TOL) {
         hdr.classList.remove('shown');
-        if (y > hdr.offsetHeight && !pinned) hdr.classList.add('pinned');
+        // once the normal header has scrolled out of view, switch to the tucked-away bar without animating,
+        // so it doesn't flash back in at the top and slide off (same threshold as the un-pin above, so it never flips back and forth)
+        if (y > hdr.offsetHeight * 1.5 && !pinned) { hdr.style.transition = 'none'; hdr.classList.add('pinned'); void hdr.offsetWidth; hdr.style.transition = ''; }
       }
     };
     addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });

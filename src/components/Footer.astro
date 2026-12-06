@@ -58,7 +58,7 @@ const year = new Date().getFullYear();
   .f-b{animation-delay:-12.5s}
   #contact.f-on .f-stars,#contact.f-on .f-moon2{animation-play-state:running}
   /* a single moon crosses on its own layer, sets behind the right-hand mountain, then rises again */
-  .f-moon2{animation:fmoon 25s linear infinite;animation-play-state:paused}
+  .f-moon2{animation:fmoon 25s linear infinite;animation-play-state:paused;animation-delay:-6s} /* start part-way across, so you only see it rise if you stay a while */
   @keyframes fmoon{0%{opacity:0;transform:rotate(-9deg)}8%{opacity:1}92%{opacity:1}100%{opacity:0;transform:rotate(9deg)}}
   @keyframes fsky{0%{opacity:0;transform:rotate(-6deg)}15%{opacity:1}50%{opacity:1}65%{opacity:0;transform:rotate(6deg)}100%{opacity:0;transform:rotate(6deg)}}
   @media (prefers-reduced-motion:reduce){.f-stars,.f-moon2{animation:none}.f-a{opacity:1}}

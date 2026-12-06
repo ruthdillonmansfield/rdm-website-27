@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
 <defs>
-<linearGradient id="ssky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F45E58"/><stop offset="0.62" stop-color="#FF9468"/><stop offset="1" stop-color="#FFCF7E"/></linearGradient>
+<linearGradient id="ssky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EC4F4E"/><stop offset="0.62" stop-color="#FF9468"/><stop offset="1" stop-color="#FFCF7E"/></linearGradient>
 <radialGradient id="sglow"><stop offset="0" stop-color="#FFF1C0" stop-opacity="0.95"/><stop offset="1" stop-color="#FFE3A0" stop-opacity="0"/></radialGradient>
 <linearGradient id="slake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A9D8F"/><stop offset="1" stop-color="#155B55"/></linearGradient>
 <clipPath id="sabove"><rect width="1200" height="500"/></clipPath>

@@ -60,6 +60,7 @@ const ink = onDark ? '#fff' : '#1d2326';
       if (y <= 2) { hdr.classList.remove('pinned', 'shown', 'at-top'); return; } // back at the top: the normal header takes over
       if (!shown && y <= hdr.offsetHeight * 1.5) { hdr.classList.remove('pinned'); } // near the top, let the normal header scroll back into view
       if (busy()) return;
+      if (document.documentElement.classList.contains('hero-pinning')) { hdr.classList.remove('pinned', 'shown'); return; } // home hero on phones handles the header itself
       if (travel <= -TOL && (past || shown)) {
         if (!pinned) { hdr.classList.add('pinned'); void hdr.offsetWidth; } // start tucked away, then slide in
         hdr.classList.add('shown');

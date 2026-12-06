@@ -218,6 +218,19 @@ if (hero && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
     hero.style.setProperty('--y', Math.min(y, 1000).toFixed(1));
     hero.style.setProperty('--r', Math.min(1, y / (p ? PIN : 480)).toFixed(4));
     hero.style.setProperty('--rise', p ? '300' : '190');
+    // While the scene is held on phones, the header stays put and fades with the title instead of scrolling off and snapping away.
+    const root = document.documentElement;
+    const pinning = p && y < PIN;
+    const hdr = document.querySelector<HTMLElement>('.site-hdr');
+    const leaving = p && !pinning && root.classList.contains('hero-pinning');
+    if (leaving && hdr) hdr.style.transition = 'none';
+    root.classList.toggle('hero-pinning', pinning);
+    if (leaving && hdr) {
+      // leaving the hold: tuck the header away instantly so it doesn't slide past
+      hdr.classList.add('pinned'); hdr.classList.remove('shown'); void hdr.offsetWidth; hdr.style.transition = '';
+    }
+    root.classList.toggle('hero-faded', pinning && y > PIN * 0.45);
+    root.style.setProperty('--hdr-fade', pinning ? Math.max(0, 1 - y / (PIN * 0.45)).toFixed(3) : '1');
   };
   phone.addEventListener('change', () => update());
   addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(update); }, { passive: true });

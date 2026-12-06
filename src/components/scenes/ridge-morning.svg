@@ -3,7 +3,7 @@
 <linearGradient id="rsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F48FA0"></stop><stop offset="0.55" stop-color="#FFC1A6"></stop><stop offset="1" stop-color="#FFE6BC"></stop></linearGradient>
 <radialGradient id="rglow"><stop offset="0" stop-color="#FFF6C8" stop-opacity="0.9"></stop><stop offset="1" stop-color="#FFF6C8" stop-opacity="0"></stop></radialGradient>
 <linearGradient id="rlake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A9D8F"></stop><stop offset="1" stop-color="#1B6E66"></stop></linearGradient>
-<linearGradient id="rmelt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"></stop><stop offset="0.3" stop-color="#fff" stop-opacity="0.25"></stop><stop offset="0.62" stop-color="#fff" stop-opacity="0.75"></stop><stop offset="0.86" stop-color="#fff" stop-opacity="0.97"></stop><stop offset="1" stop-color="#fff"></stop></linearGradient>
+<linearGradient id="rmelt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"></stop><stop offset="0.3" stop-color="#fff" stop-opacity="0.25"></stop><stop offset="0.58" stop-color="#fff" stop-opacity="0.72"></stop><stop offset="0.74" stop-color="#fff" stop-opacity="0.93"></stop><stop offset="0.86" stop-color="#fff"></stop><stop offset="1" stop-color="#fff"></stop></linearGradient>
 <clipPath id="rabove"><rect x="-800" width="3040" height="360"></rect></clipPath><clipPath id="rbelow"><rect x="-800" y="360" width="3040" height="160"></rect></clipPath>
 </defs>
 <g clip-path="url(#rabove)"><rect x="-800" width="3040" height="360" fill="url(#rsky)"></rect><circle cx="1120" cy="250" r="190" fill="url(#rglow)"></circle><circle cx="1120" cy="250" r="44" fill="#FFF6C8"></circle>
@@ -27,5 +27,5 @@
 <polygon points="930,360 1340,140 1340,360" fill="#33CCAA"></polygon>
 <polygon points="1340,140 1700,360 1340,360" fill="#1C9F90"></polygon>
 </g>
-<rect x="-800" y="372" width="3040" height="148" fill="url(#rmelt)"></rect></g>
+<rect x="-800" y="372" width="3040" height="148" fill="url(#rmelt)"></rect><rect x="-800" y="508" width="3040" height="16" fill="#fff"></rect></g>
 </svg>

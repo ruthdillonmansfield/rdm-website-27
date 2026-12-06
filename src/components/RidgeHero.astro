@@ -6,7 +6,7 @@ import day from './scenes/ridge-day.svg?raw';
 interface Props { sky?: 'golden' | 'morning' | 'day'; post?: boolean; pad?: number }
 const { sky = 'golden', post = false, pad = 120 } = Astro.props;
 const scene = { golden, morning, day }[sky];
-const top = { golden: '#F2546A', morning: '#F48FA0', day: '#7FCBE3' }[sky];
+const top = { golden: '#F45E58', morning: '#F48FA0', day: '#7FCBE3' }[sky];
 ---
 <section class:list={['ridge-sec', { 'post-hero': post }]} style={`position: relative; height: ${post ? 700 : 660}px; overflow: hidden; background: ${top}`}>
 <Fragment set:html={scene} />

@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
 <defs>
-<linearGradient id="ssky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2546A"/><stop offset="0.62" stop-color="#FF8E72"/><stop offset="1" stop-color="#FFD48A"/></linearGradient>
-<radialGradient id="sglow"><stop offset="0" stop-color="#FFF6C8" stop-opacity="0.95"/><stop offset="1" stop-color="#FFE3A0" stop-opacity="0"/></radialGradient>
+<linearGradient id="ssky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F45E58"/><stop offset="0.62" stop-color="#FF9468"/><stop offset="1" stop-color="#FFCF7E"/></linearGradient>
+<radialGradient id="sglow"><stop offset="0" stop-color="#FFF1C0" stop-opacity="0.95"/><stop offset="1" stop-color="#FFE3A0" stop-opacity="0"/></radialGradient>
 <linearGradient id="slake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A9D8F"/><stop offset="1" stop-color="#155B55"/></linearGradient>
 <clipPath id="sabove"><rect width="1200" height="500"/></clipPath>
 <clipPath id="sbelow"><rect y="500" width="1200" height="130"/></clipPath>
 </defs>
 <g clip-path="url(#sabove)">
 <rect width="1200" height="500" fill="url(#ssky)"/>
-<circle cx="1040" cy="400" r="230" fill="url(#sglow)"/><circle cx="1040" cy="400" r="50" fill="#FFF6C8"/>
+<circle cx="1040" cy="400" r="230" fill="url(#sglow)"/><circle cx="1040" cy="400" r="50" fill="#FFF1BE"/>
 <polygon points="860,500 960,350 960,500" fill="#AEDBD3"/><polygon points="960,350 1060,500 960,500" fill="#D3EEE8"/>
 <polygon points="900,500 1040,300 1040,500" fill="#9BD8CF"/><polygon points="1040,300 1180,500 1040,500" fill="#62B5AE"/>
 <polygon points="1010,500 1130,330 1130,500" fill="#A9DED6"/><polygon points="1130,330 1250,500 1130,500" fill="#74C2BA"/>
@@ -18,7 +18,7 @@
 <rect y="500" width="1200" height="130" fill="url(#slake)"/>
 <g opacity="0.4" transform="translate(0,1000) scale(1,-1)">
 <circle cx="1040" cy="400" r="230" fill="url(#sglow)"/>
-<circle cx="1040" cy="400" r="50" fill="#FFF6C8"/>
+<circle cx="1040" cy="400" r="50" fill="#FFF1BE"/>
 <polygon points="860,500 960,350 960,500" fill="#AEDBD3"/>
 <polygon points="960,350 1060,500 960,500" fill="#D3EEE8"/>
 <polygon points="900,500 1040,300 1040,500" fill="#9BD8CF"/>

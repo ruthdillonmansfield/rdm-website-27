@@ -64,6 +64,9 @@
 .post-body .twitter-tweet{border-left:3px solid #4A585D;font-size:17px}
 .post-body iframe{max-width:100%}
 /* in-post ad slot: space is reserved so nothing jumps */
+.ad-slot{display:none!important}
+html.ads .ad-slot{display:flex!important}
+html.ads .ad-slot:has(ins[data-ad-status=unfilled]){display:none!important}
 .ad-slot{margin:40px 0;min-height:280px;background:#FAFBFA;border-radius:12px;display:flex;align-items:center;justify-content:center;flex-direction:column}
 .ad-slot::before{content:'Advertisement';font-size:12px;color:#8a969a;margin-bottom:6px}
 @container page (max-width:767px){

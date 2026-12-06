@@ -22,7 +22,7 @@ interface Props {
   current?: string;
   footer?: boolean;
   headerDark?: boolean;
-  ads?: boolean; // load AdSense (posts only, where the ad slot is)
+  ads?: boolean; // show ads (posts only)
 }
 const {
   title, description, path = Astro.url.pathname, canonical, image = '/og/default.png', imageAlt,
@@ -43,7 +43,7 @@ gtag('js',new Date());gtag('config','${SITE.ga4}',{anonymize_ip:true});`;
 // AdSense (which also shows the consent message) loads only on posts, or when someone opens "Cookie settings".
 const thirdParty = `(function(){function add(src,cross){var s=document.createElement('script');s.async=true;s.src=src;if(cross)s.crossOrigin='anonymous';document.head.appendChild(s)}
 var adsLoaded=false;window.__loadAds=function(){if(adsLoaded)return;adsLoaded=true;add('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${SITE.adsenseClient}',true)};
-function go(){add('https://www.googletagmanager.com/gtag/js?id=${SITE.ga4}');${ads ? 'window.__loadAds();' : ''}}
+function go(){add('https://www.googletagmanager.com/gtag/js?id=${SITE.ga4}');${ads ? 'fill();window.__loadAds();' : ''}}\n${ads ? `document.documentElement.classList.add('ads');function fill(){document.querySelectorAll('[data-ad-in]').forEach(function(d){d.innerHTML='<ins class="adsbygoogle" style="display:block;width:100%;min-height:250px" data-ad-client="${SITE.adsenseClient}" data-ad-slot="${SITE.adsenseSlot}" data-ad-format="auto" data-full-width-responsive="true"></ins>';(window.adsbygoogle=window.adsbygoogle||[]).push({})})}` : ''}
 function idle(){'requestIdleCallback' in window?requestIdleCallback(go,{timeout:2000}):setTimeout(go,1)}
 document.readyState==='complete'?idle():addEventListener('load',idle,{once:true})})();`;
 ---

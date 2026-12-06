@@ -4,6 +4,7 @@ import yaml from '@rollup/plugin-yaml';
 import remarkDirective from 'remark-directive';
 import { unified } from '@astrojs/markdown-remark';
 import { remarkBlocks } from './src/lib/remark-blocks.mjs';
+import { remarkAds } from './src/lib/remark-ads.mjs';
 import { readdirSync, readFileSync } from 'node:fs';
 import { parse } from 'yaml';
 
@@ -22,7 +23,7 @@ export default defineConfig({
   build: { format: 'directory', inlineStylesheets: 'always' },
   image: { domains: ['res.cloudinary.com'] },
   markdown: {
-    processor: unified({ remarkPlugins: [remarkDirective, remarkBlocks] }),
+    processor: unified({ remarkPlugins: [remarkDirective, remarkBlocks, remarkAds] }),
     shikiConfig: { theme: 'github-light' },
   },
   vite: { plugins: [yaml()] },

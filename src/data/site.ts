@@ -7,8 +7,8 @@ export const SITE = {
   linkedin: 'https://www.linkedin.com/in/ruthdillonmansfield/',
   ga4: 'G-G2TJKB5RYW',
   adsenseClient: 'ca-pub-9909375514975052',
-  // The display ad unit used inside posts. Leave empty to show no in-post ads.
-  adsenseSlot: '',
+  // The display ad unit used inside posts ("ruth-dm posts" in AdSense). Leave empty to show no ads in posts.
+  adsenseSlot: '6693465388',
   postsPerPage: 12,
 };
 

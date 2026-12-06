@@ -1,10 +1,5 @@
 ---
-// One fixed ad space at the end of a post. Shows nothing until an ad unit is set in src/data/site.ts.
+// The ad space at the end of a post. Base.astro fills it (and the in-text spaces) on live post pages.
 import { SITE } from '../data/site';
 ---
-{SITE.adsenseSlot && (
-<div class="ad-slot">
-<ins class="adsbygoogle" style="display: block; width: 100%; min-height: 250px" data-ad-client={SITE.adsenseClient} data-ad-slot={SITE.adsenseSlot} data-ad-format="auto" data-full-width-responsive="true"></ins>
-<script is:inline>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-</div>
-)}
+{SITE.adsenseSlot && <div class="ad-slot" data-ad-in></div>}

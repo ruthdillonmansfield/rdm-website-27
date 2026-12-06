@@ -152,3 +152,6 @@ footer a:hover{color:#F4B6C2}
 .ridge-sec>.rail{padding-top:112px!important;padding-bottom:300px!important}
 .ridge{top:auto!important;bottom:0!important;height:380px!important;left:auto!important;right:0!important;width:200%!important}
 }
+
+/* Home hero on phones: hold the scene still for a short scroll while the sunrise plays, then let it go. */
+@media (max-width:767px) and (prefers-reduced-motion:no-preference){.hero-pin{height:calc(880px + 520px)}.hero-pin>.hero-home{position:sticky!important;top:0}}

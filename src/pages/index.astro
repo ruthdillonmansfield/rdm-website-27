@@ -38,6 +38,7 @@ const jsonLd = [
 <Base title={meta.home.title} description={meta.home.description} path="/" jsonLd={jsonLd} current="home">
 
 
+<div class="hero-pin">
 <section id="top" class="hero-home" data-parallax style="position: relative; height: max(1500px, 104.17vw); overflow: hidden; background: #fff">
 <svg viewBox="0 0 1440 1500" preserveAspectRatio="xMidYMax slice" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block">
 <defs>
@@ -52,7 +53,7 @@ const jsonLd = [
 </defs>
 <g clip-path="url(#above)">
 <rect width="1440" height="820" fill="url(#sky)"></rect><rect width="1440" height="820" fill="url(#day)" style="opacity: calc(var(--r, 0) * 0.85)"></rect>
-<g style="transform-box: view-box; transform-origin: 720px 820px; transform: scale(calc(1 + 0.04 * var(--e, 0)))"><g class="sun" style="transform: translateY(calc(var(--r, 0) * -190px))"><circle cx="720" cy="610" r="320" style="transform-box: fill-box; transform-origin: center; transform: scale(calc(1 + 0.35 * var(--r, 0)))" fill="url(#glow)"></circle><circle cx="720" cy="610" r="66" fill="#FFF1BE"></circle></g></g>
+<g style="transform-box: view-box; transform-origin: 720px 820px; transform: scale(calc(1 + 0.04 * var(--e, 0)))"><g class="sun" style="transform: translateY(calc(var(--r, 0) * var(--rise, 190) * -1px))"><circle cx="720" cy="610" r="320" style="transform-box: fill-box; transform-origin: center; transform: scale(calc(1 + 0.35 * var(--r, 0)))" fill="url(#glow)"></circle><circle cx="720" cy="610" r="66" fill="#FFF1BE"></circle></g></g>
 <g style="transform-box: view-box; transform-origin: 720px 820px; transform: scale(calc(1 + 0.12 * var(--e, 0)))">
 <polygon points="40,820 220,620 220,820" fill="#AEDBD3"></polygon><polygon points="220,620 400,820 220,820" fill="#D3EEE8"></polygon>
 <polygon points="300,820 470,600 470,820" fill="#A6D6CE"></polygon><polygon points="470,600 640,820 470,820" fill="#CBEAE3"></polygon>
@@ -71,7 +72,7 @@ const jsonLd = [
 <g clip-path="url(#below)">
 <rect y="820" width="1440" height="680" fill="url(#lake)"></rect><rect y="820" width="1440" height="680" fill="url(#daylake)" style="opacity: calc(var(--r, 0) * 0.6)"></rect>
 <g opacity="0.4"><g class="rip"><g transform="translate(0,1640) scale(1,-1)">
-<g style="transform-box: view-box; transform-origin: 720px 820px; transform: scale(calc(1 + 0.04 * var(--e, 0)))"><g class="sun" style="transform: translateY(calc(var(--r, 0) * -190px))"><circle cx="720" cy="610" r="320" style="transform-box: fill-box; transform-origin: center; transform: scale(calc(1 + 0.35 * var(--r, 0)))" fill="url(#glow)"></circle><circle cx="720" cy="610" r="66" fill="#FFF1BE"></circle></g></g>
+<g style="transform-box: view-box; transform-origin: 720px 820px; transform: scale(calc(1 + 0.04 * var(--e, 0)))"><g class="sun" style="transform: translateY(calc(var(--r, 0) * var(--rise, 190) * -1px))"><circle cx="720" cy="610" r="320" style="transform-box: fill-box; transform-origin: center; transform: scale(calc(1 + 0.35 * var(--r, 0)))" fill="url(#glow)"></circle><circle cx="720" cy="610" r="66" fill="#FFF1BE"></circle></g></g>
 <g style="transform-box: view-box; transform-origin: 720px 820px; transform: scale(calc(1 + 0.12 * var(--e, 0)))">
 <polygon points="40,820 220,620 220,820" fill="#AEDBD3"></polygon><polygon points="220,620 400,820 220,820" fill="#D3EEE8"></polygon>
 <polygon points="300,820 470,600 470,820" fill="#A6D6CE"></polygon><polygon points="470,600 640,820 470,820" fill="#CBEAE3"></polygon>
@@ -98,6 +99,7 @@ const jsonLd = [
 </div>
 </div>
 </section>
+</div>
 
 <section id="about" class="sec" style="padding: 112px 0 96px">
 <div class="rail grid">
@@ -203,17 +205,21 @@ import '../scripts/wondering';
 // Parallax: the mountains move at different speeds as you scroll, which reads as zooming in.
 const hero = document.querySelector<HTMLElement>('[data-parallax]');
 if (hero && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-  const desktop = matchMedia('(min-width: 1024px)');
-  desktop.addEventListener('change', () => update());
+  // On phones the hero pins in place for a short scroll (see .hero-pin in global.css) while the sun rises,
+  // the sky warms and the mountains zoom; on desktop it all happens as the hero scrolls past.
+  const phone = matchMedia('(max-width: 767px)');
+  const PIN = 520;
   let raf = 0;
   const update = () => {
     raf = 0;
-    const y = Math.max(0, Math.min(window.scrollY, 1000));
-    hero.style.setProperty('--e', (y / 1000).toFixed(4));
-    hero.style.setProperty('--y', y.toFixed(1));
-    // Desktop only: the sun rises and the sky brightens as you scroll through the hero.
-    hero.style.setProperty('--r', desktop.matches ? Math.min(1, y / 480).toFixed(4) : '0');
+    const y = Math.max(0, window.scrollY);
+    const p = phone.matches;
+    hero.style.setProperty('--e', Math.min(1, y / (p ? PIN : 1000)).toFixed(4));
+    hero.style.setProperty('--y', Math.min(y, 1000).toFixed(1));
+    hero.style.setProperty('--r', Math.min(1, y / (p ? PIN : 480)).toFixed(4));
+    hero.style.setProperty('--rise', p ? '300' : '190');
   };
+  phone.addEventListener('change', () => update());
   addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(update); }, { passive: true });
   update();
 }

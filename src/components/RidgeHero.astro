@@ -27,8 +27,13 @@ const light = { golden: '#FFAE7A', morning: '#FFB49A', day: '#B9E4F2' }[sky];
     const update = () => {
       raf = 0;
       for (const s of secs) {
-        const q = Math.min(1, Math.max(0, -s.getBoundingClientRect().top / (s.offsetHeight * 0.7)));
+        const top = s.getBoundingClientRect().top;
+        if (top < -s.offsetHeight) continue; // scrolled away: leave it as it is
+        const q = Math.min(1, Math.max(0, -top / (s.offsetHeight * 0.7)));
         if (s.dataset.q !== q.toFixed(3)) { s.dataset.q = q.toFixed(3); s.style.setProperty('--q', q.toFixed(4)); }
+        // the sun's reflection sinks on screen as fast as the sun climbs (scroll included), on into the fade
+        const k = s.querySelector('svg')?.getScreenCTM()?.a || 1;
+        s.style.setProperty('--dip', (q * 140 + (2 * Math.max(0, -top)) / k).toFixed(1));
       }
     };
     addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(update); }, { passive: true });

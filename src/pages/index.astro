@@ -70,7 +70,7 @@ const jsonLd = [
 <g clip-path="url(#below)">
 <rect y="820" width="1440" height="680" fill="url(#lake)"></rect><rect y="820" width="1440" height="680" fill="url(#daylake)" style="opacity: calc(var(--r, 0) * 0.6)"></rect>
 <g opacity="0.4"><g class="rip"><g transform="translate(0,1640) scale(1,-1)">
-<g style="transform-box: view-box; transform-origin: 720px 820px; transform: scale(calc(1 + 0.04 * var(--e, 0)))"><g class="sun" style="transform: translateY(calc(var(--r, 0) * var(--rise, 190) * -1px))"><circle cx="720" cy="610" r="320" style="transform-box: fill-box; transform-origin: center; transform: scale(calc(1 + 0.35 * var(--r, 0)))" fill="url(#glow)"></circle><circle cx="720" cy="610" r="66" fill="#FFF1BE"></circle></g></g>
+<g style="transform-box: view-box; transform-origin: 720px 820px; transform: scale(calc(1 + 0.04 * var(--e, 0)))"><g class="sun" style="transform: translateY(calc(var(--dip, 0) * -1px))"><circle cx="720" cy="610" r="320" style="transform-box: fill-box; transform-origin: center; transform: scale(calc(1 + 0.35 * var(--r, 0)))" fill="url(#glow)"></circle><circle cx="720" cy="610" r="66" fill="#FFF1BE"></circle></g></g>
 <g style="transform-box: view-box; transform-origin: 720px 820px; transform: scale(calc(1 + 0.12 * var(--e, 0))); opacity: calc(1 - var(--e, 0) * 6)">
 <g style="transform: translateX(calc(var(--e, 0) * var(--part, 1) * -4px))"><polygon points="40,820 220,620 220,820" fill="#AEDBD3"></polygon><polygon points="220,620 400,820 220,820" fill="#D3EEE8"></polygon><polygon points="300,820 470,600 470,820" fill="#A6D6CE"></polygon><polygon points="470,600 640,820 470,820" fill="#CBEAE3"></polygon></g>
 <g style="transform: translateX(calc(var(--e, 0) * var(--part, 1) * 4px))"><polygon points="880,820 1040,610 1040,820" fill="#CBEAE3"></polygon><polygon points="1040,610 1190,820 1040,820" fill="#A6D6CE"></polygon><polygon points="1110,820 1290,590 1290,820" fill="#D3EEE8"></polygon><polygon points="1290,590 1470,820 1290,820" fill="#AEDBD3"></polygon></g>
@@ -206,6 +206,7 @@ if (hero && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
   // the sky warms and the mountains zoom; on desktop it all happens as the hero scrolls past.
   const phone = matchMedia('(max-width: 767px)');
   const PIN = 520;
+  const svg = hero.querySelector('svg');
   let raf = 0;
   const update = () => {
     raf = 0;
@@ -216,6 +217,10 @@ if (hero && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
     hero.style.setProperty('--r', Math.min(1, y / (p ? PIN : 480)).toFixed(4));
     hero.style.setProperty('--rise', p ? '300' : '190');
     hero.style.setProperty('--part', p ? '0.55' : '1'); // phones show only the middle of the scene, so part the hills less
+    // The sun's reflection mirrors it on screen: it sinks as fast as the sun climbs (scroll included) and keeps going into the fade.
+    const scrolled = p ? Math.max(0, y - PIN) : y;
+    const k = svg?.getScreenCTM()?.a || 1;
+    hero.style.setProperty('--dip', Math.min(3000, Math.min(1, y / (p ? PIN : 480)) * (p ? 300 : 190) + (2 * scrolled) / k).toFixed(1));
     // While the scene is held on phones, the header stays put and fades with the title instead of scrolling off and snapping away.
     const root = document.documentElement;
     const pinning = p && y < PIN;

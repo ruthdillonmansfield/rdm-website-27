@@ -41,8 +41,10 @@ gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user
 gtag('js',new Date());gtag('config','${SITE.ga4}',{anonymize_ip:true});`;
 // Analytics and AdSense load once the page has drawn and the browser is idle, so they don't slow the first paint.
 // AdSense (which also shows the consent message) loads only on posts, or when someone opens "Cookie settings".
-const thirdParty = `(function(){function add(src,cross){var s=document.createElement('script');s.async=true;s.src=src;if(cross)s.crossOrigin='anonymous';document.head.appendChild(s)}
-var adsLoaded=false;window.__loadAds=function(){if(adsLoaded)return;adsLoaded=true;add('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${SITE.adsenseClient}',true)};
+const thirdParty = `(function(){function add(src,cross,onload,onerror){var s=document.createElement('script');s.async=true;s.src=src;if(cross)s.crossOrigin='anonymous';if(onload)s.onload=onload;if(onerror)s.onerror=onerror;document.head.appendChild(s)}
+// If AdSense is blocked (an ad blocker stops it loading, or swaps in a dummy), hide the ad spaces and tell the cookie button.
+function blocked(){if(window.__adsBlocked)return;window.__adsBlocked=true;document.documentElement.classList.remove('ads');dispatchEvent(new Event('ads-blocked'))}
+var adsLoaded=false;window.__loadAds=function(){if(adsLoaded)return;adsLoaded=true;add('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${SITE.adsenseClient}',true,function(){setTimeout(function(){if(!(window.adsbygoogle&&window.adsbygoogle.loaded)){blocked();return}document.querySelectorAll('[data-ad-in] ins').forEach(function(i){if(!i.hasAttribute('data-adsbygoogle-status')){var d=i.closest('.ad-slot');if(d)d.style.setProperty('display','none','important')}})},5000)},blocked)};
 function go(){add('https://www.googletagmanager.com/gtag/js?id=${SITE.ga4}');${ads ? 'fill();window.__loadAds();' : ''}}\n${ads ? `document.documentElement.classList.add('ads');function fill(){document.querySelectorAll('[data-ad-in]').forEach(function(d){d.innerHTML='<ins class="adsbygoogle" style="display:block;width:100%;min-height:250px" data-ad-client="${SITE.adsenseClient}" data-ad-slot="${SITE.adsenseSlot}" data-ad-format="auto" data-full-width-responsive="true"></ins>';(window.adsbygoogle=window.adsbygoogle||[]).push({})})}` : ''}
 function idle(){'requestIdleCallback' in window?requestIdleCallback(go,{timeout:2000}):setTimeout(go,1)}
 document.readyState==='complete'?idle():addEventListener('load',idle,{once:true})})();`;
@@ -149,7 +151,10 @@ document.readyState==='complete'?idle():addEventListener('load',idle,{once:true}
     const w = window as any;
     w.__loadAds?.();
     let done = false;
+    const blockedMsg = "Google's cookie settings didn't open. An ad or tracker blocker is probably stopping them loading, so no advertising cookies are being set. To change your choices, pause the blocker for this site and try again.";
+    if (w.__adsBlocked) { cookieNote(blockedMsg); return; }
     if (w.__loadAds) cookieNote('Opening cookie settings…'); // Google's tool can take a few seconds to load the first time
+    addEventListener('ads-blocked', () => { if (!done) { done = true; cookieNote(blockedMsg); } }, { once: true });
     w.googlefc = w.googlefc || {};
     w.googlefc.callbackQueue = w.googlefc.callbackQueue || [];
     w.googlefc.callbackQueue.push(() => {
@@ -157,9 +162,7 @@ document.readyState==='complete'?idle():addEventListener('load',idle,{once:true}
     });
     setTimeout(() => {
       if (done) return;
-      cookieNote(w.__loadAds
-        ? "Google's cookie settings didn't open. An ad or tracker blocker is probably stopping them loading, so no advertising cookies are being set. To change your choices, pause the blocker for this site and try again."
-        : 'Cookie settings are only available on the live site.');
+      cookieNote(w.__loadAds ? blockedMsg : 'Cookie settings are only available on the live site.');
     }, 8000);
   }));
 </script>

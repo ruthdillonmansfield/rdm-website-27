@@ -206,7 +206,6 @@ if (hero && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
   // the sky warms and the mountains zoom; on desktop it all happens as the hero scrolls past.
   const phone = matchMedia('(max-width: 767px)');
   const PIN = 520;
-  const svg = hero.querySelector('svg');
   let raf = 0;
   const update = () => {
     raf = 0;
@@ -217,10 +216,8 @@ if (hero && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
     hero.style.setProperty('--r', Math.min(1, y / (p ? PIN : 480)).toFixed(4));
     hero.style.setProperty('--rise', p ? '300' : '190');
     hero.style.setProperty('--part', p ? '0.55' : '1'); // phones show only the middle of the scene, so part the hills less
-    // The sun's reflection mirrors it on screen: it sinks as fast as the sun climbs (scroll included) and keeps going into the fade.
-    const scrolled = p ? Math.max(0, y - PIN) : y;
-    const k = svg?.getScreenCTM()?.a || 1;
-    hero.style.setProperty('--dip', Math.min(3000, Math.min(1, y / (p ? PIN : 480)) * (p ? 300 : 190) + (2 * scrolled) / k).toFixed(1));
+    // The sun's reflection mirrors it: it sinks through the water as fast as the sun climbs, and keeps sinking into the fade.
+    hero.style.setProperty('--dip', Math.min(3000, (y / (p ? PIN : 480)) * (p ? 300 : 190)).toFixed(1));
     // While the scene is held on phones, the header stays put and fades with the title instead of scrolling off and snapping away.
     const root = document.documentElement;
     const pinning = p && y < PIN;

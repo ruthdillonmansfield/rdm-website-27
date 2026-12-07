@@ -155,3 +155,5 @@ footer a:hover{color:#F4B6C2}
 
 /* Home hero on phones: hold the scene still for a short scroll while the sunrise plays, then let it go. */
 @media (max-width:767px) and (prefers-reduced-motion:no-preference){.hero-pin{height:calc(880px + 520px)}.hero-pin>.hero-home{position:sticky!important;top:0}html.hero-pinning .site-hdr{position:fixed!important;transform:none!important;opacity:var(--hdr-fade,1);transition:none!important}html.hero-faded .site-hdr{pointer-events:none}}
+/* Desktop: tuck the intro up closer to the bottom of the home hero's fade */
+@container page (min-width:768px){.hero-home{margin-bottom:-80px}#about{position:relative;padding-top:72px!important}}

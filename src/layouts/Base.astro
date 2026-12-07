@@ -127,12 +127,40 @@ document.readyState==='complete'?idle():addEventListener('load',idle,{once:true}
     matchMedia('(min-width: 768px)').addEventListener('change', (e) => { if (e.matches) set(false); });
   }
   // Reopen Google's consent message ("Cookie settings" links)
+  // "Cookie settings" reopens Google's consent message. If Google's tool can't load (an ad or tracker blocker, or a
+  // region where no message is shown), say so instead of silently doing nothing.
+  const cookieNote = (text: string) => {
+    let n = document.getElementById('cookie-note');
+    if (!n) {
+      n = document.createElement('div');
+      n.id = 'cookie-note'; n.setAttribute('role', 'status');
+      n.style.cssText = 'position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:60;width:min(520px,calc(100vw - 32px));box-sizing:border-box;background:#fff;color:#1d2326;border-radius:14px;padding:16px 44px 16px 18px;font:400 15px/1.5 "Instrument Sans","Instrument Sans fallback",sans-serif;box-shadow:0 12px 40px -12px rgba(20,27,51,.45)';
+      const x = document.createElement('button');
+      x.type = 'button'; x.setAttribute('aria-label', 'Close'); x.textContent = '×';
+      x.style.cssText = 'position:absolute;top:8px;right:10px;border:0;background:none;font-size:22px;line-height:1;cursor:pointer;color:#5E6E74';
+      x.addEventListener('click', () => n!.remove());
+      n.append(document.createElement('p'), x);
+      document.body.append(n);
+    }
+    n.querySelector('p')!.textContent = text;
+    (n.querySelector('p') as HTMLElement).style.margin = '0';
+  };
   document.querySelectorAll('[data-cookie-settings]').forEach((b) => b.addEventListener('click', () => {
     const w = window as any;
     w.__loadAds?.();
+    let done = false;
+    if (w.__loadAds) cookieNote('Opening cookie settings…'); // Google's tool can take a few seconds to load the first time
     w.googlefc = w.googlefc || {};
     w.googlefc.callbackQueue = w.googlefc.callbackQueue || [];
-    w.googlefc.callbackQueue.push(() => w.googlefc.showRevocationMessage?.());
+    w.googlefc.callbackQueue.push(() => {
+      if (typeof w.googlefc.showRevocationMessage === 'function') { done = true; document.getElementById('cookie-note')?.remove(); w.googlefc.showRevocationMessage(); }
+    });
+    setTimeout(() => {
+      if (done) return;
+      cookieNote(w.__loadAds
+        ? "Google's cookie settings didn't open. An ad or tracker blocker is probably stopping them loading, so no advertising cookies are being set. To change your choices, pause the blocker for this site and try again."
+        : 'Cookie settings are only available on the live site.');
+    }, 8000);
   }));
 </script>
 </body>

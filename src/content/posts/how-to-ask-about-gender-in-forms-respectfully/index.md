@@ -1,8 +1,8 @@
 ---
 title: How to Ask About Gender in Forms Respectfully
 slug: how-to-ask-about-gender-in-forms-respectfully
+seoTitle: 'How to Ask About Gender in Forms Respectfully | Ruth Dillon-Mansfield'
 description: When asking about gender online, it's important that we take a few moments to make sure we are asking these questions in an inclusive, respectful way.
-seoDescription: Asking about gender online? It's worth a few moments to get it right. How I'd build an inclusive, respectful gender question, step by step.
 topic: Tech
 tags:
 - Ethics

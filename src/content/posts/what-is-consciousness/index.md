@@ -2,8 +2,7 @@
 title: What Does it Really Mean to be Conscious?
 slug: what-is-consciousness
 description: A short dive into the philosophical problem of consciousness. I explore some potential of today's most compelling solutions and discuss some of their relative merits.
-seoTitle: What Is Consciousness? A Philosopher's Short Guide
-seoDescription: Why is there something it's like to be you? I walk through the philosophy of consciousness, today's best theories, and the ones I find most compelling.
+seoTitle: 'What Does it Really Mean to be Conscious? | Ruth Dillon-Mansfield'
 topic: Philosophy
 tags:
 - Epistemology

@@ -46,8 +46,8 @@ const jsonLd = [
 <RidgeHero sky="day">
 <div style="max-width: 680px; display: flex; flex-direction: column; align-items: flex-start; gap: 22px">
 <nav aria-label="Breadcrumb" style="display: flex; gap: 8px; flex-wrap: wrap">
-<a href="/code/" class="tag" style="margin: 0; text-decoration: none; background: rgba(255,255,255,0.55); color: #2B1630"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>Things I've built</a>
-<span class="tag" style="margin: 0; background: rgba(255,255,255,0.55); color: #2B1630"><span class="dot" style="background: #1E6B5C"></span>{d.kind} · {year}</span>
+<a href="/code/" class="tag" style="margin: 0; text-decoration: none; background: rgba(255,255,255,0.55); color: #2B1630"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>Things I’ve built</a>
+<span class="tag" style="margin: 0; background: rgba(255,255,255,0.55); color: #2B1630">{d.kind} · {year}</span>
 </nav>
 <h1 style="margin: 0; color: #2B1630; font-size: clamp(44px, 5.6cqi, 72px); line-height: 1; letter-spacing: -0.035em">{d.title}</h1>
 <p style="margin: 0; color: #2B1630; font-size: 19px; line-height: 1.5; font-weight: 500">{d.description}</p>
@@ -76,7 +76,7 @@ const jsonLd = [
 <aside class="post-aside" style="grid-column: 10 / span 3">
 {d.tags.length > 0 && (
 <div style="position: sticky; top: 32px; display: flex; flex-direction: column; gap: 14px">
-<span class="tag" style="margin: 0; background: #E3F3EE; color: #1E6B5C"><span class="dot" style="background: #1E6B5C"></span>Built with</span>
+<span class="tag" style="margin: 0; background: #E3F3EE; color: #1E6B5C">Built with</span>
 <div style="display: flex; gap: 8px; flex-wrap: wrap">{d.tags.map((tag) => <span style="font-size: 13px; font-weight: 600; color: #4A585D; border: 1.5px solid #d3ddd8; border-radius: 999px; padding: 3px 10px">{tag}</span>)}</div>
 </div>
 )}

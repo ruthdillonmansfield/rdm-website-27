@@ -12,7 +12,7 @@ tags:
 - Coding
 - Business
 date: '2020-06-01'
-updated: '2023-09-21'
+updated: '2026-06-30'
 listDate: '2023-09-21'
 cover: ./angry-at-computer.jpg
 coverAlt: ''

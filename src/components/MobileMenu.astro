@@ -31,7 +31,7 @@ const links = [
 </svg>
 <div style="position: relative; padding: 96px 24px 0">
 {links.map((l, i) => l.key === current ? (
-  <a class={`nl rise d${i + 1}`} href={l.href} aria-current="page"><span style="display: inline-flex; align-items: center; gap: 12px"><span aria-hidden="true" style="width: 9px; height: 9px; border-radius: 50%; background: #FFD48A; box-shadow: 0 0 0 5px rgba(255,212,138,0.18)"></span><span class="nt" style="color: #FFD48A">{l.label}</span></span><span class="nd">You're here</span></a>
+  <a class={`nl rise d${i + 1}`} href={l.href} aria-current="page"><span style="display: inline-flex; align-items: center; gap: 12px"><span aria-hidden="true" style="width: 9px; height: 9px; border-radius: 50%; background: #FFD48A; box-shadow: 0 0 0 5px rgba(255,212,138,0.18)"></span><span class="nt" style="color: #FFD48A">{l.label}</span></span><span class="nd">You’re here</span></a>
 ) : (
   <a class={`nl rise d${i + 1}`} href={l.href}><span class="nt">{l.label}</span></a>
 ))}

@@ -70,7 +70,7 @@ const jsonLd = [
 <div style="max-width: 680px; display: flex; flex-direction: column; align-items: flex-start; gap: 24px">
 <nav aria-label="Breadcrumb" style="display: flex; gap: 8px; flex-wrap: wrap">
 <a href="/posts/" class="tag" style="margin: 0; text-decoration: none; background: rgba(255,255,255,0.55); color: #2B1630"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>My corner of curiosity</a>
-<a href={`/categories/${t.slug}/`} class="tag" style="margin: 0; text-decoration: none; background: rgba(255,255,255,0.55); color: #2B1630"><span class="dot" style={`background: ${t.color}`}></span>{d.topic}</a>
+<a href={`/categories/${t.slug}/`} class="tag" style="margin: 0; text-decoration: none; background: rgba(255,255,255,0.55); color: #2B1630">{d.topic}</a>
 </nav>
 <h1 style="margin: 0; color: #2B1630; font-size: clamp(40px, 5cqi, 60px); line-height: 1.04; letter-spacing: -0.035em">{d.title}</h1>
 <div style="display: flex; align-items: center; gap: 12px; font-size: 15px; font-weight: 500; color: #2B1630"><span><strong>Ruth Dillon-Mansfield</strong> · <time datetime={isoDate(d.date)}>{formatDate(d.date)}</time>{d.updated && <span style="opacity: 0.8"> · Updated <time datetime={isoDate(d.updated)}>{formatDate(d.updated)}</time></span>}</span></div>
@@ -95,15 +95,15 @@ const jsonLd = [
 </div>
 <aside class="post-aside" style="grid-column: 10 / span 3">
 <div style="position: sticky; top: 32px; display: flex; flex-direction: column; gap: 28px">
-{toc.length > 1 && <nav aria-label="On this page" class="toc"><span class="tag" style={`background: ${t.tint}; color: ${t.color}`}><span class="dot" style={`background: ${t.color}`}></span>On this page</span><ol style="margin: 0; padding: 0 0 0 20px; display: flex; flex-direction: column; gap: 12px; font-size: 16px; line-height: 1.35">{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol></nav>}
-<div style="border-top: 1.5px solid #e1e8e5; padding-top: 20px; font-size: 15px; color: #5E6E74; line-height: 1.5">Spotted something I've got wrong? I'd genuinely love to hear it. <a href="/contact/">Tell me</a>.</div>
+{toc.length > 1 && <nav aria-label="On this page" class="toc"><span class="tag" style={`background: ${t.tint}; color: ${t.color}`}>On this page</span><ol style="margin: 0; padding: 0 0 0 20px; display: flex; flex-direction: column; gap: 12px; font-size: 16px; line-height: 1.35">{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol></nav>}
+<div style="border-top: 1.5px solid #e1e8e5; padding-top: 20px; font-size: 15px; color: #5E6E74; line-height: 1.5">Spotted something I’ve got wrong? I’d genuinely love to hear it. <a href="/contact/">Tell me</a>.</div>
 </div>
 </aside>
 </div>
 <div class="rail grid" style="margin-top: 64px">
 <div class="t-read" style="grid-column: 1 / span 8; display: flex; gap: 20px; align-items: flex-start; border-top: 1.5px solid #e1e8e5; border-bottom: 1.5px solid #e1e8e5; padding: 28px 0">
 <Image src={avatar} alt="" width={72} height={72} densities={[1, 2]} style="width: 72px; height: 72px; border-radius: 50%; flex: none" />
-<div><div style="font-family: 'Fraunces', 'Fraunces fallback', Georgia, serif; font-weight: 600; font-size: 22px">Written by Ruth</div><p style="margin: 6px 0 0; font-size: 17px; line-height: 1.6; color: #3d474b">I help tech start-ups and scale-ups grow, and write about whatever I can't stop thinking about. Yes, I am a nerd. <a href="/about/">More about me</a></p></div>
+<div><div style="font-family: 'Fraunces', 'Fraunces fallback', Georgia, serif; font-weight: 600; font-size: 22px">Written by Ruth</div><p style="margin: 6px 0 0; font-size: 17px; line-height: 1.6; color: #3d474b">I help tech start-ups and scale-ups grow, and write about whatever I can’t stop thinking about. Yes, I am a nerd. <a href="/about/">More about me</a></p></div>
 </div>
 </div>
 </article>

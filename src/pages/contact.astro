@@ -30,9 +30,9 @@ import meta from '../data/pages.yml';
 </svg>
 <div class="rail grid contact-main" style="position: relative; padding-top: 150px; padding-bottom: 260px; align-items: start">
 <div class="t-full" style="grid-column: 1 / span 5">
-<span class="tag" style="background: rgba(255,255,255,0.12); color: #fff"><span class="dot" style="background: #F4B6C2"></span>Contact</span>
+<span class="tag" style="background: rgba(255,255,255,0.12); color: #fff">Contact</span>
 <h1 style="margin: 0 0 16px; font-size: clamp(48px, 6cqi, 80px); line-height: 1; letter-spacing: -0.035em">Say hello</h1>
-<p style="margin: 0 0 28px; font-size: 19px; line-height: 1.55; color: #E3E6F0">Want to work together, or talk about something I've written? Drop me a message.</p>
+<p style="margin: 0 0 28px; font-size: 19px; line-height: 1.55; color: #E3E6F0">Want to work together, or talk about something I’ve written? Drop me a message.</p>
 <div style="display: flex; flex-direction: column; gap: 14px; font-size: 17px">
 <a href="https://www.linkedin.com/in/ruthdillonmansfield/" style="color: #fff; font-weight: 600">Find me on LinkedIn</a>
 <span style="color: #C9D0E0">Ruth Dillon-Mansfield (née Ng) · she/her</span>
@@ -43,22 +43,22 @@ import meta from '../data/pages.yml';
 <input type="hidden" name="form-name" value="contact">
 <input type="hidden" name="topic" value="Working together" data-topic-input>
 <p hidden><label>Leave this empty <input name="bot-field"></label></p>
-<div style="font-family: 'Fraunces', 'Fraunces fallback', Georgia, serif; font-weight: 600; font-size: 26px">What's on your mind?</div>
+<div style="font-family: 'Fraunces', 'Fraunces fallback', Georgia, serif; font-weight: 600; font-size: 26px">What’s on your mind?</div>
 <div role="group" aria-label="Topic" style="display: flex; gap: 8px; flex-wrap: wrap">
 {['Working together', 'Something I wrote', 'Just saying hi'].map((t, i) => <button type="button" class:list={['chip', { 'chip-on': i === 0 }]} data-topic={t} aria-pressed={i === 0 ? 'true' : 'false'}>{t}</button>)}
 </div>
 <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px" class="two">
-<label class="field">Your name<input type="text" name="name" autocomplete="name" required aria-describedby="err-name"><span class="err-msg" id="err-name" hidden>I'll need your name.</span></label>
+<label class="field">Your name<input type="text" name="name" autocomplete="name" required aria-describedby="err-name"><span class="err-msg" id="err-name" hidden>I’ll need your name.</span></label>
 <label class="field">Email<input type="email" name="email" autocomplete="email" required aria-describedby="err-email"><span class="err-msg" id="err-email" hidden></span></label>
 </div>
-<label class="field">Message<textarea name="message" rows="5" required aria-describedby="err-message"></textarea><span class="err-msg" id="err-message" hidden>Don't forget to say what's on your mind.</span></label>
+<label class="field">Message<textarea name="message" rows="5" required aria-describedby="err-message"></textarea><span class="err-msg" id="err-message" hidden>Don’t forget to say what’s on your mind.</span></label>
 <div class="err-summary" role="alert" hidden data-summary></div>
 <button type="submit" class="btn" style="align-self: flex-start; border: 0; background: #1d2326; color: #fff; font: 700 16px 'Instrument Sans', 'Instrument Sans fallback',sans-serif; cursor: pointer; gap: 10px"><span class="spin" hidden data-spin></span><span data-send-label>Send message</span></button>
 </form>
 <div class="form-sent t-form" hidden data-sent style="grid-column: 7 / span 6; color: #1d2326">
-<span class="tag" style="margin: 0; align-self: flex-start; background: #E2F2EC; color: #1E6B5C"><span class="dot" style="background: #1E6B5C"></span>Sent</span>
-<h2 style="margin: 0; font-size: 30px; line-height: 1.15" tabindex="-1">Thank you, that's sent</h2>
-<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3d474b">It's landed safely in my inbox. I'll reply as soon as I can.</p>
+<span class="tag" style="margin: 0; align-self: flex-start; background: #E2F2EC; color: #1E6B5C">Sent</span>
+<h2 style="margin: 0; font-size: 30px; line-height: 1.15" tabindex="-1">Thank you, that’s sent</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3d474b">It’s landed safely in my inbox. I’ll reply as soon as I can.</p>
 <a href="/posts/" style="font-weight: 700">While you wait, fall down a rabbit hole →</a>
 </div>
 </div>

@@ -13,7 +13,7 @@ async function load() {
 }
 function card(p: Item) {
   const [c, t] = colours[p.c] || ['#5E6E74', '#F0F3F2'];
-  return `<a href="/posts/${p.s}/" class="post"><span class="tag" style="margin: 0; align-self: flex-start; font-size: 13px; padding: 4px 12px 4px 9px; background: ${t}; color: ${c}"><span class="dot" style="background: ${c}"></span>${esc(p.c)}</span><h3 style="margin: 0; font-size: 23px; line-height: 1.22">${esc(p.t)}</h3><p style="margin: 0; font-size: 16px; line-height: 1.5; color: #3d474b">${esc(p.d)}</p><span style="font-size: 14px; color: #5E6E74">${esc(p.y)}</span></a>`;
+  return `<a href="/posts/${p.s}/" class="post"><span class="tag" style="margin: 0; align-self: flex-start; font-size: 13px; padding: 4px 12px; background: ${t}; color: ${c}">${esc(p.c)}</span><h3 style="margin: 0; font-size: 23px; line-height: 1.22">${esc(p.t)}</h3><p style="margin: 0; font-size: 16px; line-height: 1.5; color: #3d474b">${esc(p.d)}</p><span style="font-size: 14px; color: #5E6E74">${esc(p.y)}</span></a>`;
 }
 async function run() {
   if (!input || !list || !out) return;
